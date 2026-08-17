@@ -1,7 +1,7 @@
 {
   "spec": "SPEC-002",
-  "current_task": "TASK-002.03",
-  "next_task": "TASK-002.04",
+  "current_task": "TASK-002.04",
+  "next_task": null,
   "prevc_phase": "P",
   "difficulty": "dificil",
   "gates": { "qa": "pending", "judge": "pending", "perf": "n/a", "security": "n/a" }

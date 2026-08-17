@@ -1,0 +1,43 @@
+.home-page {
+  padding: 24px 16px;
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.home-page h1 {
+  font-size: 1.5rem;
+}
+
+.home-page__options {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.home-page__option {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px;
+  border: 1px solid #8884;
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  text-align: left;
+}
+
+.home-page__option:hover {
+  border-color: #8888;
+}
+
+.home-page__option-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.home-page__option-desc {
+  font-size: 0.9rem;
+  opacity: 0.75;
+}

@@ -1,10 +1,10 @@
 # Task Board — Digimon Evolution Guide
 
 ## 🔄 Tarefa Atual
-- TASK-002.03 — Roteamento react-router e página Home
+- TASK-002.04 — Algoritmo de caminho mínimo e página de caminho de evolução
 
 ## ⏭️ Próxima Tarefa
-- TASK-002.04 — Algoritmo de caminho mínimo e página de caminho de evolução
+_(nenhuma — última TASK da SPEC-002)_
 
 ## 📋 Backlog
 _(vazio)_
@@ -16,3 +16,4 @@ _(vazio)_
 - [x] TASK-001.04 — UI de selecao e renderizacao da arvore (aprovada pelo Juiz em 2026-08-17)
 - [x] TASK-002.01 — Scraper: capturar pares de fusao e migrar formato do dataset (aprovada pelo Juiz em 2026-08-17)
 - [x] TASK-002.02 — Migrar buildEvolutionTree e arvore para exibir fusoes (aprovada pelo Juiz em 2026-08-17)
+- [x] TASK-002.03 — Roteamento react-router e pagina Home (aprovada pelo Juiz em 2026-08-17)
