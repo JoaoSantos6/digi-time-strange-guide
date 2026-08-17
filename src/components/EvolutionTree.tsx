@@ -6,6 +6,26 @@ interface EvolutionTreeProps {
 }
 
 function TreeNode({ node }: { node: EvolutionTreeNode }) {
+  // Passo de fusão: renderiza um nó sintético "+" cujos "pais" são os dois
+  // parceiros — reaproveita o mesmo mecanismo de conectores de múltiplos irmãos
+  // usado para evoluções normais, então o "+" fica corretamente centralizado
+  // entre as duas subárvores (em vez de o conector do nó acima apontar para o
+  // meio da caixa combinada, que fica torto quando um dos lados é bem mais largo).
+  if (node.fusionPartner) {
+    const { fusionPartner, ...primary } = node
+    return (
+      <div className="tree-node">
+        <div className="tree-node__card tree-node__card--fusion-sign" aria-hidden="true">
+          +
+        </div>
+        <div className="tree-node__parents">
+          <TreeNode node={primary} />
+          <TreeNode node={fusionPartner} />
+        </div>
+      </div>
+    )
+  }
+
   const hasParents = node.parents.length > 0
 
   return (

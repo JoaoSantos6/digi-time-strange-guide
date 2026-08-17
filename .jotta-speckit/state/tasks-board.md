@@ -1,13 +1,13 @@
 # Task Board — Digimon Evolution Guide
 
 ## 🔄 Tarefa Atual
-- TASK-002.02 — Migrar buildEvolutionTree e árvore para exibir fusões
-
-## ⏭️ Próxima Tarefa
 - TASK-002.03 — Roteamento react-router e página Home
 
-## 📋 Backlog
+## ⏭️ Próxima Tarefa
 - TASK-002.04 — Algoritmo de caminho mínimo e página de caminho de evolução
+
+## 📋 Backlog
+_(vazio)_
 
 ## ✅ Concluídas
 - [x] TASK-001.01 — Scaffold do projeto Vite React TS (aprovada pelo Juiz em 2026-08-17)
@@ -15,3 +15,4 @@
 - [x] TASK-001.03 — Logica de montagem da arvore de evolucao (aprovada pelo Juiz em 2026-08-17)
 - [x] TASK-001.04 — UI de selecao e renderizacao da arvore (aprovada pelo Juiz em 2026-08-17)
 - [x] TASK-002.01 — Scraper: capturar pares de fusao e migrar formato do dataset (aprovada pelo Juiz em 2026-08-17)
+- [x] TASK-002.02 — Migrar buildEvolutionTree e arvore para exibir fusoes (aprovada pelo Juiz em 2026-08-17)

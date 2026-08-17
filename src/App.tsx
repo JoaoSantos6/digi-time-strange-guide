@@ -5,7 +5,12 @@ import { DigimonSearch } from './components/DigimonSearch'
 import { EvolutionTree } from './components/EvolutionTree'
 import './App.css'
 
-const dataset = digimonsData as DigimonDataset
+// O JSON importado não preserva os tipos literais do union EvolutionEdge
+// (vem como `evolvesFrom: { type: string, ... }[]`), então o cast direto para
+// DigimonDataset não tem overlap estrutural suficiente para o TS — passar por
+// `unknown` primeiro é o padrão correto aqui (o formato é garantido pelo
+// scraper, não há validação de shape em runtime).
+const dataset = digimonsData as unknown as DigimonDataset
 
 function App() {
   const [tree, setTree] = useState<EvolutionTreeNode | null>(null)
