@@ -1,0 +1,14 @@
+---
+description: Workflow jotta-speckit (SDD + PREVC) — cadeia ADR→PRD→SPEC→TASK, gates de QA/Juiz e skills do projeto
+alwaysApply: true
+---
+
+Este projeto usa o jotta-speckit. Regras:
+- Estado do workflow em `.jotta-speckit/state/workflow.json` e `tasks-board.md` — leia antes de agir;
+- Nenhuma implementação sem TASK ativa; siga a fase PREVC atual;
+- Skills do projeto em `.jotta-speckit/skills/` são lei — carregue as relevantes à tarefa;
+- Passos mecânicos são dos hooks (`bash .jotta-speckit/hooks/<hook>.sh`) — não os reproduza manualmente;
+- QA e Juiz devem rodar em contexto limpo (nova sessão/composer sem histórico): o Juiz recebe SOMENTE a TASK, o diff e o relatório do QA;
+- Ambiguidade ⇒ grilling: proibido assumir premissas; máx. 5 perguntas objetivas por rodada e pausa até resposta.
+
+<!-- jotta-speckit:managed -->

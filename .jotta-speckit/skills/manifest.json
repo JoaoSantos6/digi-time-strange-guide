@@ -1,0 +1,19 @@
+{
+  "skills": [
+    {
+      "category": "architecture",
+      "file": "architecture.skill.md",
+      "source": "generated",
+      "status": "approved",
+      "updated_at": "2026-08-17"
+    },
+    {
+      "category": "testing",
+      "file": "testing.skill.md",
+      "source": "generated",
+      "status": "approved",
+      "updated_at": "2026-08-17"
+    }
+  ],
+  "waived": []
+}
