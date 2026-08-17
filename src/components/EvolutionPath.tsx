@@ -37,9 +37,16 @@ export function EvolutionPath({ steps }: EvolutionPathProps) {
           />,
         )
       }
+      const isDeDigivolve = nextStep.direction === 'de-digivolve'
       cells.push(
-        <span key={`arrow-${nextStep.slug}`} className="evolution-path__arrow" aria-hidden="true">
-          →
+        <span
+          key={`arrow-${nextStep.slug}`}
+          className={
+            isDeDigivolve ? 'evolution-path__arrow evolution-path__arrow--back' : 'evolution-path__arrow'
+          }
+          title={isDeDigivolve ? 'De-digivolui de volta para trocar de linha' : undefined}
+        >
+          {isDeDigivolve ? '↩' : '→'}
         </span>,
       )
     }

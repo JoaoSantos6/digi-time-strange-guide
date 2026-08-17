@@ -72,6 +72,33 @@ describe('findEvolutionPath', () => {
     expect(result?.steps.every((s) => !s.fusionPartner)).toBe(true)
   })
 
+  it('de-digivolui para trocar de ramificação quando necessário (bug real: Patamon -> Apollomon)', () => {
+    // Cenário real: Patamon só evolui "pra frente" para angemon/pegasusmon/etc,
+    // nenhum dos quais leva a Apollomon. Mas Patamon pode DE-digivoluir de volta
+    // para Tokomon, que também pode evoluir para Coronamon — de onde se chega a
+    // Apollomon. Sem considerar o passo pra trás, não existiria caminho.
+    const dataset: DigimonDataset = {
+      tokomon: { name: 'Tokomon', stage: 'In-Training II', evolvesFrom: [], evolvesTo: ['patamon', 'coronamon'] },
+      patamon: { name: 'Patamon', stage: 'Rookie', evolvesFrom: [single('tokomon')], evolvesTo: ['angemon'] },
+      angemon: { name: 'Angemon', stage: 'Champion', evolvesFrom: [single('patamon')], evolvesTo: [] },
+      coronamon: { name: 'Coronamon', stage: 'Rookie', evolvesFrom: [single('tokomon')], evolvesTo: ['flaremon'] },
+      flaremon: { name: 'Flaremon', stage: 'Champion', evolvesFrom: [single('coronamon')], evolvesTo: ['apollomon'] },
+      apollomon: { name: 'Apollomon', stage: 'Mega', evolvesFrom: [single('flaremon')], evolvesTo: [] },
+    }
+
+    const result = findEvolutionPath(dataset, 'patamon', 'apollomon')
+
+    expect(result?.steps.map((s) => s.slug)).toEqual([
+      'patamon',
+      'tokomon',
+      'coronamon',
+      'flaremon',
+      'apollomon',
+    ])
+    expect(result?.steps[1].direction).toBe('de-digivolve')
+    expect(result?.steps[2].direction).toBe('evolve')
+  })
+
   it('retorna null quando não existe caminho possível', () => {
     const dataset: DigimonDataset = {
       agumon: { name: 'Agumon', stage: 'Rookie', evolvesFrom: [], evolvesTo: [] },

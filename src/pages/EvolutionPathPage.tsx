@@ -72,7 +72,17 @@ export function EvolutionPathPage() {
         </div>
       )}
 
-      {result && result !== 'not-found' && <EvolutionPath steps={result.steps} />}
+      {result && result !== 'not-found' && (
+        <>
+          <EvolutionPath steps={result.steps} />
+          {result.steps.some((s) => s.direction === 'de-digivolve') && (
+            <p className="evolution-path-page__legend">
+              <span className="evolution-path__arrow evolution-path__arrow--back">↩</span> = de-digivoluir de
+              volta para trocar de linha evolutiva
+            </p>
+          )}
+        </>
+      )}
     </main>
   )
 }

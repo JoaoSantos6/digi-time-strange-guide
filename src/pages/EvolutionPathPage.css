@@ -16,3 +16,10 @@
   margin: 24px auto 0;
   padding: 0 16px;
 }
+
+.evolution-path-page__legend {
+  text-align: center;
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin: -24px 0 24px;
+}
