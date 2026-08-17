@@ -5,11 +5,21 @@ import './DigimonSearch.css'
 interface DigimonSearchProps {
   dataset: DigimonDataset
   onSelect: (slug: string) => void
+  id?: string
+  label?: string
+  buttonLabel?: string
 }
 
-export function DigimonSearch({ dataset, onSelect }: DigimonSearchProps) {
+export function DigimonSearch({
+  dataset,
+  onSelect,
+  id = 'digimon-search-input',
+  label = 'Qual Digimon você quer alcançar?',
+  buttonLabel = 'Ver árvore',
+}: DigimonSearchProps) {
   const [query, setQuery] = useState('')
   const [notFound, setNotFound] = useState(false)
+  const optionsListId = `${id}-options`
 
   const options = useMemo(
     () =>
@@ -35,12 +45,12 @@ export function DigimonSearch({ dataset, onSelect }: DigimonSearchProps) {
 
   return (
     <form className="digimon-search" onSubmit={handleSubmit}>
-      <label htmlFor="digimon-search-input">Qual Digimon você quer alcançar?</label>
+      <label htmlFor={id}>{label}</label>
       <div className="digimon-search__row">
         <input
-          id="digimon-search-input"
+          id={id}
           type="text"
-          list="digimon-search-options"
+          list={optionsListId}
           value={query}
           onChange={(event) => {
             setQuery(event.target.value)
@@ -49,12 +59,12 @@ export function DigimonSearch({ dataset, onSelect }: DigimonSearchProps) {
           placeholder="Ex: Alphamon"
           autoComplete="off"
         />
-        <datalist id="digimon-search-options">
+        <datalist id={optionsListId}>
           {options.map((option) => (
             <option key={option.slug} value={option.name} />
           ))}
         </datalist>
-        <button type="submit">Ver árvore</button>
+        <button type="submit">{buttonLabel}</button>
       </div>
       {notFound && (
         <p role="alert" className="digimon-search__error">

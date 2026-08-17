@@ -1,0 +1,18 @@
+.evolution-path-page__pickers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.evolution-path-page__selected {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin: 4px 0 0;
+}
+
+.evolution-path-page__not-found {
+  max-width: 480px;
+  margin: 24px auto 0;
+  padding: 0 16px;
+}

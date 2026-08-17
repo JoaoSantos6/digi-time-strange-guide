@@ -1,0 +1,38 @@
+.evolution-path {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px 16px 48px;
+}
+
+.path-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #8884;
+  border-radius: 8px;
+  padding: 6px 12px;
+  white-space: nowrap;
+  background: var(--card-bg, #1c1c1c);
+}
+
+.path-card__stage {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.path-card__name {
+  font-weight: 600;
+}
+
+.evolution-path__arrow {
+  font-size: 1.2rem;
+  opacity: 0.6;
+}
+
+.evolution-path__sign {
+  font-weight: 700;
+  opacity: 0.7;
+}

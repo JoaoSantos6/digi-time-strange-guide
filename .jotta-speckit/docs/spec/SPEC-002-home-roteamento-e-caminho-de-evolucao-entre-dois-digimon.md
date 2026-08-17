@@ -2,7 +2,7 @@
 id: SPEC-002
 titulo: "Home, roteamento e caminho de evolucao entre dois Digimon"
 prd: PRD-001
-status: em-execucao            # rascunho | aprovado | em-execucao | concluido
+status: concluido            # rascunho | aprovado | em-execucao | concluido
 data: 2026-08-17
 dificuldade: dificil          # facil | medio | dificil
 refatoracao: false
@@ -110,5 +110,27 @@ reconferida para não regredir. Gate de performance roda em modo checklist manua
 (medir tempo do BFS via `performance.now()` para o pior caso, o Digimon com mais
 predecessores no grafo).
 
-## [C] Conclusion (opcional)
-<!-- Preenchido ao final: resultado, aprendizados -->
+## [C] Conclusion — 2026-08-17
+
+As 4 TASKs foram concluídas e aprovadas pelo Juiz (todas APPROVED_WITH_SUGGESTIONS,
+nenhuma REJECTED). Etapa 2 funcionalmente completa: Home (`/`) direciona para a
+árvore de ancestrais (`/arvore`, Etapa 1, agora com fusões corrigidas) e para o
+caminho de evolução entre dois Digimon (`/caminho`, nova ferramenta).
+
+**Resultado:**
+- Dataset com pares de fusão corretos (`EvolutionEdge[]`, ADR-001) — 17 evoluções de fusão identificadas nos 475 Digimon.
+- Árvore de ancestrais (Etapa 1) corrigida: fusões aparecem como par + "+" em vez de alternativas soltas.
+- Algoritmo de caminho mínimo (BFS em 2 passadas) com desempate priorizando não-fusão, validado contra caso real (Omnimon) e medido em <1ms (threshold era 50ms).
+- Roteamento com `react-router` (ADR-002), 3 páginas, navegação testada incluindo botão voltar/avançar do navegador.
+
+**Aprendizados / decisões não triviais:**
+- O grindosaur diferencia fusões via colunas "Jogress Partner #1/#2" na tabela de Evolution Conditions — só visível quando presente, ausente em evoluções normais.
+- A tabela "Evolves from" do grindosaur é bidirecional ("evolves from OR devolves back into"), o que causava entradas espúrias (formas futuras/irmãs) para alguns Digimon de fusão — corrigido como efeito colateral da extração de fusão.
+- Desempate de caminho mínimo por "menos fusão" exige DP topológica em 2 passadas sobre o DAG de caminhos mínimos — uma escolha greedy nó-a-nó durante o BFS fica presa na primeira aresta que alcança um nó, mesmo que seja fusão, mesmo com uma alternativa sem fusão de mesma distância disponível.
+- Nó sintético "+" (reaproveitando o mecanismo de conectores de múltiplos irmãos já testado) resolve um bug real de centralização que a abordagem ingênua "lado a lado" tinha quando os dois lados de uma fusão têm subárvores de larguras muito diferentes.
+
+**Débitos técnicos registrados (não bloqueantes, para iteração futura):**
+- `extractFusionPartners` (scraper) só olha a primeira tabela da seção `evolution-conditions`; pode falhar silenciosamente em casos futuros mistos fusão+single.
+- Sinal "+" tem `aria-hidden="true"`, perdendo semântica para leitores de tela.
+- Sem testes de componente para `EvolutionTree`/`EvolutionPath` (só a lógica de dados tem cobertura automatizada).
+- Busca de Digimon continua sem fuzzy matching (herdado da Etapa 1).

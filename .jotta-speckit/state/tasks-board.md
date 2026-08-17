@@ -1,10 +1,10 @@
 # Task Board — Digimon Evolution Guide
 
 ## 🔄 Tarefa Atual
-- TASK-002.04 — Algoritmo de caminho mínimo e página de caminho de evolução
+_(nenhuma — SPEC-002 concluída)_
 
 ## ⏭️ Próxima Tarefa
-_(nenhuma — última TASK da SPEC-002)_
+_(nenhuma)_
 
 ## 📋 Backlog
 _(vazio)_
@@ -17,3 +17,4 @@ _(vazio)_
 - [x] TASK-002.01 — Scraper: capturar pares de fusao e migrar formato do dataset (aprovada pelo Juiz em 2026-08-17)
 - [x] TASK-002.02 — Migrar buildEvolutionTree e arvore para exibir fusoes (aprovada pelo Juiz em 2026-08-17)
 - [x] TASK-002.03 — Roteamento react-router e pagina Home (aprovada pelo Juiz em 2026-08-17)
+- [x] TASK-002.04 — Algoritmo de caminho minimo e pagina de caminho de evolucao (aprovada pelo Juiz em 2026-08-17)
