@@ -2,6 +2,10 @@
 // Baixa todos os Digimon de Time Stranger do grindosaur.com e monta o grafo de
 // evolução em src/data/digimons.json. Roda offline/manual (npm run scrape),
 // nunca em runtime do site. Reexecutar é seguro: sobrescreve o dataset inteiro.
+//
+// evolvesFrom é uma lista de EvolutionEdge: cada edge é uma evolução normal
+// ({ type: 'single', from }) ou uma fusão/jogress que exige dois parceiros
+// simultâneos ({ type: 'fusion', partners: [slugA, slugB] }) — ver ADR-001.
 
 import { writeFile } from 'node:fs/promises';
 
@@ -48,11 +52,60 @@ function extractEvolutionSlugs(html, sectionId) {
   return slugs;
 }
 
+/**
+ * Se a tabela "Evolution Conditions" tiver colunas "Jogress Partner", a evolução
+ * é uma fusão: retorna os 2 slugs dos parceiros exigidos. Senão, retorna null
+ * (evolução normal, baseada só em stats).
+ */
+function extractFusionPartners(html, nameToSlug) {
+  const startMatch = /<h2 id="evolution-conditions"[^>]*>.*?<\/h2>/.exec(html);
+  if (!startMatch) return null;
+  const rest = html.slice(startMatch.index + startMatch[0].length);
+  const endIdx = rest.search(/<h2 /);
+  const chunk = endIdx === -1 ? rest : rest.slice(0, endIdx);
+
+  const theadMatch = /<thead>(.*?)<\/thead>/.exec(chunk);
+  if (!theadMatch) return null;
+  const headers = [...theadMatch[1].matchAll(/<th>([^<]*)<\/th>/g)].map((m) => m[1]);
+  const jogressCols = headers
+    .map((h, i) => ({ h, i }))
+    .filter(({ h }) => h.includes('Jogress Partner'));
+  if (jogressCols.length === 0) return null;
+
+  const tbodyMatch = /<tbody>(.*?)<\/tbody>/.exec(chunk);
+  if (!tbodyMatch) return null;
+  const firstRow = /<tr>(.*?)<\/tr>/.exec(tbodyMatch[1]);
+  if (!firstRow) return null;
+  const cells = [...firstRow[1].matchAll(/<td>([^<]*)<\/td>/g)].map((m) => m[1]);
+
+  const partners = jogressCols.map(({ i }) => {
+    const rawName = (cells[i] ?? '').replace(/\s*\([^)]*\)\s*$/, '').trim();
+    return nameToSlug.get(rawName.toLowerCase());
+  });
+
+  if (partners.length !== 2 || partners.some((slug) => !slug)) {
+    console.error(`  aviso: parceiros de fusão não resolvidos: ${JSON.stringify(partners)}`);
+    return null;
+  }
+  return partners;
+}
+
+/** Constrói os EvolutionEdge[] de evolvesFrom a partir dos slugs da tabela + fusão detectada. */
+function buildEvolvesFromEdges(fromSlugs, fusionPartners) {
+  if (fusionPartners) {
+    return [{ type: 'fusion', partners: fusionPartners }];
+  }
+  return fromSlugs.map((from) => ({ type: 'single', from }));
+}
+
 async function main() {
   console.log('Buscando lista de Digimon...');
   const listingHtml = await fetchHtml(`${BASE}/digimon`);
   const listing = extractListing(listingHtml);
   console.log(`${listing.size} Digimon encontrados na listagem.`);
+
+  const nameToSlug = new Map();
+  for (const [slug, { name }] of listing) nameToSlug.set(name.toLowerCase(), slug);
 
   const dataset = {};
   const slugs = [...listing.keys()];
@@ -63,11 +116,14 @@ async function main() {
     const base = listing.get(slug);
     try {
       const html = await fetchHtml(`${BASE}/digimon/${slug}`);
-      const evolvesFrom = extractEvolutionSlugs(html, 'evolves-from');
+      const fromSlugs = extractEvolutionSlugs(html, 'evolves-from');
       const evolvesTo = extractEvolutionSlugs(html, 'evolves-to');
+      const fusionPartners = extractFusionPartners(html, nameToSlug);
+      const evolvesFrom = buildEvolvesFromEdges(fromSlugs, fusionPartners);
       dataset[slug] = { name: base.name, stage: base.stage, evolvesFrom, evolvesTo };
+      const fusionTag = fusionPartners ? ` [fusion: ${fusionPartners.join('+')}]` : '';
       console.log(
-        `[${i + 1}/${slugs.length}] ${slug} — from:${evolvesFrom.length} to:${evolvesTo.length}`,
+        `[${i + 1}/${slugs.length}] ${slug} — from:${evolvesFrom.length} to:${evolvesTo.length}${fusionTag}`,
       );
     } catch (err) {
       failures++;

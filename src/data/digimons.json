@@ -65,7 +65,10 @@
     "name": "Kapurimon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "choromon"
+      {
+        "type": "single",
+        "from": "choromon"
+      }
     ],
     "evolvesTo": [
       "hagurumon",
@@ -78,7 +81,10 @@
     "name": "Koromon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "botamon"
+      {
+        "type": "single",
+        "from": "botamon"
+      }
     ],
     "evolvesTo": [
       "agumon",
@@ -93,7 +99,10 @@
     "name": "Tanemon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "pabumon"
+      {
+        "type": "single",
+        "from": "pabumon"
+      }
     ],
     "evolvesTo": [
       "funbeemon",
@@ -107,7 +116,10 @@
     "name": "Tsunomon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "punimon"
+      {
+        "type": "single",
+        "from": "punimon"
+      }
     ],
     "evolvesTo": [
       "goblimon",
@@ -122,7 +134,10 @@
     "name": "Tsumemon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "kuramon"
+      {
+        "type": "single",
+        "from": "kuramon"
+      }
     ],
     "evolvesTo": [
       "dracmon",
@@ -136,7 +151,10 @@
     "name": "Tokomon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "poyomon"
+      {
+        "type": "single",
+        "from": "poyomon"
+      }
     ],
     "evolvesTo": [
       "patamon",
@@ -150,7 +168,10 @@
     "name": "Dorimon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "dodomon"
+      {
+        "type": "single",
+        "from": "dodomon"
+      }
     ],
     "evolvesTo": [
       "dorumon",
@@ -163,7 +184,10 @@
     "name": "Nyaromon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "punimon"
+      {
+        "type": "single",
+        "from": "punimon"
+      }
     ],
     "evolvesTo": [
       "lunamon",
@@ -176,7 +200,10 @@
     "name": "Pagumon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "kuramon"
+      {
+        "type": "single",
+        "from": "kuramon"
+      }
     ],
     "evolvesTo": [
       "impmon",
@@ -189,7 +216,10 @@
     "name": "Yokomon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "pabumon"
+      {
+        "type": "single",
+        "from": "pabumon"
+      }
     ],
     "evolvesTo": [
       "biyomon",
@@ -204,7 +234,10 @@
     "name": "Bukamon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "poyomon"
+      {
+        "type": "single",
+        "from": "poyomon"
+      }
     ],
     "evolvesTo": [
       "kamemon",
@@ -218,7 +251,10 @@
     "name": "Motimon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "pabumon"
+      {
+        "type": "single",
+        "from": "pabumon"
+      }
     ],
     "evolvesTo": [
       "chuumon",
@@ -231,7 +267,10 @@
     "name": "Wanyamon",
     "stage": "In-Training II",
     "evolvesFrom": [
-      "dodomon"
+      {
+        "type": "single",
+        "from": "dodomon"
+      }
     ],
     "evolvesTo": [
       "gaomon",
@@ -244,7 +283,10 @@
     "name": "Agumon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "koromon"
+      {
+        "type": "single",
+        "from": "koromon"
+      }
     ],
     "evolvesTo": [
       "raptordramon",
@@ -259,7 +301,10 @@
     "name": "Kudamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "nyaromon"
+      {
+        "type": "single",
+        "from": "nyaromon"
+      }
     ],
     "evolvesTo": [
       "airdramon",
@@ -274,7 +319,10 @@
     "name": "Gomamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "bukamon"
+      {
+        "type": "single",
+        "from": "bukamon"
+      }
     ],
     "evolvesTo": [
       "mojyamon",
@@ -288,7 +336,10 @@
     "name": "Coronamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tokomon"
+      {
+        "type": "single",
+        "from": "tokomon"
+      }
     ],
     "evolvesTo": [
       "firamon",
@@ -303,7 +354,10 @@
     "name": "Zubamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tsunomon"
+      {
+        "type": "single",
+        "from": "tsunomon"
+      }
     ],
     "evolvesTo": [
       "musyamon",
@@ -318,7 +372,10 @@
     "name": "Solarmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "kapurimon"
+      {
+        "type": "single",
+        "from": "kapurimon"
+      }
     ],
     "evolvesTo": [
       "starmon",
@@ -331,7 +388,10 @@
     "name": "Terriermon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tokomon"
+      {
+        "type": "single",
+        "from": "tokomon"
+      }
     ],
     "evolvesTo": [
       "mojyamon",
@@ -345,7 +405,10 @@
     "name": "Tentomon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "motimon"
+      {
+        "type": "single",
+        "from": "motimon"
+      }
     ],
     "evolvesTo": [
       "kabuterimon",
@@ -359,7 +422,10 @@
     "name": "ToyAgumon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "kapurimon"
+      {
+        "type": "single",
+        "from": "kapurimon"
+      }
     ],
     "evolvesTo": [
       "blimpmon",
@@ -373,7 +439,10 @@
     "name": "Tapirmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "wanyamon"
+      {
+        "type": "single",
+        "from": "wanyamon"
+      }
     ],
     "evolvesTo": [
       "meramon",
@@ -387,7 +456,10 @@
     "name": "Hyokomon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "yokomon"
+      {
+        "type": "single",
+        "from": "yokomon"
+      }
     ],
     "evolvesTo": [
       "peckmon",
@@ -400,7 +472,10 @@
     "name": "Biyomon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "yokomon"
+      {
+        "type": "single",
+        "from": "yokomon"
+      }
     ],
     "evolvesTo": [
       "aquilamon",
@@ -413,7 +488,10 @@
     "name": "Falcomon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "yokomon"
+      {
+        "type": "single",
+        "from": "yokomon"
+      }
     ],
     "evolvesTo": [
       "peckmon",
@@ -425,7 +503,10 @@
     "name": "Salamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "nyaromon"
+      {
+        "type": "single",
+        "from": "nyaromon"
+      }
     ],
     "evolvesTo": [
       "gatomon",
@@ -440,7 +521,10 @@
     "name": "Bearmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "wanyamon"
+      {
+        "type": "single",
+        "from": "wanyamon"
+      }
     ],
     "evolvesTo": [
       "grizzlymon",
@@ -454,7 +538,10 @@
     "name": "Penmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "yokomon"
+      {
+        "type": "single",
+        "from": "yokomon"
+      }
     ],
     "evolvesTo": [
       "peckmon",
@@ -467,7 +554,10 @@
     "name": "Monodramon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "dorimon"
+      {
+        "type": "single",
+        "from": "dorimon"
+      }
     ],
     "evolvesTo": [
       "strikedramon",
@@ -481,7 +571,10 @@
     "name": "Ryudamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tsunomon"
+      {
+        "type": "single",
+        "from": "tsunomon"
+      }
     ],
     "evolvesTo": [
       "reppamon",
@@ -495,7 +588,10 @@
     "name": "Lucemon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tokomon"
+      {
+        "type": "single",
+        "from": "tokomon"
+      }
     ],
     "evolvesTo": [
       "lucemon-cm"
@@ -505,7 +601,10 @@
     "name": "Elecmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tsunomon"
+      {
+        "type": "single",
+        "from": "tsunomon"
+      }
     ],
     "evolvesTo": [
       "aegiomon",
@@ -519,7 +618,10 @@
     "name": "Gaomon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "wanyamon"
+      {
+        "type": "single",
+        "from": "wanyamon"
+      }
     ],
     "evolvesTo": [
       "strikedramon",
@@ -533,7 +635,10 @@
     "name": "Crabmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "bukamon"
+      {
+        "type": "single",
+        "from": "bukamon"
+      }
     ],
     "evolvesTo": [
       "gawappamon",
@@ -548,7 +653,10 @@
     "name": "Gabumon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tsunomon"
+      {
+        "type": "single",
+        "from": "tsunomon"
+      }
     ],
     "evolvesTo": [
       "garurumon",
@@ -563,7 +671,10 @@
     "name": "Kamemon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "bukamon"
+      {
+        "type": "single",
+        "from": "bukamon"
+      }
     ],
     "evolvesTo": [
       "gawappamon",
@@ -578,7 +689,10 @@
     "name": "Kokuwamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "kapurimon"
+      {
+        "type": "single",
+        "from": "kapurimon"
+      }
     ],
     "evolvesTo": [
       "centarumon",
@@ -592,7 +706,10 @@
     "name": "Gotsumon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "motimon"
+      {
+        "type": "single",
+        "from": "motimon"
+      }
     ],
     "evolvesTo": [
       "starmon",
@@ -607,7 +724,10 @@
     "name": "Kotemon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "koromon"
+      {
+        "type": "single",
+        "from": "koromon"
+      }
     ],
     "evolvesTo": [
       "turuiemon",
@@ -621,7 +741,10 @@
     "name": "Shoutmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "koromon"
+      {
+        "type": "single",
+        "from": "koromon"
+      }
     ],
     "evolvesTo": [
       "omnishoutmon",
@@ -634,7 +757,10 @@
     "name": "Dracomon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "koromon"
+      {
+        "type": "single",
+        "from": "koromon"
+      }
     ],
     "evolvesTo": [
       "coredramon-green",
@@ -649,7 +775,10 @@
     "name": "Dorumon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "dorimon"
+      {
+        "type": "single",
+        "from": "dorimon"
+      }
     ],
     "evolvesTo": [
       "raptordramon",
@@ -664,7 +793,10 @@
     "name": "Patamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tokomon"
+      {
+        "type": "single",
+        "from": "tokomon"
+      }
     ],
     "evolvesTo": [
       "angemon",
@@ -677,7 +809,10 @@
     "name": "Huckmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "nyaromon"
+      {
+        "type": "single",
+        "from": "nyaromon"
+      }
     ],
     "evolvesTo": [
       "gatomon",
@@ -691,7 +826,10 @@
     "name": "Palmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tanemon"
+      {
+        "type": "single",
+        "from": "tanemon"
+      }
     ],
     "evolvesTo": [
       "mojyamon",
@@ -706,7 +844,10 @@
     "name": "Floramon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tanemon"
+      {
+        "type": "single",
+        "from": "tanemon"
+      }
     ],
     "evolvesTo": [
       "vegiemon",
@@ -720,7 +861,10 @@
     "name": "Muchomon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "yokomon"
+      {
+        "type": "single",
+        "from": "yokomon"
+      }
     ],
     "evolvesTo": [
       "airdramon",
@@ -733,7 +877,10 @@
     "name": "Lalamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tanemon"
+      {
+        "type": "single",
+        "from": "tanemon"
+      }
     ],
     "evolvesTo": [
       "sunflowmon",
@@ -747,7 +894,10 @@
     "name": "Lunamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "nyaromon"
+      {
+        "type": "single",
+        "from": "nyaromon"
+      }
     ],
     "evolvesTo": [
       "lekismon",
@@ -762,7 +912,10 @@
     "name": "Renamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "wanyamon"
+      {
+        "type": "single",
+        "from": "wanyamon"
+      }
     ],
     "evolvesTo": [
       "lekismon",
@@ -776,7 +929,10 @@
     "name": "Lopmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "dorimon"
+      {
+        "type": "single",
+        "from": "dorimon"
+      }
     ],
     "evolvesTo": [
       "grizzlymon",
@@ -791,7 +947,10 @@
     "name": "Impmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "pagumon"
+      {
+        "type": "single",
+        "from": "pagumon"
+      }
     ],
     "evolvesTo": [
       "bakemon",
@@ -806,7 +965,10 @@
     "name": "Otamamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "pagumon"
+      {
+        "type": "single",
+        "from": "pagumon"
+      }
     ],
     "evolvesTo": [
       "seadramon",
@@ -820,7 +982,10 @@
     "name": "Gazimon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "pagumon"
+      {
+        "type": "single",
+        "from": "pagumon"
+      }
     ],
     "evolvesTo": [
       "sangloupmon",
@@ -835,7 +1000,10 @@
     "name": "Gizamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "bukamon"
+      {
+        "type": "single",
+        "from": "bukamon"
+      }
     ],
     "evolvesTo": [
       "cyclonemon",
@@ -850,7 +1018,10 @@
     "name": "Guilmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "koromon"
+      {
+        "type": "single",
+        "from": "koromon"
+      }
     ],
     "evolvesTo": [
       "geogreymon",
@@ -864,7 +1035,10 @@
     "name": "Goblimon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tsunomon"
+      {
+        "type": "single",
+        "from": "tsunomon"
+      }
     ],
     "evolvesTo": [
       "golemon",
@@ -878,7 +1052,10 @@
     "name": "Shamamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tsumemon"
+      {
+        "type": "single",
+        "from": "tsumemon"
+      }
     ],
     "evolvesTo": [
       "minotarumon",
@@ -891,7 +1068,10 @@
     "name": "Syakomon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "bukamon"
+      {
+        "type": "single",
+        "from": "bukamon"
+      }
     ],
     "evolvesTo": [
       "coelamon",
@@ -905,7 +1085,10 @@
     "name": "SnowGoblimon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "dorimon"
+      {
+        "type": "single",
+        "from": "dorimon"
+      }
     ],
     "evolvesTo": [
       "gatomon",
@@ -920,7 +1103,10 @@
     "name": "Chuumon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "motimon"
+      {
+        "type": "single",
+        "from": "motimon"
+      }
     ],
     "evolvesTo": [
       "blackgatomon",
@@ -935,7 +1121,10 @@
     "name": "Dracmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tsumemon"
+      {
+        "type": "single",
+        "from": "tsumemon"
+      }
     ],
     "evolvesTo": [
       "sangloupmon",
@@ -948,7 +1137,10 @@
     "name": "Hagurumon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "kapurimon"
+      {
+        "type": "single",
+        "from": "kapurimon"
+      }
     ],
     "evolvesTo": [
       "clockmon",
@@ -962,7 +1154,10 @@
     "name": "DemiDevimon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "pagumon"
+      {
+        "type": "single",
+        "from": "pagumon"
+      }
     ],
     "evolvesTo": [
       "bakemon",
@@ -976,7 +1171,10 @@
     "name": "FunBeemon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tanemon"
+      {
+        "type": "single",
+        "from": "tanemon"
+      }
     ],
     "evolvesTo": [
       "waspmon",
@@ -991,7 +1189,10 @@
     "name": "Betamon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "koromon"
+      {
+        "type": "single",
+        "from": "koromon"
+      }
     ],
     "evolvesTo": [
       "seadramon",
@@ -1006,7 +1207,10 @@
     "name": "Mushroomon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tanemon"
+      {
+        "type": "single",
+        "from": "tanemon"
+      }
     ],
     "evolvesTo": [
       "sukamon",
@@ -1019,7 +1223,10 @@
     "name": "Armadillomon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tokomon"
+      {
+        "type": "single",
+        "from": "tokomon"
+      }
     ],
     "evolvesTo": [
       "digmon",
@@ -1032,7 +1239,10 @@
     "name": "Veemon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tsunomon"
+      {
+        "type": "single",
+        "from": "tsunomon"
+      }
     ],
     "evolvesTo": [
       "exveemon",
@@ -1046,7 +1256,10 @@
     "name": "Hawkmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "yokomon"
+      {
+        "type": "single",
+        "from": "yokomon"
+      }
     ],
     "evolvesTo": [
       "firamon",
@@ -1059,7 +1272,10 @@
     "name": "Wormmon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "motimon"
+      {
+        "type": "single",
+        "from": "motimon"
+      }
     ],
     "evolvesTo": [
       "stingmon",
@@ -1071,7 +1287,10 @@
     "name": "Keramon",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tsumemon"
+      {
+        "type": "single",
+        "from": "tsumemon"
+      }
     ],
     "evolvesTo": [
       "dokugumon",
@@ -1085,7 +1304,10 @@
     "name": "Aegiomon",
     "stage": "Champion",
     "evolvesFrom": [
-      "elecmon"
+      {
+        "type": "single",
+        "from": "elecmon"
+      }
     ],
     "evolvesTo": [
       "aegiochusmon",
@@ -1099,9 +1321,18 @@
     "name": "Ikkakumon",
     "stage": "Champion",
     "evolvesFrom": [
-      "gabumon",
-      "gomamon",
-      "salamon"
+      {
+        "type": "single",
+        "from": "gabumon"
+      },
+      {
+        "type": "single",
+        "from": "gomamon"
+      },
+      {
+        "type": "single",
+        "from": "salamon"
+      }
     ],
     "evolvesTo": [
       "whamon",
@@ -1114,9 +1345,18 @@
     "name": "Airdramon",
     "stage": "Champion",
     "evolvesFrom": [
-      "kudamon",
-      "dorumon",
-      "muchomon"
+      {
+        "type": "single",
+        "from": "kudamon"
+      },
+      {
+        "type": "single",
+        "from": "dorumon"
+      },
+      {
+        "type": "single",
+        "from": "muchomon"
+      }
     ],
     "evolvesTo": [
       "hisyaryumon",
@@ -1129,8 +1369,14 @@
     "name": "Angemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "kudamon",
-      "patamon"
+      {
+        "type": "single",
+        "from": "kudamon"
+      },
+      {
+        "type": "single",
+        "from": "patamon"
+      }
     ],
     "evolvesTo": [
       "hippogryphonmon",
@@ -1143,8 +1389,14 @@
     "name": "Kabuterimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "funbeemon",
-      "tentomon"
+      {
+        "type": "single",
+        "from": "funbeemon"
+      },
+      {
+        "type": "single",
+        "from": "tentomon"
+      }
     ],
     "evolvesTo": [
       "lilamon",
@@ -1157,9 +1409,18 @@
     "name": "Gargomon",
     "stage": "Champion",
     "evolvesFrom": [
-      "shoutmon",
-      "terriermon",
-      "toyagumon"
+      {
+        "type": "single",
+        "from": "shoutmon"
+      },
+      {
+        "type": "single",
+        "from": "terriermon"
+      },
+      {
+        "type": "single",
+        "from": "toyagumon"
+      }
     ],
     "evolvesTo": [
       "catchmamemon",
@@ -1171,9 +1432,18 @@
     "name": "Garurumon",
     "stage": "Champion",
     "evolvesFrom": [
-      "lunamon",
-      "gabumon",
-      "tapirmon"
+      {
+        "type": "single",
+        "from": "lunamon"
+      },
+      {
+        "type": "single",
+        "from": "gabumon"
+      },
+      {
+        "type": "single",
+        "from": "tapirmon"
+      }
     ],
     "evolvesTo": [
       "weregarurumon",
@@ -1186,9 +1456,18 @@
     "name": "Ginryumon",
     "stage": "Champion",
     "evolvesFrom": [
-      "kudamon",
-      "ryudamon",
-      "falcomon"
+      {
+        "type": "single",
+        "from": "kudamon"
+      },
+      {
+        "type": "single",
+        "from": "ryudamon"
+      },
+      {
+        "type": "single",
+        "from": "falcomon"
+      }
     ],
     "evolvesTo": [
       "hisyaryumon",
@@ -1200,8 +1479,14 @@
     "name": "Grizzlymon",
     "stage": "Champion",
     "evolvesFrom": [
-      "bearmon",
-      "lopmon"
+      {
+        "type": "single",
+        "from": "bearmon"
+      },
+      {
+        "type": "single",
+        "from": "lopmon"
+      }
     ],
     "evolvesTo": [
       "weregarurumon",
@@ -1213,9 +1498,18 @@
     "name": "Greymon",
     "stage": "Champion",
     "evolvesFrom": [
-      "agumon",
-      "ryudamon",
-      "huckmon"
+      {
+        "type": "single",
+        "from": "agumon"
+      },
+      {
+        "type": "single",
+        "from": "ryudamon"
+      },
+      {
+        "type": "single",
+        "from": "huckmon"
+      }
     ],
     "evolvesTo": [
       "metalgreymon",
@@ -1228,9 +1522,18 @@
     "name": "Coredramon (Blue)",
     "stage": "Champion",
     "evolvesFrom": [
-      "dracomon",
-      "kotemon",
-      "agumon-black"
+      {
+        "type": "single",
+        "from": "dracomon"
+      },
+      {
+        "type": "single",
+        "from": "kotemon"
+      },
+      {
+        "type": "single",
+        "from": "agumon-black"
+      }
     ],
     "evolvesTo": [
       "wingdramon",
@@ -1242,9 +1545,18 @@
     "name": "GeoGreymon",
     "stage": "Champion",
     "evolvesFrom": [
-      "agumon",
-      "guilmon",
-      "huckmon"
+      {
+        "type": "single",
+        "from": "agumon"
+      },
+      {
+        "type": "single",
+        "from": "guilmon"
+      },
+      {
+        "type": "single",
+        "from": "huckmon"
+      }
     ],
     "evolvesTo": [
       "rizegreymon",
@@ -1256,9 +1568,18 @@
     "name": "Strikedramon",
     "stage": "Champion",
     "evolvesFrom": [
-      "gaomon",
-      "monodramon",
-      "agumon-black"
+      {
+        "type": "single",
+        "from": "gaomon"
+      },
+      {
+        "type": "single",
+        "from": "monodramon"
+      },
+      {
+        "type": "single",
+        "from": "agumon-black"
+      }
     ],
     "evolvesTo": [
       "cyberdramon",
@@ -1270,9 +1591,18 @@
     "name": "Snimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "crabmon",
-      "tentomon",
-      "wormmon"
+      {
+        "type": "single",
+        "from": "crabmon"
+      },
+      {
+        "type": "single",
+        "from": "tentomon"
+      },
+      {
+        "type": "single",
+        "from": "wormmon"
+      }
     ],
     "evolvesTo": [
       "okuwamon",
@@ -1285,9 +1615,18 @@
     "name": "ZubaEagermon",
     "stage": "Champion",
     "evolvesFrom": [
-      "gizamon",
-      "shoutmon",
-      "zubamon"
+      {
+        "type": "single",
+        "from": "gizamon"
+      },
+      {
+        "type": "single",
+        "from": "shoutmon"
+      },
+      {
+        "type": "single",
+        "from": "zubamon"
+      }
     ],
     "evolvesTo": [
       "grademon",
@@ -1300,9 +1639,18 @@
     "name": "Sorcermon",
     "stage": "Champion",
     "evolvesFrom": [
-      "lunamon",
-      "kamemon",
-      "kudamon"
+      {
+        "type": "single",
+        "from": "lunamon"
+      },
+      {
+        "type": "single",
+        "from": "kamemon"
+      },
+      {
+        "type": "single",
+        "from": "kudamon"
+      }
     ],
     "evolvesTo": [
       "magnaangemon",
@@ -1314,10 +1662,22 @@
     "name": "Gatomon",
     "stage": "Champion",
     "evolvesFrom": [
-      "chuumon",
-      "salamon",
-      "snowgoblimon",
-      "huckmon"
+      {
+        "type": "single",
+        "from": "chuumon"
+      },
+      {
+        "type": "single",
+        "from": "salamon"
+      },
+      {
+        "type": "single",
+        "from": "snowgoblimon"
+      },
+      {
+        "type": "single",
+        "from": "huckmon"
+      }
     ],
     "evolvesTo": [
       "nefertimon",
@@ -1329,9 +1689,18 @@
     "name": "Dobermon",
     "stage": "Champion",
     "evolvesFrom": [
-      "salamon",
-      "gazimon",
-      "gabumon-black"
+      {
+        "type": "single",
+        "from": "salamon"
+      },
+      {
+        "type": "single",
+        "from": "gazimon"
+      },
+      {
+        "type": "single",
+        "from": "gabumon-black"
+      }
     ],
     "evolvesTo": [
       "matadormon",
@@ -1344,10 +1713,22 @@
     "name": "Birdramon",
     "stage": "Champion",
     "evolvesFrom": [
-      "coronamon",
-      "biyomon",
-      "hyokomon",
-      "muchomon"
+      {
+        "type": "single",
+        "from": "coronamon"
+      },
+      {
+        "type": "single",
+        "from": "biyomon"
+      },
+      {
+        "type": "single",
+        "from": "hyokomon"
+      },
+      {
+        "type": "single",
+        "from": "muchomon"
+      }
     ],
     "evolvesTo": [
       "flaremon",
@@ -1360,8 +1741,14 @@
     "name": "Firamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "coronamon",
-      "hawkmon"
+      {
+        "type": "single",
+        "from": "coronamon"
+      },
+      {
+        "type": "single",
+        "from": "hawkmon"
+      }
     ],
     "evolvesTo": [
       "flaremon",
@@ -1373,9 +1760,18 @@
     "name": "Veedramon",
     "stage": "Champion",
     "evolvesFrom": [
-      "veemon",
-      "dracomon",
-      "salamon"
+      {
+        "type": "single",
+        "from": "veemon"
+      },
+      {
+        "type": "single",
+        "from": "dracomon"
+      },
+      {
+        "type": "single",
+        "from": "salamon"
+      }
     ],
     "evolvesTo": [
       "wingdramon",
@@ -1388,9 +1784,18 @@
     "name": "Buraimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "hyokomon",
-      "penmon",
-      "zubamon"
+      {
+        "type": "single",
+        "from": "hyokomon"
+      },
+      {
+        "type": "single",
+        "from": "penmon"
+      },
+      {
+        "type": "single",
+        "from": "zubamon"
+      }
     ],
     "evolvesTo": [
       "butenmon",
@@ -1402,10 +1807,22 @@
     "name": "Peckmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "hyokomon",
-      "penmon",
-      "muchomon",
-      "falcomon"
+      {
+        "type": "single",
+        "from": "hyokomon"
+      },
+      {
+        "type": "single",
+        "from": "penmon"
+      },
+      {
+        "type": "single",
+        "from": "muchomon"
+      },
+      {
+        "type": "single",
+        "from": "falcomon"
+      }
     ],
     "evolvesTo": [
       "chirinmon",
@@ -1417,10 +1834,22 @@
     "name": "Mojyamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "bearmon",
-      "gomamon",
-      "palmon",
-      "terriermon"
+      {
+        "type": "single",
+        "from": "bearmon"
+      },
+      {
+        "type": "single",
+        "from": "gomamon"
+      },
+      {
+        "type": "single",
+        "from": "palmon"
+      },
+      {
+        "type": "single",
+        "from": "terriermon"
+      }
     ],
     "evolvesTo": [
       "zudomon",
@@ -1433,9 +1862,18 @@
     "name": "Frigimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "lunamon",
-      "gomamon",
-      "snowgoblimon"
+      {
+        "type": "single",
+        "from": "lunamon"
+      },
+      {
+        "type": "single",
+        "from": "gomamon"
+      },
+      {
+        "type": "single",
+        "from": "snowgoblimon"
+      }
     ],
     "evolvesTo": [
       "crescemon",
@@ -1449,10 +1887,22 @@
     "name": "Unimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "patamon",
-      "tapirmon",
-      "biyomon",
-      "elecmon"
+      {
+        "type": "single",
+        "from": "patamon"
+      },
+      {
+        "type": "single",
+        "from": "tapirmon"
+      },
+      {
+        "type": "single",
+        "from": "biyomon"
+      },
+      {
+        "type": "single",
+        "from": "elecmon"
+      }
     ],
     "evolvesTo": [
       "hippogryphonmon",
@@ -1464,9 +1914,18 @@
     "name": "Raptordramon",
     "stage": "Champion",
     "evolvesFrom": [
-      "agumon",
-      "dorumon",
-      "monodramon"
+      {
+        "type": "single",
+        "from": "agumon"
+      },
+      {
+        "type": "single",
+        "from": "dorumon"
+      },
+      {
+        "type": "single",
+        "from": "monodramon"
+      }
     ],
     "evolvesTo": [
       "grademon",
@@ -1478,9 +1937,18 @@
     "name": "Deputymon",
     "stage": "Champion",
     "evolvesFrom": [
-      "lalamon",
-      "kotemon",
-      "toyagumon"
+      {
+        "type": "single",
+        "from": "lalamon"
+      },
+      {
+        "type": "single",
+        "from": "kotemon"
+      },
+      {
+        "type": "single",
+        "from": "toyagumon"
+      }
     ],
     "evolvesTo": [
       "pandamon",
@@ -1492,9 +1960,18 @@
     "name": "Leomon",
     "stage": "Champion",
     "evolvesFrom": [
-      "gaomon",
-      "bearmon",
-      "lopmon"
+      {
+        "type": "single",
+        "from": "gaomon"
+      },
+      {
+        "type": "single",
+        "from": "bearmon"
+      },
+      {
+        "type": "single",
+        "from": "lopmon"
+      }
     ],
     "evolvesTo": [
       "flaremon",
@@ -1507,9 +1984,18 @@
     "name": "Reppamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "kudamon",
-      "ryudamon",
-      "renamon"
+      {
+        "type": "single",
+        "from": "kudamon"
+      },
+      {
+        "type": "single",
+        "from": "ryudamon"
+      },
+      {
+        "type": "single",
+        "from": "renamon"
+      }
     ],
     "evolvesTo": [
       "chirinmon",
@@ -1522,9 +2008,18 @@
     "name": "Icemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "lunamon",
-      "snowgoblimon",
-      "gotsumon"
+      {
+        "type": "single",
+        "from": "lunamon"
+      },
+      {
+        "type": "single",
+        "from": "snowgoblimon"
+      },
+      {
+        "type": "single",
+        "from": "gotsumon"
+      }
     ],
     "evolvesTo": [
       "crescemon",
@@ -1536,9 +2031,18 @@
     "name": "Wizardmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "impmon",
-      "biyomon",
-      "dracmon"
+      {
+        "type": "single",
+        "from": "impmon"
+      },
+      {
+        "type": "single",
+        "from": "biyomon"
+      },
+      {
+        "type": "single",
+        "from": "dracmon"
+      }
     ],
     "evolvesTo": [
       "datamon",
@@ -1550,8 +2054,14 @@
     "name": "Witchmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "impmon",
-      "shamamon"
+      {
+        "type": "single",
+        "from": "impmon"
+      },
+      {
+        "type": "single",
+        "from": "shamamon"
+      }
     ],
     "evolvesTo": [
       "ladydevimon",
@@ -1563,9 +2073,18 @@
     "name": "Gaogamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "gaomon",
-      "bearmon",
-      "gazimon"
+      {
+        "type": "single",
+        "from": "gaomon"
+      },
+      {
+        "type": "single",
+        "from": "bearmon"
+      },
+      {
+        "type": "single",
+        "from": "gazimon"
+      }
     ],
     "evolvesTo": [
       "machgaogamon",
@@ -1577,9 +2096,18 @@
     "name": "Gawappamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "kamemon",
-      "crabmon",
-      "terriermon"
+      {
+        "type": "single",
+        "from": "kamemon"
+      },
+      {
+        "type": "single",
+        "from": "crabmon"
+      },
+      {
+        "type": "single",
+        "from": "terriermon"
+      }
     ],
     "evolvesTo": [
       "shaujinmon",
@@ -1591,9 +2119,18 @@
     "name": "Kiwimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "floramon",
-      "penmon",
-      "falcomon"
+      {
+        "type": "single",
+        "from": "floramon"
+      },
+      {
+        "type": "single",
+        "from": "penmon"
+      },
+      {
+        "type": "single",
+        "from": "falcomon"
+      }
     ],
     "evolvesTo": [
       "lilamon",
@@ -1606,9 +2143,18 @@
     "name": "Kyubimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "gabumon",
-      "tapirmon",
-      "renamon"
+      {
+        "type": "single",
+        "from": "gabumon"
+      },
+      {
+        "type": "single",
+        "from": "tapirmon"
+      },
+      {
+        "type": "single",
+        "from": "renamon"
+      }
     ],
     "evolvesTo": [
       "bluemeramon",
@@ -1621,9 +2167,18 @@
     "name": "Clockmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "hagurumon",
-      "impmon",
-      "kokuwamon"
+      {
+        "type": "single",
+        "from": "hagurumon"
+      },
+      {
+        "type": "single",
+        "from": "impmon"
+      },
+      {
+        "type": "single",
+        "from": "kokuwamon"
+      }
     ],
     "evolvesTo": [
       "extyrannomon",
@@ -1636,8 +2191,14 @@
     "name": "Centarumon",
     "stage": "Champion",
     "evolvesFrom": [
-      "patamon",
-      "kokuwamon"
+      {
+        "type": "single",
+        "from": "patamon"
+      },
+      {
+        "type": "single",
+        "from": "kokuwamon"
+      }
     ],
     "evolvesTo": [
       "andromon",
@@ -1649,10 +2210,22 @@
     "name": "Sunflowmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "lalamon",
-      "tentomon",
-      "renamon",
-      "floramon"
+      {
+        "type": "single",
+        "from": "lalamon"
+      },
+      {
+        "type": "single",
+        "from": "tentomon"
+      },
+      {
+        "type": "single",
+        "from": "renamon"
+      },
+      {
+        "type": "single",
+        "from": "floramon"
+      }
     ],
     "evolvesTo": [
       "lilamon",
@@ -1665,10 +2238,22 @@
     "name": "Seadramon",
     "stage": "Champion",
     "evolvesFrom": [
-      "dracomon",
-      "betamon",
-      "elecmon",
-      "otamamon"
+      {
+        "type": "single",
+        "from": "dracomon"
+      },
+      {
+        "type": "single",
+        "from": "betamon"
+      },
+      {
+        "type": "single",
+        "from": "elecmon"
+      },
+      {
+        "type": "single",
+        "from": "otamamon"
+      }
     ],
     "evolvesTo": [
       "whamon",
@@ -1683,10 +2268,22 @@
     "name": "Coelamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "crabmon",
-      "ryudamon",
-      "betamon",
-      "syakomon"
+      {
+        "type": "single",
+        "from": "crabmon"
+      },
+      {
+        "type": "single",
+        "from": "ryudamon"
+      },
+      {
+        "type": "single",
+        "from": "betamon"
+      },
+      {
+        "type": "single",
+        "from": "syakomon"
+      }
     ],
     "evolvesTo": [
       "waruseadramon",
@@ -1700,9 +2297,18 @@
     "name": "Shellmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "kamemon",
-      "crabmon",
-      "syakomon"
+      {
+        "type": "single",
+        "from": "kamemon"
+      },
+      {
+        "type": "single",
+        "from": "crabmon"
+      },
+      {
+        "type": "single",
+        "from": "syakomon"
+      }
     ],
     "evolvesTo": [
       "whamon",
@@ -1714,9 +2320,18 @@
     "name": "Starmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "dracmon",
-      "gotsumon",
-      "solarmon"
+      {
+        "type": "single",
+        "from": "dracmon"
+      },
+      {
+        "type": "single",
+        "from": "gotsumon"
+      },
+      {
+        "type": "single",
+        "from": "solarmon"
+      }
     ],
     "evolvesTo": [
       "volcanomon",
@@ -1729,9 +2344,18 @@
     "name": "Tankmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "hagurumon",
-      "zubamon",
-      "toyagumon"
+      {
+        "type": "single",
+        "from": "hagurumon"
+      },
+      {
+        "type": "single",
+        "from": "zubamon"
+      },
+      {
+        "type": "single",
+        "from": "toyagumon"
+      }
     ],
     "evolvesTo": [
       "bigmamemon",
@@ -1743,9 +2367,18 @@
     "name": "MudFrigimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "lalamon",
-      "gotsumon",
-      "lopmon"
+      {
+        "type": "single",
+        "from": "lalamon"
+      },
+      {
+        "type": "single",
+        "from": "gotsumon"
+      },
+      {
+        "type": "single",
+        "from": "lopmon"
+      }
     ],
     "evolvesTo": [
       "deramon",
@@ -1757,9 +2390,18 @@
     "name": "Dinohyumon",
     "stage": "Champion",
     "evolvesFrom": [
-      "kamemon",
-      "kotemon",
-      "hyokomon"
+      {
+        "type": "single",
+        "from": "kamemon"
+      },
+      {
+        "type": "single",
+        "from": "kotemon"
+      },
+      {
+        "type": "single",
+        "from": "hyokomon"
+      }
     ],
     "evolvesTo": [
       "shaujinmon",
@@ -1771,8 +2413,14 @@
     "name": "Tyrannomon",
     "stage": "Champion",
     "evolvesFrom": [
-      "guilmon",
-      "dracomon"
+      {
+        "type": "single",
+        "from": "guilmon"
+      },
+      {
+        "type": "single",
+        "from": "dracomon"
+      }
     ],
     "evolvesTo": [
       "extyrannomon",
@@ -1785,10 +2433,22 @@
     "name": "Turuiemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "gaomon",
-      "lalamon",
-      "kotemon",
-      "lopmon"
+      {
+        "type": "single",
+        "from": "gaomon"
+      },
+      {
+        "type": "single",
+        "from": "lalamon"
+      },
+      {
+        "type": "single",
+        "from": "kotemon"
+      },
+      {
+        "type": "single",
+        "from": "lopmon"
+      }
     ],
     "evolvesTo": [
       "matadormon",
@@ -1800,9 +2460,18 @@
     "name": "Togemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "lalamon",
-      "palmon",
-      "floramon"
+      {
+        "type": "single",
+        "from": "lalamon"
+      },
+      {
+        "type": "single",
+        "from": "palmon"
+      },
+      {
+        "type": "single",
+        "from": "floramon"
+      }
     ],
     "evolvesTo": [
       "lillymon",
@@ -1814,9 +2483,18 @@
     "name": "Drimogemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "dorumon",
-      "gabumon",
-      "salamon"
+      {
+        "type": "single",
+        "from": "dorumon"
+      },
+      {
+        "type": "single",
+        "from": "gabumon"
+      },
+      {
+        "type": "single",
+        "from": "salamon"
+      }
     ],
     "evolvesTo": [
       "triceramon",
@@ -1828,9 +2506,18 @@
     "name": "Dorugamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "dorumon",
-      "gazimon",
-      "gabumon-black"
+      {
+        "type": "single",
+        "from": "dorumon"
+      },
+      {
+        "type": "single",
+        "from": "gazimon"
+      },
+      {
+        "type": "single",
+        "from": "gabumon-black"
+      }
     ],
     "evolvesTo": [
       "rizegreymon",
@@ -1843,9 +2530,18 @@
     "name": "BaoHuckmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "coronamon",
-      "gazimon",
-      "huckmon"
+      {
+        "type": "single",
+        "from": "coronamon"
+      },
+      {
+        "type": "single",
+        "from": "gazimon"
+      },
+      {
+        "type": "single",
+        "from": "huckmon"
+      }
     ],
     "evolvesTo": [
       "rizegreymon",
@@ -1857,8 +2553,14 @@
     "name": "Blimpmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "hagurumon",
-      "toyagumon"
+      {
+        "type": "single",
+        "from": "hagurumon"
+      },
+      {
+        "type": "single",
+        "from": "toyagumon"
+      }
     ],
     "evolvesTo": [
       "locomon",
@@ -1870,9 +2572,18 @@
     "name": "Meramon",
     "stage": "Champion",
     "evolvesFrom": [
-      "coronamon",
-      "tapirmon",
-      "solarmon"
+      {
+        "type": "single",
+        "from": "coronamon"
+      },
+      {
+        "type": "single",
+        "from": "tapirmon"
+      },
+      {
+        "type": "single",
+        "from": "solarmon"
+      }
     ],
     "evolvesTo": [
       "bigmamemon",
@@ -1884,9 +2595,18 @@
     "name": "Monochromon",
     "stage": "Champion",
     "evolvesFrom": [
-      "ryudamon",
-      "snowgoblimon",
-      "gotsumon"
+      {
+        "type": "single",
+        "from": "ryudamon"
+      },
+      {
+        "type": "single",
+        "from": "snowgoblimon"
+      },
+      {
+        "type": "single",
+        "from": "gotsumon"
+      }
     ],
     "evolvesTo": [
       "triceramon",
@@ -1898,9 +2618,18 @@
     "name": "Lekismon",
     "stage": "Champion",
     "evolvesFrom": [
-      "lunamon",
-      "renamon",
-      "terriermon"
+      {
+        "type": "single",
+        "from": "lunamon"
+      },
+      {
+        "type": "single",
+        "from": "renamon"
+      },
+      {
+        "type": "single",
+        "from": "terriermon"
+      }
     ],
     "evolvesTo": [
       "crescemon",
@@ -1912,9 +2641,18 @@
     "name": "IceDevimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "demidevimon",
-      "gomamon",
-      "snowgoblimon"
+      {
+        "type": "single",
+        "from": "demidevimon"
+      },
+      {
+        "type": "single",
+        "from": "gomamon"
+      },
+      {
+        "type": "single",
+        "from": "snowgoblimon"
+      }
     ],
     "evolvesTo": [
       "crescemon",
@@ -1927,9 +2665,18 @@
     "name": "Wendigomon",
     "stage": "Champion",
     "evolvesFrom": [
-      "goblimon",
-      "keramon",
-      "lopmon"
+      {
+        "type": "single",
+        "from": "goblimon"
+      },
+      {
+        "type": "single",
+        "from": "keramon"
+      },
+      {
+        "type": "single",
+        "from": "lopmon"
+      }
     ],
     "evolvesTo": [
       "arukenimon",
@@ -1941,9 +2688,18 @@
     "name": "Woodmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "palmon",
-      "mushroomon",
-      "floramon"
+      {
+        "type": "single",
+        "from": "palmon"
+      },
+      {
+        "type": "single",
+        "from": "mushroomon"
+      },
+      {
+        "type": "single",
+        "from": "floramon"
+      }
     ],
     "evolvesTo": [
       "cherrymon",
@@ -1955,8 +2711,14 @@
     "name": "Ogremon",
     "stage": "Champion",
     "evolvesFrom": [
-      "demidevimon",
-      "goblimon"
+      {
+        "type": "single",
+        "from": "demidevimon"
+      },
+      {
+        "type": "single",
+        "from": "goblimon"
+      }
     ],
     "evolvesTo": [
       "skullsatamon",
@@ -1968,10 +2730,22 @@
     "name": "Octomon",
     "stage": "Champion",
     "evolvesFrom": [
-      "kamemon",
-      "crabmon",
-      "keramon",
-      "syakomon"
+      {
+        "type": "single",
+        "from": "kamemon"
+      },
+      {
+        "type": "single",
+        "from": "crabmon"
+      },
+      {
+        "type": "single",
+        "from": "keramon"
+      },
+      {
+        "type": "single",
+        "from": "syakomon"
+      }
     ],
     "evolvesTo": [
       "dragomon",
@@ -1983,8 +2757,14 @@
     "name": "Guardromon",
     "stage": "Champion",
     "evolvesFrom": [
-      "hagurumon",
-      "gotsumon"
+      {
+        "type": "single",
+        "from": "hagurumon"
+      },
+      {
+        "type": "single",
+        "from": "gotsumon"
+      }
     ],
     "evolvesTo": [
       "catchmamemon",
@@ -1996,9 +2776,18 @@
     "name": "ShellNumemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "kamemon",
-      "otamamon",
-      "syakomon"
+      {
+        "type": "single",
+        "from": "kamemon"
+      },
+      {
+        "type": "single",
+        "from": "otamamon"
+      },
+      {
+        "type": "single",
+        "from": "syakomon"
+      }
     ],
     "evolvesTo": [
       "orochimon",
@@ -2011,9 +2800,18 @@
     "name": "Growlmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "guilmon",
-      "coronamon",
-      "huckmon"
+      {
+        "type": "single",
+        "from": "guilmon"
+      },
+      {
+        "type": "single",
+        "from": "coronamon"
+      },
+      {
+        "type": "single",
+        "from": "huckmon"
+      }
     ],
     "evolvesTo": [
       "wargrowlmon",
@@ -2025,9 +2823,18 @@
     "name": "Kuwagamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "tentomon",
-      "elecmon",
-      "kokuwamon"
+      {
+        "type": "single",
+        "from": "tentomon"
+      },
+      {
+        "type": "single",
+        "from": "elecmon"
+      },
+      {
+        "type": "single",
+        "from": "kokuwamon"
+      }
     ],
     "evolvesTo": [
       "cherrymon",
@@ -2040,9 +2847,18 @@
     "name": "Gekomon",
     "stage": "Champion",
     "evolvesFrom": [
-      "chuumon",
-      "elecmon",
-      "otamamon"
+      {
+        "type": "single",
+        "from": "chuumon"
+      },
+      {
+        "type": "single",
+        "from": "elecmon"
+      },
+      {
+        "type": "single",
+        "from": "otamamon"
+      }
     ],
     "evolvesTo": [
       "sirenmon",
@@ -2054,9 +2870,18 @@
     "name": "Geremon",
     "stage": "Champion",
     "evolvesFrom": [
-      "chuumon",
-      "gabumon",
-      "gizamon"
+      {
+        "type": "single",
+        "from": "chuumon"
+      },
+      {
+        "type": "single",
+        "from": "gabumon"
+      },
+      {
+        "type": "single",
+        "from": "gizamon"
+      }
     ],
     "evolvesTo": [
       "catchmamemon",
@@ -2068,8 +2893,14 @@
     "name": "Coredramon (Green)",
     "stage": "Champion",
     "evolvesFrom": [
-      "agumon",
-      "dracomon"
+      {
+        "type": "single",
+        "from": "agumon"
+      },
+      {
+        "type": "single",
+        "from": "dracomon"
+      }
     ],
     "evolvesTo": [
       "wargrowlmon",
@@ -2081,8 +2912,14 @@
     "name": "GoldNumemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "funbeemon",
-      "solarmon"
+      {
+        "type": "single",
+        "from": "funbeemon"
+      },
+      {
+        "type": "single",
+        "from": "solarmon"
+      }
     ],
     "evolvesTo": [
       "waruseadramon",
@@ -2094,9 +2931,18 @@
     "name": "Golemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "goblimon",
-      "gotsumon",
-      "armadillomon"
+      {
+        "type": "single",
+        "from": "goblimon"
+      },
+      {
+        "type": "single",
+        "from": "gotsumon"
+      },
+      {
+        "type": "single",
+        "from": "armadillomon"
+      }
     ],
     "evolvesTo": [
       "volcanomon",
@@ -2109,8 +2955,14 @@
     "name": "Cyclonemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "monodramon",
-      "gizamon"
+      {
+        "type": "single",
+        "from": "monodramon"
+      },
+      {
+        "type": "single",
+        "from": "gizamon"
+      }
     ],
     "evolvesTo": [
       "grademon",
@@ -2122,11 +2974,26 @@
     "name": "Sangloupmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "impmon",
-      "dorumon",
-      "salamon",
-      "dracmon",
-      "gazimon"
+      {
+        "type": "single",
+        "from": "impmon"
+      },
+      {
+        "type": "single",
+        "from": "dorumon"
+      },
+      {
+        "type": "single",
+        "from": "salamon"
+      },
+      {
+        "type": "single",
+        "from": "dracmon"
+      },
+      {
+        "type": "single",
+        "from": "gazimon"
+      }
     ],
     "evolvesTo": [
       "matadormon",
@@ -2139,9 +3006,18 @@
     "name": "Sukamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "chuumon",
-      "dracmon",
-      "mushroomon"
+      {
+        "type": "single",
+        "from": "chuumon"
+      },
+      {
+        "type": "single",
+        "from": "dracmon"
+      },
+      {
+        "type": "single",
+        "from": "mushroomon"
+      }
     ],
     "evolvesTo": [
       "monzaemon",
@@ -2154,9 +3030,18 @@
     "name": "Tuskmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "goblimon",
-      "betamon",
-      "agumon-black"
+      {
+        "type": "single",
+        "from": "goblimon"
+      },
+      {
+        "type": "single",
+        "from": "betamon"
+      },
+      {
+        "type": "single",
+        "from": "agumon-black"
+      }
     ],
     "evolvesTo": [
       "triceramon",
@@ -2168,10 +3053,22 @@
     "name": "Devimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "impmon",
-      "demidevimon",
-      "betamon",
-      "agumon-black"
+      {
+        "type": "single",
+        "from": "impmon"
+      },
+      {
+        "type": "single",
+        "from": "demidevimon"
+      },
+      {
+        "type": "single",
+        "from": "betamon"
+      },
+      {
+        "type": "single",
+        "from": "agumon-black"
+      }
     ],
     "evolvesTo": [
       "myotismon",
@@ -2185,9 +3082,18 @@
     "name": "Deltamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "goblimon",
-      "dracomon",
-      "monodramon"
+      {
+        "type": "single",
+        "from": "goblimon"
+      },
+      {
+        "type": "single",
+        "from": "dracomon"
+      },
+      {
+        "type": "single",
+        "from": "monodramon"
+      }
     ],
     "evolvesTo": [
       "orochimon",
@@ -2201,9 +3107,18 @@
     "name": "Dokugumon",
     "stage": "Champion",
     "evolvesFrom": [
-      "funbeemon",
-      "wormmon",
-      "keramon"
+      {
+        "type": "single",
+        "from": "funbeemon"
+      },
+      {
+        "type": "single",
+        "from": "wormmon"
+      },
+      {
+        "type": "single",
+        "from": "keramon"
+      }
     ],
     "evolvesTo": [
       "arukenimon",
@@ -2216,8 +3131,14 @@
     "name": "Nanimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "gaomon",
-      "mushroomon"
+      {
+        "type": "single",
+        "from": "gaomon"
+      },
+      {
+        "type": "single",
+        "from": "mushroomon"
+      }
     ],
     "evolvesTo": [
       "volcanomon",
@@ -2230,9 +3151,18 @@
     "name": "Numemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "agumon",
-      "betamon",
-      "otamamon"
+      {
+        "type": "single",
+        "from": "agumon"
+      },
+      {
+        "type": "single",
+        "from": "betamon"
+      },
+      {
+        "type": "single",
+        "from": "otamamon"
+      }
     ],
     "evolvesTo": [
       "monzaemon",
@@ -2244,9 +3174,18 @@
     "name": "Bakemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "impmon",
-      "demidevimon",
-      "tapirmon"
+      {
+        "type": "single",
+        "from": "impmon"
+      },
+      {
+        "type": "single",
+        "from": "demidevimon"
+      },
+      {
+        "type": "single",
+        "from": "tapirmon"
+      }
     ],
     "evolvesTo": [
       "myotismon",
@@ -2259,9 +3198,18 @@
     "name": "Hyogamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "lunamon",
-      "gomamon",
-      "snowgoblimon"
+      {
+        "type": "single",
+        "from": "lunamon"
+      },
+      {
+        "type": "single",
+        "from": "gomamon"
+      },
+      {
+        "type": "single",
+        "from": "snowgoblimon"
+      }
     ],
     "evolvesTo": [
       "zudomon",
@@ -2273,9 +3221,18 @@
     "name": "Fugamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "shamamon",
-      "muchomon",
-      "gabumon-black"
+      {
+        "type": "single",
+        "from": "shamamon"
+      },
+      {
+        "type": "single",
+        "from": "muchomon"
+      },
+      {
+        "type": "single",
+        "from": "gabumon-black"
+      }
     ],
     "evolvesTo": [
       "volcanomon",
@@ -2287,9 +3244,18 @@
     "name": "Flymon",
     "stage": "Champion",
     "evolvesFrom": [
-      "funbeemon",
-      "gizamon",
-      "mushroomon"
+      {
+        "type": "single",
+        "from": "funbeemon"
+      },
+      {
+        "type": "single",
+        "from": "gizamon"
+      },
+      {
+        "type": "single",
+        "from": "mushroomon"
+      }
     ],
     "evolvesTo": [
       "megadramon",
@@ -2302,9 +3268,18 @@
     "name": "PlatinumSukamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "chuumon",
-      "palmon",
-      "otamamon"
+      {
+        "type": "single",
+        "from": "chuumon"
+      },
+      {
+        "type": "single",
+        "from": "palmon"
+      },
+      {
+        "type": "single",
+        "from": "otamamon"
+      }
     ],
     "evolvesTo": [
       "vademon",
@@ -2316,9 +3291,18 @@
     "name": "BlackGatomon",
     "stage": "Champion",
     "evolvesFrom": [
-      "chuumon",
-      "gazimon",
-      "gabumon-black"
+      {
+        "type": "single",
+        "from": "chuumon"
+      },
+      {
+        "type": "single",
+        "from": "gazimon"
+      },
+      {
+        "type": "single",
+        "from": "gabumon-black"
+      }
     ],
     "evolvesTo": [
       "pandamon",
@@ -2331,9 +3315,18 @@
     "name": "Vegiemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "palmon",
-      "betamon",
-      "floramon"
+      {
+        "type": "single",
+        "from": "palmon"
+      },
+      {
+        "type": "single",
+        "from": "betamon"
+      },
+      {
+        "type": "single",
+        "from": "floramon"
+      }
     ],
     "evolvesTo": [
       "shogungekomon",
@@ -2345,9 +3338,18 @@
     "name": "Minotarumon",
     "stage": "Champion",
     "evolvesFrom": [
-      "shamamon",
-      "lopmon",
-      "gabumon-black"
+      {
+        "type": "single",
+        "from": "shamamon"
+      },
+      {
+        "type": "single",
+        "from": "lopmon"
+      },
+      {
+        "type": "single",
+        "from": "gabumon-black"
+      }
     ],
     "evolvesTo": [
       "triceramon",
@@ -2359,9 +3361,18 @@
     "name": "Musyamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "kotemon",
-      "shamamon",
-      "zubamon"
+      {
+        "type": "single",
+        "from": "kotemon"
+      },
+      {
+        "type": "single",
+        "from": "shamamon"
+      },
+      {
+        "type": "single",
+        "from": "zubamon"
+      }
     ],
     "evolvesTo": [
       "grademon",
@@ -2373,9 +3384,18 @@
     "name": "Mekanorimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "hagurumon",
-      "kokuwamon",
-      "keramon"
+      {
+        "type": "single",
+        "from": "hagurumon"
+      },
+      {
+        "type": "single",
+        "from": "kokuwamon"
+      },
+      {
+        "type": "single",
+        "from": "keramon"
+      }
     ],
     "evolvesTo": [
       "bigmamemon",
@@ -2387,9 +3407,18 @@
     "name": "Raremon",
     "stage": "Champion",
     "evolvesFrom": [
-      "crabmon",
-      "toyagumon",
-      "syakomon"
+      {
+        "type": "single",
+        "from": "crabmon"
+      },
+      {
+        "type": "single",
+        "from": "toyagumon"
+      },
+      {
+        "type": "single",
+        "from": "syakomon"
+      }
     ],
     "evolvesTo": [
       "dragomon",
@@ -2403,9 +3432,18 @@
     "name": "Waspmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "funbeemon",
-      "tentomon",
-      "kokuwamon"
+      {
+        "type": "single",
+        "from": "funbeemon"
+      },
+      {
+        "type": "single",
+        "from": "tentomon"
+      },
+      {
+        "type": "single",
+        "from": "kokuwamon"
+      }
     ],
     "evolvesTo": [
       "rapidmon",
@@ -2417,9 +3455,18 @@
     "name": "Aquilamon",
     "stage": "Champion",
     "evolvesFrom": [
-      "biyomon",
-      "penmon",
-      "hawkmon"
+      {
+        "type": "single",
+        "from": "biyomon"
+      },
+      {
+        "type": "single",
+        "from": "penmon"
+      },
+      {
+        "type": "single",
+        "from": "hawkmon"
+      }
     ],
     "evolvesTo": [
       "garudamon",
@@ -2432,9 +3479,18 @@
     "name": "Ankylomon",
     "stage": "Champion",
     "evolvesFrom": [
-      "gizamon",
-      "zubamon",
-      "armadillomon"
+      {
+        "type": "single",
+        "from": "gizamon"
+      },
+      {
+        "type": "single",
+        "from": "zubamon"
+      },
+      {
+        "type": "single",
+        "from": "armadillomon"
+      }
     ],
     "evolvesTo": [
       "shakkoumon",
@@ -2446,9 +3502,18 @@
     "name": "ExVeemon",
     "stage": "Champion",
     "evolvesFrom": [
-      "guilmon",
-      "dorumon",
-      "veemon"
+      {
+        "type": "single",
+        "from": "guilmon"
+      },
+      {
+        "type": "single",
+        "from": "dorumon"
+      },
+      {
+        "type": "single",
+        "from": "veemon"
+      }
     ],
     "evolvesTo": [
       "dinobeemon",
@@ -2460,9 +3525,18 @@
     "name": "Guardromon (Gold)",
     "stage": "Champion",
     "evolvesFrom": [
-      "shoutmon",
-      "zubamon",
-      "solarmon"
+      {
+        "type": "single",
+        "from": "shoutmon"
+      },
+      {
+        "type": "single",
+        "from": "zubamon"
+      },
+      {
+        "type": "single",
+        "from": "solarmon"
+      }
     ],
     "evolvesTo": [
       "duramon",
@@ -2474,8 +3548,14 @@
     "name": "Stingmon",
     "stage": "Champion",
     "evolvesFrom": [
-      "funbeemon",
-      "wormmon"
+      {
+        "type": "single",
+        "from": "funbeemon"
+      },
+      {
+        "type": "single",
+        "from": "wormmon"
+      }
     ],
     "evolvesTo": [
       "okuwamon",
@@ -2488,9 +3568,18 @@
     "name": "Kurisarimon",
     "stage": "Champion",
     "evolvesFrom": [
-      "palmon",
-      "monodramon",
-      "keramon"
+      {
+        "type": "single",
+        "from": "palmon"
+      },
+      {
+        "type": "single",
+        "from": "monodramon"
+      },
+      {
+        "type": "single",
+        "from": "keramon"
+      }
     ],
     "evolvesTo": [
       "dragomon",
@@ -2503,7 +3592,10 @@
     "name": "Submarimon",
     "stage": "Armor",
     "evolvesFrom": [
-      "armadillomon"
+      {
+        "type": "single",
+        "from": "armadillomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -2511,7 +3603,10 @@
     "name": "Shurimon",
     "stage": "Armor",
     "evolvesFrom": [
-      "hawkmon"
+      {
+        "type": "single",
+        "from": "hawkmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -2519,7 +3614,10 @@
     "name": "Digmon",
     "stage": "Armor",
     "evolvesFrom": [
-      "armadillomon"
+      {
+        "type": "single",
+        "from": "armadillomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -2527,7 +3625,10 @@
     "name": "Nefertimon",
     "stage": "Armor",
     "evolvesFrom": [
-      "gatomon"
+      {
+        "type": "single",
+        "from": "gatomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -2535,7 +3636,10 @@
     "name": "Flamedramon",
     "stage": "Armor",
     "evolvesFrom": [
-      "veemon"
+      {
+        "type": "single",
+        "from": "veemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -2543,7 +3647,10 @@
     "name": "Pegasusmon",
     "stage": "Armor",
     "evolvesFrom": [
-      "patamon"
+      {
+        "type": "single",
+        "from": "patamon"
+      }
     ],
     "evolvesTo": []
   },
@@ -2551,7 +3658,10 @@
     "name": "Halsemon",
     "stage": "Armor",
     "evolvesFrom": [
-      "hawkmon"
+      {
+        "type": "single",
+        "from": "hawkmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -2559,7 +3669,10 @@
     "name": "Lighdramon",
     "stage": "Armor",
     "evolvesFrom": [
-      "veemon"
+      {
+        "type": "single",
+        "from": "veemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -2567,8 +3680,14 @@
     "name": "Agunimon",
     "stage": "Hybrid",
     "evolvesFrom": [
-      "coronamon",
-      "burninggreymon"
+      {
+        "type": "single",
+        "from": "coronamon"
+      },
+      {
+        "type": "single",
+        "from": "burninggreymon"
+      }
     ],
     "evolvesTo": [
       "aldamon",
@@ -2579,8 +3698,14 @@
     "name": "Lobomon",
     "stage": "Hybrid",
     "evolvesFrom": [
-      "kudamon",
-      "kendogarurumon"
+      {
+        "type": "single",
+        "from": "kudamon"
+      },
+      {
+        "type": "single",
+        "from": "kendogarurumon"
+      }
     ],
     "evolvesTo": [
       "beowolfmon",
@@ -2591,8 +3716,14 @@
     "name": "Lanamon",
     "stage": "Hybrid",
     "evolvesFrom": [
-      "calmaramon",
-      "gizamon"
+      {
+        "type": "single",
+        "from": "calmaramon"
+      },
+      {
+        "type": "single",
+        "from": "gizamon"
+      }
     ],
     "evolvesTo": [
       "calmaramon"
@@ -2602,7 +3733,10 @@
     "name": "BurningGreymon",
     "stage": "Hybrid",
     "evolvesFrom": [
-      "agunimon"
+      {
+        "type": "single",
+        "from": "agunimon"
+      }
     ],
     "evolvesTo": [
       "aldamon",
@@ -2613,7 +3747,10 @@
     "name": "Calmaramon",
     "stage": "Hybrid",
     "evolvesFrom": [
-      "lanamon"
+      {
+        "type": "single",
+        "from": "lanamon"
+      }
     ],
     "evolvesTo": [
       "lanamon"
@@ -2623,7 +3760,10 @@
     "name": "KendoGarurumon",
     "stage": "Hybrid",
     "evolvesFrom": [
-      "lobomon"
+      {
+        "type": "single",
+        "from": "lobomon"
+      }
     ],
     "evolvesTo": [
       "beowolfmon",
@@ -2634,7 +3774,10 @@
     "name": "Aegiochusmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "aegiomon"
+      {
+        "type": "single",
+        "from": "aegiomon"
+      }
     ],
     "evolvesTo": [
       "jupitermon"
@@ -2644,7 +3787,10 @@
     "name": "Aegiochusmon: Green",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "aegiomon"
+      {
+        "type": "single",
+        "from": "aegiomon"
+      }
     ],
     "evolvesTo": [
       "jupitermon"
@@ -2654,7 +3800,10 @@
     "name": "Aegiochusmon: Dark",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "aegiomon"
+      {
+        "type": "single",
+        "from": "aegiomon"
+      }
     ],
     "evolvesTo": [
       "chronomon-dm"
@@ -2664,7 +3813,10 @@
     "name": "Aegiochusmon: Blue",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "aegiomon"
+      {
+        "type": "single",
+        "from": "aegiomon"
+      }
     ],
     "evolvesTo": [
       "jupitermon"
@@ -2674,7 +3826,10 @@
     "name": "Aegiochusmon: Holy",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "aegiomon"
+      {
+        "type": "single",
+        "from": "aegiomon"
+      }
     ],
     "evolvesTo": [
       "jupitermon"
@@ -2684,9 +3839,18 @@
     "name": "MegaKabuterimon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "kabuterimon",
-      "flymon",
-      "dokugumon"
+      {
+        "type": "single",
+        "from": "kabuterimon"
+      },
+      {
+        "type": "single",
+        "from": "flymon"
+      },
+      {
+        "type": "single",
+        "from": "dokugumon"
+      }
     ],
     "evolvesTo": [
       "tyrantkabuterimon",
@@ -2697,9 +3861,18 @@
     "name": "Andromon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "guardromon",
-      "centarumon",
-      "clockmon"
+      {
+        "type": "single",
+        "from": "guardromon"
+      },
+      {
+        "type": "single",
+        "from": "centarumon"
+      },
+      {
+        "type": "single",
+        "from": "clockmon"
+      }
     ],
     "evolvesTo": [
       "hiandromon",
@@ -2711,9 +3884,18 @@
     "name": "Wingdramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "coredramon-blue",
-      "veedramon",
-      "greymon-blue"
+      {
+        "type": "single",
+        "from": "coredramon-blue"
+      },
+      {
+        "type": "single",
+        "from": "veedramon"
+      },
+      {
+        "type": "single",
+        "from": "greymon-blue"
+      }
     ],
     "evolvesTo": [
       "shinegreymon",
@@ -2725,9 +3907,18 @@
     "name": "AeroVeedramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "airdramon",
-      "coredramon-blue",
-      "veedramon"
+      {
+        "type": "single",
+        "from": "airdramon"
+      },
+      {
+        "type": "single",
+        "from": "coredramon-blue"
+      },
+      {
+        "type": "single",
+        "from": "veedramon"
+      }
     ],
     "evolvesTo": [
       "goldramon",
@@ -2739,9 +3930,18 @@
     "name": "ExTyrannomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "tyrannomon",
-      "clockmon",
-      "raremon"
+      {
+        "type": "single",
+        "from": "tyrannomon"
+      },
+      {
+        "type": "single",
+        "from": "clockmon"
+      },
+      {
+        "type": "single",
+        "from": "raremon"
+      }
     ],
     "evolvesTo": [
       "rusttyrannomon",
@@ -2753,10 +3953,22 @@
     "name": "Angewomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "reppamon",
-      "gatomon",
-      "frigimon",
-      "witchmon"
+      {
+        "type": "single",
+        "from": "reppamon"
+      },
+      {
+        "type": "single",
+        "from": "gatomon"
+      },
+      {
+        "type": "single",
+        "from": "frigimon"
+      },
+      {
+        "type": "single",
+        "from": "witchmon"
+      }
     ],
     "evolvesTo": [
       "junomon",
@@ -2769,10 +3981,22 @@
     "name": "Garudamon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "aquilamon",
-      "birdramon",
-      "buraimon",
-      "fugamon"
+      {
+        "type": "single",
+        "from": "aquilamon"
+      },
+      {
+        "type": "single",
+        "from": "birdramon"
+      },
+      {
+        "type": "single",
+        "from": "buraimon"
+      },
+      {
+        "type": "single",
+        "from": "fugamon"
+      }
     ],
     "evolvesTo": [
       "gryphonmon",
@@ -2784,10 +4008,22 @@
     "name": "GrapLeomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "lekismon",
-      "minotarumon",
-      "leomon",
-      "grizzlymon"
+      {
+        "type": "single",
+        "from": "lekismon"
+      },
+      {
+        "type": "single",
+        "from": "minotarumon"
+      },
+      {
+        "type": "single",
+        "from": "leomon"
+      },
+      {
+        "type": "single",
+        "from": "grizzlymon"
+      }
     ],
     "evolvesTo": [
       "bancholeomon",
@@ -2800,11 +4036,26 @@
     "name": "Grademon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "raptordramon",
-      "musyamon",
-      "cyclonemon",
-      "dinohyumon",
-      "zubaeagermon"
+      {
+        "type": "single",
+        "from": "raptordramon"
+      },
+      {
+        "type": "single",
+        "from": "musyamon"
+      },
+      {
+        "type": "single",
+        "from": "cyclonemon"
+      },
+      {
+        "type": "single",
+        "from": "dinohyumon"
+      },
+      {
+        "type": "single",
+        "from": "zubaeagermon"
+      }
     ],
     "evolvesTo": [
       "alphamon",
@@ -2816,8 +4067,14 @@
     "name": "GreatGrizzlymon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "grizzlymon",
-      "dorugamon"
+      {
+        "type": "single",
+        "from": "grizzlymon"
+      },
+      {
+        "type": "single",
+        "from": "dorugamon"
+      }
     ],
     "evolvesTo": [
       "callismon",
@@ -2828,10 +4085,22 @@
     "name": "Cerberusmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "dobermon",
-      "cerberusmon-wm",
-      "monochromon",
-      "kyubimon"
+      {
+        "type": "single",
+        "from": "dobermon"
+      },
+      {
+        "type": "single",
+        "from": "cerberusmon-wm"
+      },
+      {
+        "type": "single",
+        "from": "monochromon"
+      },
+      {
+        "type": "single",
+        "from": "kyubimon"
+      }
     ],
     "evolvesTo": [
       "plutomon",
@@ -2844,7 +4113,10 @@
     "name": "Cerberusmon WM",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "cerberusmon"
+      {
+        "type": "single",
+        "from": "cerberusmon"
+      }
     ],
     "evolvesTo": [
       "plutomon",
@@ -2857,10 +4129,22 @@
     "name": "Cyberdramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "strikedramon",
-      "geogreymon",
-      "veedramon",
-      "cyclonemon"
+      {
+        "type": "single",
+        "from": "strikedramon"
+      },
+      {
+        "type": "single",
+        "from": "geogreymon"
+      },
+      {
+        "type": "single",
+        "from": "veedramon"
+      },
+      {
+        "type": "single",
+        "from": "cyclonemon"
+      }
     ],
     "evolvesTo": [
       "ulforceveedramon",
@@ -2871,9 +4155,18 @@
     "name": "JewelBeemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "stingmon",
-      "flymon",
-      "snimon"
+      {
+        "type": "single",
+        "from": "stingmon"
+      },
+      {
+        "type": "single",
+        "from": "flymon"
+      },
+      {
+        "type": "single",
+        "from": "snimon"
+      }
     ],
     "evolvesTo": [
       "herculeskabuterimon",
@@ -2885,10 +4178,22 @@
     "name": "Zudomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "ikkakumon",
-      "mojyamon",
-      "clockmon",
-      "hyogamon"
+      {
+        "type": "single",
+        "from": "ikkakumon"
+      },
+      {
+        "type": "single",
+        "from": "mojyamon"
+      },
+      {
+        "type": "single",
+        "from": "clockmon"
+      },
+      {
+        "type": "single",
+        "from": "hyogamon"
+      }
     ],
     "evolvesTo": [
       "vikemon",
@@ -2899,9 +4204,18 @@
     "name": "Chirinmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "reppamon",
-      "unimon",
-      "peckmon"
+      {
+        "type": "single",
+        "from": "reppamon"
+      },
+      {
+        "type": "single",
+        "from": "unimon"
+      },
+      {
+        "type": "single",
+        "from": "peckmon"
+      }
     ],
     "evolvesTo": [
       "kentaurosmon",
@@ -2913,9 +4227,18 @@
     "name": "Duramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "buraimon",
-      "zubaeagermon",
-      "guardromon-gold"
+      {
+        "type": "single",
+        "from": "buraimon"
+      },
+      {
+        "type": "single",
+        "from": "zubaeagermon"
+      },
+      {
+        "type": "single",
+        "from": "guardromon-gold"
+      }
     ],
     "evolvesTo": [
       "wargreymon",
@@ -2927,8 +4250,14 @@
     "name": "Parrotmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "aquilamon",
-      "birdramon"
+      {
+        "type": "single",
+        "from": "aquilamon"
+      },
+      {
+        "type": "single",
+        "from": "birdramon"
+      }
     ],
     "evolvesTo": [
       "eaglemon",
@@ -2939,11 +4268,26 @@
     "name": "IceLeomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "leomon",
-      "frigimon",
-      "hyogamon",
-      "icedevimon",
-      "icemon"
+      {
+        "type": "single",
+        "from": "leomon"
+      },
+      {
+        "type": "single",
+        "from": "frigimon"
+      },
+      {
+        "type": "single",
+        "from": "hyogamon"
+      },
+      {
+        "type": "single",
+        "from": "icedevimon"
+      },
+      {
+        "type": "single",
+        "from": "icemon"
+      }
     ],
     "evolvesTo": [
       "miragegaogamon",
@@ -2954,10 +4298,22 @@
     "name": "Hisyaryumon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "airdramon",
-      "ginryumon",
-      "musyamon",
-      "seadramon"
+      {
+        "type": "single",
+        "from": "airdramon"
+      },
+      {
+        "type": "single",
+        "from": "ginryumon"
+      },
+      {
+        "type": "single",
+        "from": "musyamon"
+      },
+      {
+        "type": "single",
+        "from": "seadramon"
+      }
     ],
     "evolvesTo": [
       "ouryumon",
@@ -2968,9 +4324,18 @@
     "name": "Butenmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "ginryumon",
-      "musyamon",
-      "buraimon"
+      {
+        "type": "single",
+        "from": "ginryumon"
+      },
+      {
+        "type": "single",
+        "from": "musyamon"
+      },
+      {
+        "type": "single",
+        "from": "buraimon"
+      }
     ],
     "evolvesTo": [
       "chronomon-hm",
@@ -2983,9 +4348,18 @@
     "name": "Flaremon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "leomon",
-      "firamon",
-      "birdramon"
+      {
+        "type": "single",
+        "from": "leomon"
+      },
+      {
+        "type": "single",
+        "from": "firamon"
+      },
+      {
+        "type": "single",
+        "from": "birdramon"
+      }
     ],
     "evolvesTo": [
       "apollomon",
@@ -2997,9 +4371,18 @@
     "name": "Whamon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "ikkakumon",
-      "seadramon",
-      "shellmon"
+      {
+        "type": "single",
+        "from": "ikkakumon"
+      },
+      {
+        "type": "single",
+        "from": "seadramon"
+      },
+      {
+        "type": "single",
+        "from": "shellmon"
+      }
     ],
     "evolvesTo": [
       "leviamon",
@@ -3012,9 +4395,18 @@
     "name": "MagnaAngemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "angemon",
-      "unimon",
-      "sorcermon"
+      {
+        "type": "single",
+        "from": "angemon"
+      },
+      {
+        "type": "single",
+        "from": "unimon"
+      },
+      {
+        "type": "single",
+        "from": "sorcermon"
+      }
     ],
     "evolvesTo": [
       "goldramon",
@@ -3027,10 +4419,22 @@
     "name": "Mammothmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "golemon",
-      "monochromon",
-      "frigimon",
-      "mojyamon"
+      {
+        "type": "single",
+        "from": "golemon"
+      },
+      {
+        "type": "single",
+        "from": "monochromon"
+      },
+      {
+        "type": "single",
+        "from": "frigimon"
+      },
+      {
+        "type": "single",
+        "from": "mojyamon"
+      }
     ],
     "evolvesTo": [
       "vikemon",
@@ -3041,9 +4445,18 @@
     "name": "MetalGreymon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "deltamon",
-      "greymon",
-      "tyrannomon"
+      {
+        "type": "single",
+        "from": "deltamon"
+      },
+      {
+        "type": "single",
+        "from": "greymon"
+      },
+      {
+        "type": "single",
+        "from": "tyrannomon"
+      }
     ],
     "evolvesTo": [
       "wargreymon",
@@ -3055,9 +4468,18 @@
     "name": "Monzaemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "numemon",
-      "sukamon",
-      "geremon"
+      {
+        "type": "single",
+        "from": "numemon"
+      },
+      {
+        "type": "single",
+        "from": "sukamon"
+      },
+      {
+        "type": "single",
+        "from": "geremon"
+      }
     ],
     "evolvesTo": [
       "kingetemon",
@@ -3068,8 +4490,14 @@
     "name": "Crowmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "aquilamon",
-      "peckmon"
+      {
+        "type": "single",
+        "from": "aquilamon"
+      },
+      {
+        "type": "single",
+        "from": "peckmon"
+      }
     ],
     "evolvesTo": [
       "varodurumon",
@@ -3081,10 +4509,22 @@
     "name": "RizeGreymon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "geogreymon",
-      "baohuckmon",
-      "exveemon",
-      "dorugamon"
+      {
+        "type": "single",
+        "from": "geogreymon"
+      },
+      {
+        "type": "single",
+        "from": "baohuckmon"
+      },
+      {
+        "type": "single",
+        "from": "exveemon"
+      },
+      {
+        "type": "single",
+        "from": "dorugamon"
+      }
     ],
     "evolvesTo": [
       "kentaurosmon",
@@ -3096,9 +4536,18 @@
     "name": "Rapidmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "centarumon",
-      "waspmon",
-      "gargomon"
+      {
+        "type": "single",
+        "from": "centarumon"
+      },
+      {
+        "type": "single",
+        "from": "waspmon"
+      },
+      {
+        "type": "single",
+        "from": "gargomon"
+      }
     ],
     "evolvesTo": [
       "megagargomon",
@@ -3109,9 +4558,18 @@
     "name": "LoaderLeomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "leomon",
-      "baohuckmon",
-      "drimogemon"
+      {
+        "type": "single",
+        "from": "leomon"
+      },
+      {
+        "type": "single",
+        "from": "baohuckmon"
+      },
+      {
+        "type": "single",
+        "from": "drimogemon"
+      }
     ],
     "evolvesTo": [
       "bancholeomon",
@@ -3123,9 +4581,18 @@
     "name": "WereGarurumon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "lekismon",
-      "garurumon",
-      "grizzlymon"
+      {
+        "type": "single",
+        "from": "lekismon"
+      },
+      {
+        "type": "single",
+        "from": "garurumon"
+      },
+      {
+        "type": "single",
+        "from": "grizzlymon"
+      }
     ],
     "evolvesTo": [
       "merukimon",
@@ -3137,9 +4604,18 @@
     "name": "Scorpiomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "coelamon",
-      "kuwagamon",
-      "shellmon"
+      {
+        "type": "single",
+        "from": "coelamon"
+      },
+      {
+        "type": "single",
+        "from": "kuwagamon"
+      },
+      {
+        "type": "single",
+        "from": "shellmon"
+      }
     ],
     "evolvesTo": [
       "vulcanusmon",
@@ -3150,9 +4626,18 @@
     "name": "Enbarrmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "bakemon",
-      "kyubimon",
-      "icedevimon"
+      {
+        "type": "single",
+        "from": "bakemon"
+      },
+      {
+        "type": "single",
+        "from": "kyubimon"
+      },
+      {
+        "type": "single",
+        "from": "icedevimon"
+      }
     ],
     "evolvesTo": [
       "kentaurosmon",
@@ -3164,9 +4649,18 @@
     "name": "Antylamon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "wendigomon",
-      "turuiemon",
-      "mudfrigimon"
+      {
+        "type": "single",
+        "from": "wendigomon"
+      },
+      {
+        "type": "single",
+        "from": "turuiemon"
+      },
+      {
+        "type": "single",
+        "from": "mudfrigimon"
+      }
     ],
     "evolvesTo": [
       "dianamon",
@@ -3178,10 +4672,22 @@
     "name": "Meteormon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "golemon",
-      "frigimon",
-      "ankylomon",
-      "icemon"
+      {
+        "type": "single",
+        "from": "golemon"
+      },
+      {
+        "type": "single",
+        "from": "frigimon"
+      },
+      {
+        "type": "single",
+        "from": "ankylomon"
+      },
+      {
+        "type": "single",
+        "from": "icemon"
+      }
     ],
     "evolvesTo": [
       "metaletemon",
@@ -3192,7 +4698,10 @@
     "name": "OmniShoutmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "shoutmon"
+      {
+        "type": "single",
+        "from": "shoutmon"
+      }
     ],
     "evolvesTo": [
       "pilevolcanomon",
@@ -3204,11 +4713,26 @@
     "name": "Kimeramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "garurumon",
-      "deltamon",
-      "kabuterimon",
-      "greymon",
-      "kuwagamon"
+      {
+        "type": "single",
+        "from": "garurumon"
+      },
+      {
+        "type": "single",
+        "from": "deltamon"
+      },
+      {
+        "type": "single",
+        "from": "kabuterimon"
+      },
+      {
+        "type": "single",
+        "from": "greymon"
+      },
+      {
+        "type": "single",
+        "from": "kuwagamon"
+      }
     ],
     "evolvesTo": [
       "grandracmon",
@@ -3220,9 +4744,18 @@
     "name": "CatchMamemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "guardromon",
-      "gargomon",
-      "geremon"
+      {
+        "type": "single",
+        "from": "guardromon"
+      },
+      {
+        "type": "single",
+        "from": "gargomon"
+      },
+      {
+        "type": "single",
+        "from": "geremon"
+      }
     ],
     "evolvesTo": [
       "platinumnumemon",
@@ -3234,10 +4767,22 @@
     "name": "Crescemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "lekismon",
-      "frigimon",
-      "icedevimon",
-      "icemon"
+      {
+        "type": "single",
+        "from": "lekismon"
+      },
+      {
+        "type": "single",
+        "from": "frigimon"
+      },
+      {
+        "type": "single",
+        "from": "icedevimon"
+      },
+      {
+        "type": "single",
+        "from": "icemon"
+      }
     ],
     "evolvesTo": [
       "dianamon",
@@ -3249,10 +4794,22 @@
     "name": "SuperStarmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "starmon",
-      "nanimon",
-      "deputymon",
-      "geremon"
+      {
+        "type": "single",
+        "from": "starmon"
+      },
+      {
+        "type": "single",
+        "from": "nanimon"
+      },
+      {
+        "type": "single",
+        "from": "deputymon"
+      },
+      {
+        "type": "single",
+        "from": "geremon"
+      }
     ],
     "evolvesTo": [
       "goldramon",
@@ -3264,10 +4821,22 @@
     "name": "SkullBaluchimon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "blackgatomon",
-      "deltamon",
-      "raremon",
-      "greymon-blue"
+      {
+        "type": "single",
+        "from": "blackgatomon"
+      },
+      {
+        "type": "single",
+        "from": "deltamon"
+      },
+      {
+        "type": "single",
+        "from": "raremon"
+      },
+      {
+        "type": "single",
+        "from": "greymon-blue"
+      }
     ],
     "evolvesTo": [
       "skullmammothmon",
@@ -3278,10 +4847,22 @@
     "name": "SaviorHuckmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "strikedramon",
-      "gaogamon",
-      "baohuckmon",
-      "firamon"
+      {
+        "type": "single",
+        "from": "strikedramon"
+      },
+      {
+        "type": "single",
+        "from": "gaogamon"
+      },
+      {
+        "type": "single",
+        "from": "baohuckmon"
+      },
+      {
+        "type": "single",
+        "from": "firamon"
+      }
     ],
     "evolvesTo": [
       "gankoomon",
@@ -3293,9 +4874,18 @@
     "name": "Sirenmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "angemon",
-      "gekomon",
-      "kiwimon"
+      {
+        "type": "single",
+        "from": "angemon"
+      },
+      {
+        "type": "single",
+        "from": "gekomon"
+      },
+      {
+        "type": "single",
+        "from": "kiwimon"
+      }
     ],
     "evolvesTo": [
       "marineangemon",
@@ -3306,9 +4896,18 @@
     "name": "Taomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "garurumon",
-      "woodmon",
-      "kyubimon"
+      {
+        "type": "single",
+        "from": "garurumon"
+      },
+      {
+        "type": "single",
+        "from": "woodmon"
+      },
+      {
+        "type": "single",
+        "from": "kyubimon"
+      }
     ],
     "evolvesTo": [
       "venusmon",
@@ -3320,9 +4919,18 @@
     "name": "Digitamamon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "octomon",
-      "ogremon",
-      "tuskmon"
+      {
+        "type": "single",
+        "from": "octomon"
+      },
+      {
+        "type": "single",
+        "from": "ogremon"
+      },
+      {
+        "type": "single",
+        "from": "tuskmon"
+      }
     ],
     "evolvesTo": [
       "bacchusmon",
@@ -3333,9 +4941,18 @@
     "name": "SkullMeramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "meramon",
-      "wendigomon",
-      "birdramon"
+      {
+        "type": "single",
+        "from": "meramon"
+      },
+      {
+        "type": "single",
+        "from": "wendigomon"
+      },
+      {
+        "type": "single",
+        "from": "birdramon"
+      }
     ],
     "evolvesTo": [
       "beelzemon",
@@ -3347,9 +4964,18 @@
     "name": "Deramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "sunflowmon",
-      "kiwimon",
-      "mudfrigimon"
+      {
+        "type": "single",
+        "from": "sunflowmon"
+      },
+      {
+        "type": "single",
+        "from": "kiwimon"
+      },
+      {
+        "type": "single",
+        "from": "mudfrigimon"
+      }
     ],
     "evolvesTo": [
       "varodurumon",
@@ -3361,10 +4987,22 @@
     "name": "Triceramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "minotarumon",
-      "monochromon",
-      "drimogemon",
-      "tuskmon"
+      {
+        "type": "single",
+        "from": "minotarumon"
+      },
+      {
+        "type": "single",
+        "from": "monochromon"
+      },
+      {
+        "type": "single",
+        "from": "drimogemon"
+      },
+      {
+        "type": "single",
+        "from": "tuskmon"
+      }
     ],
     "evolvesTo": [
       "breakdramon",
@@ -3375,9 +5013,18 @@
     "name": "DoruGreymon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "reppamon",
-      "growlmon",
-      "dorugamon"
+      {
+        "type": "single",
+        "from": "reppamon"
+      },
+      {
+        "type": "single",
+        "from": "growlmon"
+      },
+      {
+        "type": "single",
+        "from": "dorugamon"
+      }
     ],
     "evolvesTo": [
       "dorugoramon",
@@ -3388,9 +5035,18 @@
     "name": "Knightmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "clockmon",
-      "dinohyumon",
-      "zubaeagermon"
+      {
+        "type": "single",
+        "from": "clockmon"
+      },
+      {
+        "type": "single",
+        "from": "dinohyumon"
+      },
+      {
+        "type": "single",
+        "from": "zubaeagermon"
+      }
     ],
     "evolvesTo": [
       "zanbamon",
@@ -3403,10 +5059,22 @@
     "name": "Divermon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "gawappamon",
-      "coelamon",
-      "octomon",
-      "gekomon"
+      {
+        "type": "single",
+        "from": "gawappamon"
+      },
+      {
+        "type": "single",
+        "from": "coelamon"
+      },
+      {
+        "type": "single",
+        "from": "octomon"
+      },
+      {
+        "type": "single",
+        "from": "gekomon"
+      }
     ],
     "evolvesTo": [
       "neptunemon",
@@ -3417,10 +5085,22 @@
     "name": "Pandamon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "blackgatomon",
-      "shellnumemon",
-      "deputymon",
-      "garurumon-black"
+      {
+        "type": "single",
+        "from": "blackgatomon"
+      },
+      {
+        "type": "single",
+        "from": "shellnumemon"
+      },
+      {
+        "type": "single",
+        "from": "deputymon"
+      },
+      {
+        "type": "single",
+        "from": "garurumon-black"
+      }
     ],
     "evolvesTo": [
       "merukimon",
@@ -3432,9 +5112,18 @@
     "name": "Pumpkinmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "sunflowmon",
-      "togemon",
-      "woodmon"
+      {
+        "type": "single",
+        "from": "sunflowmon"
+      },
+      {
+        "type": "single",
+        "from": "togemon"
+      },
+      {
+        "type": "single",
+        "from": "woodmon"
+      }
     ],
     "evolvesTo": [
       "rosemon",
@@ -3445,9 +5134,18 @@
     "name": "BigMamemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "meramon",
-      "mekanorimon",
-      "tankmon"
+      {
+        "type": "single",
+        "from": "meramon"
+      },
+      {
+        "type": "single",
+        "from": "mekanorimon"
+      },
+      {
+        "type": "single",
+        "from": "tankmon"
+      }
     ],
     "evolvesTo": [
       "platinumnumemon",
@@ -3459,9 +5157,18 @@
     "name": "Piximon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "shellmon",
-      "mojyamon",
-      "sorcermon"
+      {
+        "type": "single",
+        "from": "shellmon"
+      },
+      {
+        "type": "single",
+        "from": "mojyamon"
+      },
+      {
+        "type": "single",
+        "from": "sorcermon"
+      }
     ],
     "evolvesTo": [
       "venusmon",
@@ -3473,8 +5180,14 @@
     "name": "HippoGryphonmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "angemon",
-      "unimon"
+      {
+        "type": "single",
+        "from": "angemon"
+      },
+      {
+        "type": "single",
+        "from": "unimon"
+      }
     ],
     "evolvesTo": [
       "gryphonmon",
@@ -3486,9 +5199,18 @@
     "name": "Brachiomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "drimogemon",
-      "cyclonemon",
-      "ankylomon"
+      {
+        "type": "single",
+        "from": "drimogemon"
+      },
+      {
+        "type": "single",
+        "from": "cyclonemon"
+      },
+      {
+        "type": "single",
+        "from": "ankylomon"
+      }
     ],
     "evolvesTo": [
       "ouryumon",
@@ -3500,10 +5222,22 @@
     "name": "Volcanomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "golemon",
-      "starmon",
-      "nanimon",
-      "fugamon"
+      {
+        "type": "single",
+        "from": "golemon"
+      },
+      {
+        "type": "single",
+        "from": "starmon"
+      },
+      {
+        "type": "single",
+        "from": "nanimon"
+      },
+      {
+        "type": "single",
+        "from": "fugamon"
+      }
     ],
     "evolvesTo": [
       "bancholeomon",
@@ -3516,8 +5250,14 @@
     "name": "MasterBlimpmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "blimpmon",
-      "guardromon-gold"
+      {
+        "type": "single",
+        "from": "blimpmon"
+      },
+      {
+        "type": "single",
+        "from": "guardromon-gold"
+      }
     ],
     "evolvesTo": [
       "groundlocomon",
@@ -3528,9 +5268,18 @@
     "name": "MachGaogamon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "gaogamon",
-      "turuiemon",
-      "gargomon"
+      {
+        "type": "single",
+        "from": "gaogamon"
+      },
+      {
+        "type": "single",
+        "from": "turuiemon"
+      },
+      {
+        "type": "single",
+        "from": "gargomon"
+      }
     ],
     "evolvesTo": [
       "miragegaogamon",
@@ -3541,10 +5290,22 @@
     "name": "Mamemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "starmon",
-      "sukamon",
-      "nanimon",
-      "platinumsukamon"
+      {
+        "type": "single",
+        "from": "starmon"
+      },
+      {
+        "type": "single",
+        "from": "sukamon"
+      },
+      {
+        "type": "single",
+        "from": "nanimon"
+      },
+      {
+        "type": "single",
+        "from": "platinumsukamon"
+      }
     ],
     "evolvesTo": [
       "pukumon",
@@ -3556,9 +5317,18 @@
     "name": "MegaSeadramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "reppamon",
-      "ikkakumon",
-      "seadramon"
+      {
+        "type": "single",
+        "from": "reppamon"
+      },
+      {
+        "type": "single",
+        "from": "ikkakumon"
+      },
+      {
+        "type": "single",
+        "from": "seadramon"
+      }
     ],
     "evolvesTo": [
       "jumbogamemon",
@@ -3570,8 +5340,14 @@
     "name": "MetalMamemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "blimpmon",
-      "platinumsukamon"
+      {
+        "type": "single",
+        "from": "blimpmon"
+      },
+      {
+        "type": "single",
+        "from": "platinumsukamon"
+      }
     ],
     "evolvesTo": [
       "metalgarurumon",
@@ -3582,9 +5358,18 @@
     "name": "Lilamon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "sunflowmon",
-      "kabuterimon",
-      "kiwimon"
+      {
+        "type": "single",
+        "from": "sunflowmon"
+      },
+      {
+        "type": "single",
+        "from": "kabuterimon"
+      },
+      {
+        "type": "single",
+        "from": "kiwimon"
+      }
     ],
     "evolvesTo": [
       "lilithmon",
@@ -3596,9 +5381,18 @@
     "name": "Lillymon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "sunflowmon",
-      "togemon",
-      "witchmon"
+      {
+        "type": "single",
+        "from": "sunflowmon"
+      },
+      {
+        "type": "single",
+        "from": "togemon"
+      },
+      {
+        "type": "single",
+        "from": "witchmon"
+      }
     ],
     "evolvesTo": [
       "rosemon",
@@ -3610,10 +5404,22 @@
     "name": "Locomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "strikedramon",
-      "guardromon",
-      "blimpmon",
-      "tankmon"
+      {
+        "type": "single",
+        "from": "strikedramon"
+      },
+      {
+        "type": "single",
+        "from": "guardromon"
+      },
+      {
+        "type": "single",
+        "from": "blimpmon"
+      },
+      {
+        "type": "single",
+        "from": "tankmon"
+      }
     ],
     "evolvesTo": [
       "groundlocomon",
@@ -3624,8 +5430,14 @@
     "name": "Astamon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "sangloupmon",
-      "devimon"
+      {
+        "type": "single",
+        "from": "sangloupmon"
+      },
+      {
+        "type": "single",
+        "from": "devimon"
+      }
     ],
     "evolvesTo": [
       "beelzemon",
@@ -3638,10 +5450,22 @@
     "name": "Arukenimon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "wendigomon",
-      "dokugumon",
-      "snimon",
-      "kurisarimon"
+      {
+        "type": "single",
+        "from": "wendigomon"
+      },
+      {
+        "type": "single",
+        "from": "dokugumon"
+      },
+      {
+        "type": "single",
+        "from": "snimon"
+      },
+      {
+        "type": "single",
+        "from": "kurisarimon"
+      }
     ],
     "evolvesTo": [
       "lilithmon",
@@ -3653,10 +5477,22 @@
     "name": "Myotismon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "bakemon",
-      "sangloupmon",
-      "devimon",
-      "peckmon"
+      {
+        "type": "single",
+        "from": "bakemon"
+      },
+      {
+        "type": "single",
+        "from": "sangloupmon"
+      },
+      {
+        "type": "single",
+        "from": "devimon"
+      },
+      {
+        "type": "single",
+        "from": "peckmon"
+      }
     ],
     "evolvesTo": [
       "creepymon",
@@ -3668,10 +5504,22 @@
     "name": "Etemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "minotarumon",
-      "numemon",
-      "sukamon",
-      "nanimon"
+      {
+        "type": "single",
+        "from": "minotarumon"
+      },
+      {
+        "type": "single",
+        "from": "numemon"
+      },
+      {
+        "type": "single",
+        "from": "sukamon"
+      },
+      {
+        "type": "single",
+        "from": "nanimon"
+      }
     ],
     "evolvesTo": [
       "pilevolcanomon",
@@ -3683,10 +5531,22 @@
     "name": "Okuwamon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "stingmon",
-      "kuwagamon",
-      "flymon",
-      "snimon"
+      {
+        "type": "single",
+        "from": "stingmon"
+      },
+      {
+        "type": "single",
+        "from": "kuwagamon"
+      },
+      {
+        "type": "single",
+        "from": "flymon"
+      },
+      {
+        "type": "single",
+        "from": "snimon"
+      }
     ],
     "evolvesTo": [
       "tyrantkabuterimon",
@@ -3698,9 +5558,18 @@
     "name": "Orochimon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "deltamon",
-      "shellnumemon",
-      "kurisarimon"
+      {
+        "type": "single",
+        "from": "deltamon"
+      },
+      {
+        "type": "single",
+        "from": "shellnumemon"
+      },
+      {
+        "type": "single",
+        "from": "kurisarimon"
+      }
     ],
     "evolvesTo": [
       "bacchusmon",
@@ -3712,9 +5581,18 @@
     "name": "Garbagemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "sukamon",
-      "vegiemon",
-      "mudfrigimon"
+      {
+        "type": "single",
+        "from": "sukamon"
+      },
+      {
+        "type": "single",
+        "from": "vegiemon"
+      },
+      {
+        "type": "single",
+        "from": "mudfrigimon"
+      }
     ],
     "evolvesTo": [
       "jumbogamemon",
@@ -3725,9 +5603,18 @@
     "name": "Gigadramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "airdramon",
-      "raptordramon",
-      "coredramon-blue"
+      {
+        "type": "single",
+        "from": "airdramon"
+      },
+      {
+        "type": "single",
+        "from": "raptordramon"
+      },
+      {
+        "type": "single",
+        "from": "coredramon-blue"
+      }
     ],
     "evolvesTo": [
       "gundramon",
@@ -3738,9 +5625,18 @@
     "name": "CannonBeemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "kabuterimon",
-      "waspmon",
-      "guardromon-gold"
+      {
+        "type": "single",
+        "from": "kabuterimon"
+      },
+      {
+        "type": "single",
+        "from": "waspmon"
+      },
+      {
+        "type": "single",
+        "from": "guardromon-gold"
+      }
     ],
     "evolvesTo": [
       "megagargomon",
@@ -3751,10 +5647,22 @@
     "name": "Groundramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "growlmon",
-      "coredramon-green",
-      "tyrannomon",
-      "tuskmon"
+      {
+        "type": "single",
+        "from": "growlmon"
+      },
+      {
+        "type": "single",
+        "from": "coredramon-green"
+      },
+      {
+        "type": "single",
+        "from": "tyrannomon"
+      },
+      {
+        "type": "single",
+        "from": "tuskmon"
+      }
     ],
     "evolvesTo": [
       "megidramon",
@@ -3765,8 +5673,14 @@
     "name": "Sharkmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "deltamon",
-      "seadramon"
+      {
+        "type": "single",
+        "from": "deltamon"
+      },
+      {
+        "type": "single",
+        "from": "seadramon"
+      }
     ],
     "evolvesTo": [
       "neptunemon",
@@ -3777,8 +5691,14 @@
     "name": "Shaujinmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "gawappamon",
-      "dinohyumon"
+      {
+        "type": "single",
+        "from": "gawappamon"
+      },
+      {
+        "type": "single",
+        "from": "dinohyumon"
+      }
     ],
     "evolvesTo": [
       "barbamon",
@@ -3790,10 +5710,22 @@
     "name": "Cherrymon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "togemon",
-      "kuwagamon",
-      "woodmon",
-      "kiwimon"
+      {
+        "type": "single",
+        "from": "togemon"
+      },
+      {
+        "type": "single",
+        "from": "kuwagamon"
+      },
+      {
+        "type": "single",
+        "from": "woodmon"
+      },
+      {
+        "type": "single",
+        "from": "kiwimon"
+      }
     ],
     "evolvesTo": [
       "puppetmon",
@@ -3805,9 +5737,18 @@
     "name": "SkullGreymon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "ginryumon",
-      "coredramon-green",
-      "greymon"
+      {
+        "type": "single",
+        "from": "ginryumon"
+      },
+      {
+        "type": "single",
+        "from": "coredramon-green"
+      },
+      {
+        "type": "single",
+        "from": "greymon"
+      }
     ],
     "evolvesTo": [
       "titamon",
@@ -3818,10 +5759,22 @@
     "name": "SkullSatamon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "devimon",
-      "ogremon",
-      "fugamon",
-      "garurumon-black"
+      {
+        "type": "single",
+        "from": "devimon"
+      },
+      {
+        "type": "single",
+        "from": "ogremon"
+      },
+      {
+        "type": "single",
+        "from": "fugamon"
+      },
+      {
+        "type": "single",
+        "from": "garurumon-black"
+      }
     ],
     "evolvesTo": [
       "barbamon",
@@ -3833,9 +5786,18 @@
     "name": "SkullSeadramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "coelamon",
-      "ikkakumon",
-      "seadramon"
+      {
+        "type": "single",
+        "from": "coelamon"
+      },
+      {
+        "type": "single",
+        "from": "ikkakumon"
+      },
+      {
+        "type": "single",
+        "from": "seadramon"
+      }
     ],
     "evolvesTo": [
       "leviamon",
@@ -3846,10 +5808,22 @@
     "name": "DarkSuperStarmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "starmon",
-      "gaogamon",
-      "numemon",
-      "dobermon"
+      {
+        "type": "single",
+        "from": "starmon"
+      },
+      {
+        "type": "single",
+        "from": "gaogamon"
+      },
+      {
+        "type": "single",
+        "from": "numemon"
+      },
+      {
+        "type": "single",
+        "from": "dobermon"
+      }
     ],
     "evolvesTo": [
       "beelstarmon",
@@ -3861,9 +5835,18 @@
     "name": "Dragomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "octomon",
-      "raremon",
-      "kurisarimon"
+      {
+        "type": "single",
+        "from": "octomon"
+      },
+      {
+        "type": "single",
+        "from": "raremon"
+      },
+      {
+        "type": "single",
+        "from": "kurisarimon"
+      }
     ],
     "evolvesTo": [
       "vulcanusmon",
@@ -3875,9 +5858,18 @@
     "name": "Tankdramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "raptordramon",
-      "waspmon",
-      "tankmon"
+      {
+        "type": "single",
+        "from": "raptordramon"
+      },
+      {
+        "type": "single",
+        "from": "waspmon"
+      },
+      {
+        "type": "single",
+        "from": "tankmon"
+      }
     ],
     "evolvesTo": [
       "gundramon",
@@ -3888,10 +5880,22 @@
     "name": "ShogunGekomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "gawappamon",
-      "vegiemon",
-      "gekomon",
-      "raremon"
+      {
+        "type": "single",
+        "from": "gawappamon"
+      },
+      {
+        "type": "single",
+        "from": "vegiemon"
+      },
+      {
+        "type": "single",
+        "from": "gekomon"
+      },
+      {
+        "type": "single",
+        "from": "raremon"
+      }
     ],
     "evolvesTo": [
       "kingetemon",
@@ -3903,9 +5907,18 @@
     "name": "Datamon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "centarumon",
-      "wizardmon",
-      "mekanorimon"
+      {
+        "type": "single",
+        "from": "centarumon"
+      },
+      {
+        "type": "single",
+        "from": "wizardmon"
+      },
+      {
+        "type": "single",
+        "from": "mekanorimon"
+      }
     ],
     "evolvesTo": [
       "pharaohmon",
@@ -3916,9 +5929,18 @@
     "name": "Phantomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "bakemon",
-      "hyogamon",
-      "snimon"
+      {
+        "type": "single",
+        "from": "bakemon"
+      },
+      {
+        "type": "single",
+        "from": "hyogamon"
+      },
+      {
+        "type": "single",
+        "from": "snimon"
+      }
     ],
     "evolvesTo": [
       "sakuyamon",
@@ -3931,9 +5953,18 @@
     "name": "BlackKingNumemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "goldnumemon",
-      "shellnumemon",
-      "raremon"
+      {
+        "type": "single",
+        "from": "goldnumemon"
+      },
+      {
+        "type": "single",
+        "from": "shellnumemon"
+      },
+      {
+        "type": "single",
+        "from": "raremon"
+      }
     ],
     "evolvesTo": [
       "platinumnumemon",
@@ -3944,10 +5975,22 @@
     "name": "BlueMeramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "meramon",
-      "garurumon",
-      "bakemon",
-      "kyubimon"
+      {
+        "type": "single",
+        "from": "meramon"
+      },
+      {
+        "type": "single",
+        "from": "garurumon"
+      },
+      {
+        "type": "single",
+        "from": "bakemon"
+      },
+      {
+        "type": "single",
+        "from": "kyubimon"
+      }
     ],
     "evolvesTo": [
       "marsmon",
@@ -3958,9 +6001,18 @@
     "name": "Vademon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "goldnumemon",
-      "vegiemon",
-      "platinumsukamon"
+      {
+        "type": "single",
+        "from": "goldnumemon"
+      },
+      {
+        "type": "single",
+        "from": "vegiemon"
+      },
+      {
+        "type": "single",
+        "from": "platinumsukamon"
+      }
     ],
     "evolvesTo": [
       "ebemon",
@@ -3971,9 +6023,18 @@
     "name": "Matadormon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "sangloupmon",
-      "turuiemon",
-      "dobermon"
+      {
+        "type": "single",
+        "from": "sangloupmon"
+      },
+      {
+        "type": "single",
+        "from": "turuiemon"
+      },
+      {
+        "type": "single",
+        "from": "dobermon"
+      }
     ],
     "evolvesTo": [
       "grandracmon",
@@ -3985,9 +6046,18 @@
     "name": "Mummymon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "dobermon",
-      "ogremon",
-      "dokugumon"
+      {
+        "type": "single",
+        "from": "dobermon"
+      },
+      {
+        "type": "single",
+        "from": "ogremon"
+      },
+      {
+        "type": "single",
+        "from": "dokugumon"
+      }
     ],
     "evolvesTo": [
       "pharaohmon",
@@ -3999,9 +6069,18 @@
     "name": "Mistymon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "firamon",
-      "mojyamon",
-      "wizardmon"
+      {
+        "type": "single",
+        "from": "firamon"
+      },
+      {
+        "type": "single",
+        "from": "mojyamon"
+      },
+      {
+        "type": "single",
+        "from": "wizardmon"
+      }
     ],
     "evolvesTo": [
       "chaosgallantmon",
@@ -4014,10 +6093,22 @@
     "name": "Megadramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "airdramon",
-      "greymon",
-      "flymon",
-      "mekanorimon"
+      {
+        "type": "single",
+        "from": "airdramon"
+      },
+      {
+        "type": "single",
+        "from": "greymon"
+      },
+      {
+        "type": "single",
+        "from": "flymon"
+      },
+      {
+        "type": "single",
+        "from": "mekanorimon"
+      }
     ],
     "evolvesTo": [
       "megidramon",
@@ -4028,9 +6119,18 @@
     "name": "WarGrowlmon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "growlmon",
-      "coredramon-green",
-      "zubaeagermon"
+      {
+        "type": "single",
+        "from": "growlmon"
+      },
+      {
+        "type": "single",
+        "from": "coredramon-green"
+      },
+      {
+        "type": "single",
+        "from": "zubaeagermon"
+      }
     ],
     "evolvesTo": [
       "megidramon",
@@ -4043,9 +6143,18 @@
     "name": "MetalTyrannomon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "geogreymon",
-      "coelamon",
-      "tyrannomon"
+      {
+        "type": "single",
+        "from": "geogreymon"
+      },
+      {
+        "type": "single",
+        "from": "coelamon"
+      },
+      {
+        "type": "single",
+        "from": "tyrannomon"
+      }
     ],
     "evolvesTo": [
       "rusttyrannomon",
@@ -4057,7 +6166,10 @@
     "name": "Lucemon CM",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "lucemon"
+      {
+        "type": "single",
+        "from": "lucemon"
+      }
     ],
     "evolvesTo": [
       "lucemon-sm"
@@ -4067,10 +6179,22 @@
     "name": "LadyDevimon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "blackgatomon",
-      "devimon",
-      "witchmon",
-      "icedevimon"
+      {
+        "type": "single",
+        "from": "blackgatomon"
+      },
+      {
+        "type": "single",
+        "from": "devimon"
+      },
+      {
+        "type": "single",
+        "from": "witchmon"
+      },
+      {
+        "type": "single",
+        "from": "icedevimon"
+      }
     ],
     "evolvesTo": [
       "lilithmon",
@@ -4082,9 +6206,18 @@
     "name": "Wisemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "wizardmon",
-      "deputymon",
-      "sorcermon"
+      {
+        "type": "single",
+        "from": "wizardmon"
+      },
+      {
+        "type": "single",
+        "from": "deputymon"
+      },
+      {
+        "type": "single",
+        "from": "sorcermon"
+      }
     ],
     "evolvesTo": [
       "creepymon",
@@ -4096,10 +6229,22 @@
     "name": "WaruSeadramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "goldnumemon",
-      "coelamon",
-      "seadramon",
-      "shellnumemon"
+      {
+        "type": "single",
+        "from": "goldnumemon"
+      },
+      {
+        "type": "single",
+        "from": "coelamon"
+      },
+      {
+        "type": "single",
+        "from": "seadramon"
+      },
+      {
+        "type": "single",
+        "from": "shellnumemon"
+      }
     ],
     "evolvesTo": [
       "leviamon",
@@ -4111,8 +6256,13 @@
     "name": "Shakkoumon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "angemon",
-      "ankylomon"
+      {
+        "type": "fusion",
+        "partners": [
+          "ankylomon",
+          "angemon"
+        ]
+      }
     ],
     "evolvesTo": [
       "goldramon",
@@ -4125,8 +6275,13 @@
     "name": "Silphymon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "aquilamon",
-      "gatomon"
+      {
+        "type": "fusion",
+        "partners": [
+          "aquilamon",
+          "gatomon"
+        ]
+      }
     ],
     "evolvesTo": [
       "beelstarmon",
@@ -4138,8 +6293,13 @@
     "name": "Dinobeemon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "stingmon",
-      "exveemon"
+      {
+        "type": "fusion",
+        "partners": [
+          "stingmon",
+          "exveemon"
+        ]
+      }
     ],
     "evolvesTo": [
       "grankuwagamon",
@@ -4150,8 +6310,13 @@
     "name": "Paildramon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "stingmon",
-      "exveemon"
+      {
+        "type": "fusion",
+        "partners": [
+          "exveemon",
+          "stingmon"
+        ]
+      }
     ],
     "evolvesTo": [
       "dorugoramon",
@@ -4163,9 +6328,18 @@
     "name": "Infermon",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "devimon",
-      "dokugumon",
-      "kurisarimon"
+      {
+        "type": "single",
+        "from": "devimon"
+      },
+      {
+        "type": "single",
+        "from": "dokugumon"
+      },
+      {
+        "type": "single",
+        "from": "kurisarimon"
+      }
     ],
     "evolvesTo": [
       "malomyotismon",
@@ -4178,8 +6352,14 @@
     "name": "Aldamon",
     "stage": "Hybrid",
     "evolvesFrom": [
-      "agunimon",
-      "burninggreymon"
+      {
+        "type": "single",
+        "from": "agunimon"
+      },
+      {
+        "type": "single",
+        "from": "burninggreymon"
+      }
     ],
     "evolvesTo": [
       "emperorgreymon"
@@ -4189,8 +6369,14 @@
     "name": "Beowolfmon",
     "stage": "Hybrid",
     "evolvesFrom": [
-      "lobomon",
-      "kendogarurumon"
+      {
+        "type": "single",
+        "from": "lobomon"
+      },
+      {
+        "type": "single",
+        "from": "kendogarurumon"
+      }
     ],
     "evolvesTo": [
       "magnagarurumon"
@@ -4200,8 +6386,14 @@
     "name": "Apollomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "volcanomon",
-      "flaremon"
+      {
+        "type": "single",
+        "from": "volcanomon"
+      },
+      {
+        "type": "single",
+        "from": "flaremon"
+      }
     ],
     "evolvesTo": [
       "gracenovamon"
@@ -4211,8 +6403,14 @@
     "name": "Alphamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "grademon",
-      "dorugreymon"
+      {
+        "type": "single",
+        "from": "grademon"
+      },
+      {
+        "type": "single",
+        "from": "dorugreymon"
+      }
     ],
     "evolvesTo": [
       "alphamon-ouryuken"
@@ -4222,9 +6420,18 @@
     "name": "UlforceVeedramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "aeroveedramon",
-      "cyberdramon",
-      "ulforceveedramon-x-antibody"
+      {
+        "type": "single",
+        "from": "aeroveedramon"
+      },
+      {
+        "type": "single",
+        "from": "cyberdramon"
+      },
+      {
+        "type": "single",
+        "from": "ulforceveedramon-x-antibody"
+      }
     ],
     "evolvesTo": [
       "ulforceveedramon-x-antibody"
@@ -4234,9 +6441,18 @@
     "name": "Varodurumon",
     "stage": "Mega",
     "evolvesFrom": [
-      "wingdramon",
-      "deramon",
-      "crowmon"
+      {
+        "type": "single",
+        "from": "wingdramon"
+      },
+      {
+        "type": "single",
+        "from": "deramon"
+      },
+      {
+        "type": "single",
+        "from": "crowmon"
+      }
     ],
     "evolvesTo": [
       "chaosmon-valdur-arm"
@@ -4246,8 +6462,14 @@
     "name": "Venusmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "taomon",
-      "piximon"
+      {
+        "type": "single",
+        "from": "taomon"
+      },
+      {
+        "type": "single",
+        "from": "piximon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4255,8 +6477,14 @@
     "name": "WarGreymon",
     "stage": "Mega",
     "evolvesFrom": [
-      "metalgreymon",
-      "duramon"
+      {
+        "type": "single",
+        "from": "metalgreymon"
+      },
+      {
+        "type": "single",
+        "from": "duramon"
+      }
     ],
     "evolvesTo": [
       "omnimon"
@@ -4266,9 +6494,18 @@
     "name": "Ouryumon",
     "stage": "Mega",
     "evolvesFrom": [
-      "megaseadramon",
-      "hisyaryumon",
-      "brachiomon"
+      {
+        "type": "single",
+        "from": "megaseadramon"
+      },
+      {
+        "type": "single",
+        "from": "hisyaryumon"
+      },
+      {
+        "type": "single",
+        "from": "brachiomon"
+      }
     ],
     "evolvesTo": [
       "alphamon-ouryuken"
@@ -4278,8 +6515,14 @@
     "name": "Ophanimon",
     "stage": "Mega",
     "evolvesFrom": [
-      "angewomon",
-      "piximon"
+      {
+        "type": "single",
+        "from": "angewomon"
+      },
+      {
+        "type": "single",
+        "from": "piximon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4287,8 +6530,14 @@
     "name": "ClavisAngemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "magnaangemon",
-      "piximon"
+      {
+        "type": "single",
+        "from": "magnaangemon"
+      },
+      {
+        "type": "single",
+        "from": "piximon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4296,7 +6545,10 @@
     "name": "Craniamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "andromon"
+      {
+        "type": "single",
+        "from": "andromon"
+      }
     ],
     "evolvesTo": [
       "craniamon-plus-enbarrmon"
@@ -4306,9 +6558,18 @@
     "name": "Eaglemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "hippogryphonmon",
-      "chirinmon",
-      "parrotmon"
+      {
+        "type": "single",
+        "from": "hippogryphonmon"
+      },
+      {
+        "type": "single",
+        "from": "chirinmon"
+      },
+      {
+        "type": "single",
+        "from": "parrotmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4316,7 +6577,10 @@
     "name": "Chronomon HM",
     "stage": "Mega",
     "evolvesFrom": [
-      "butenmon"
+      {
+        "type": "single",
+        "from": "butenmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4324,10 +6588,22 @@
     "name": "Cherubimon (Black)",
     "stage": "Mega",
     "evolvesFrom": [
-      "greatgrizzlymon",
-      "infermon",
-      "antylamon",
-      "metalgreymon-blue"
+      {
+        "type": "single",
+        "from": "greatgrizzlymon"
+      },
+      {
+        "type": "single",
+        "from": "infermon"
+      },
+      {
+        "type": "single",
+        "from": "antylamon"
+      },
+      {
+        "type": "single",
+        "from": "metalgreymon-blue"
+      }
     ],
     "evolvesTo": []
   },
@@ -4335,9 +6611,18 @@
     "name": "Cherubimon (Good)",
     "stage": "Mega",
     "evolvesFrom": [
-      "extyrannomon",
-      "crescemon",
-      "antylamon"
+      {
+        "type": "single",
+        "from": "extyrannomon"
+      },
+      {
+        "type": "single",
+        "from": "crescemon"
+      },
+      {
+        "type": "single",
+        "from": "antylamon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4345,10 +6630,22 @@
     "name": "Goldramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "superstarmon",
-      "magnaangemon",
-      "aeroveedramon",
-      "shakkoumon"
+      {
+        "type": "single",
+        "from": "superstarmon"
+      },
+      {
+        "type": "single",
+        "from": "magnaangemon"
+      },
+      {
+        "type": "single",
+        "from": "aeroveedramon"
+      },
+      {
+        "type": "single",
+        "from": "shakkoumon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4356,8 +6653,14 @@
     "name": "ShineGreymon",
     "stage": "Mega",
     "evolvesFrom": [
-      "rizegreymon",
-      "wingdramon"
+      {
+        "type": "single",
+        "from": "rizegreymon"
+      },
+      {
+        "type": "single",
+        "from": "wingdramon"
+      }
     ],
     "evolvesTo": [
       "shinegreymon-bm"
@@ -4367,9 +6670,18 @@
     "name": "Justimon",
     "stage": "Mega",
     "evolvesFrom": [
-      "pandamon",
-      "superstarmon",
-      "cyberdramon"
+      {
+        "type": "single",
+        "from": "pandamon"
+      },
+      {
+        "type": "single",
+        "from": "superstarmon"
+      },
+      {
+        "type": "single",
+        "from": "cyberdramon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4377,10 +6689,22 @@
     "name": "SkullMammothmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "skullbaluchimon",
-      "skullgreymon",
-      "mammothmon",
-      "enbarrmon"
+      {
+        "type": "single",
+        "from": "skullbaluchimon"
+      },
+      {
+        "type": "single",
+        "from": "skullgreymon"
+      },
+      {
+        "type": "single",
+        "from": "mammothmon"
+      },
+      {
+        "type": "single",
+        "from": "enbarrmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4388,9 +6712,18 @@
     "name": "SlashAngemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "matadormon",
-      "magnaangemon",
-      "knightmon"
+      {
+        "type": "single",
+        "from": "matadormon"
+      },
+      {
+        "type": "single",
+        "from": "magnaangemon"
+      },
+      {
+        "type": "single",
+        "from": "knightmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4398,9 +6731,18 @@
     "name": "Kentaurosmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "rizegreymon",
-      "chirinmon",
-      "enbarrmon"
+      {
+        "type": "single",
+        "from": "rizegreymon"
+      },
+      {
+        "type": "single",
+        "from": "chirinmon"
+      },
+      {
+        "type": "single",
+        "from": "enbarrmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4408,8 +6750,14 @@
     "name": "Slayerdramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "wingdramon",
-      "aeroveedramon"
+      {
+        "type": "single",
+        "from": "wingdramon"
+      },
+      {
+        "type": "single",
+        "from": "aeroveedramon"
+      }
     ],
     "evolvesTo": [
       "examon"
@@ -4419,8 +6767,14 @@
     "name": "Seraphimon",
     "stage": "Mega",
     "evolvesFrom": [
-      "magnaangemon",
-      "flaremon"
+      {
+        "type": "single",
+        "from": "magnaangemon"
+      },
+      {
+        "type": "single",
+        "from": "flaremon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4428,9 +6782,18 @@
     "name": "MegaGargomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "machgaogamon",
-      "rapidmon",
-      "cannonbeemon"
+      {
+        "type": "single",
+        "from": "machgaogamon"
+      },
+      {
+        "type": "single",
+        "from": "rapidmon"
+      },
+      {
+        "type": "single",
+        "from": "cannonbeemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4438,9 +6801,18 @@
     "name": "Durandamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "grademon",
-      "omnishoutmon",
-      "duramon"
+      {
+        "type": "single",
+        "from": "grademon"
+      },
+      {
+        "type": "single",
+        "from": "omnishoutmon"
+      },
+      {
+        "type": "single",
+        "from": "duramon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4448,9 +6820,18 @@
     "name": "Neptunemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "whamon",
-      "divermon",
-      "sharkmon"
+      {
+        "type": "single",
+        "from": "whamon"
+      },
+      {
+        "type": "single",
+        "from": "divermon"
+      },
+      {
+        "type": "single",
+        "from": "sharkmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4458,10 +6839,22 @@
     "name": "HiAndromon",
     "stage": "Mega",
     "evolvesFrom": [
-      "locomon",
-      "mummymon",
-      "andromon",
-      "rapidmon"
+      {
+        "type": "single",
+        "from": "locomon"
+      },
+      {
+        "type": "single",
+        "from": "mummymon"
+      },
+      {
+        "type": "single",
+        "from": "andromon"
+      },
+      {
+        "type": "single",
+        "from": "rapidmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4469,9 +6862,18 @@
     "name": "BanchoLeomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "volcanomon",
-      "grapleomon",
-      "loaderleomon"
+      {
+        "type": "single",
+        "from": "volcanomon"
+      },
+      {
+        "type": "single",
+        "from": "grapleomon"
+      },
+      {
+        "type": "single",
+        "from": "loaderleomon"
+      }
     ],
     "evolvesTo": [
       "chaosmon-valdur-arm",
@@ -4482,9 +6884,18 @@
     "name": "HerculesKabuterimon",
     "stage": "Mega",
     "evolvesFrom": [
-      "megakabuterimon",
-      "okuwamon",
-      "jewelbeemon"
+      {
+        "type": "single",
+        "from": "megakabuterimon"
+      },
+      {
+        "type": "single",
+        "from": "okuwamon"
+      },
+      {
+        "type": "single",
+        "from": "jewelbeemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4492,8 +6903,14 @@
     "name": "Phoenixmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "garudamon",
-      "parrotmon"
+      {
+        "type": "single",
+        "from": "garudamon"
+      },
+      {
+        "type": "single",
+        "from": "parrotmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4501,8 +6918,14 @@
     "name": "Magnadramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "angewomon",
-      "shakkoumon"
+      {
+        "type": "single",
+        "from": "angewomon"
+      },
+      {
+        "type": "single",
+        "from": "shakkoumon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4510,8 +6933,13 @@
     "name": "Mastemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "ladydevimon",
-      "angewomon"
+      {
+        "type": "fusion",
+        "partners": [
+          "angewomon",
+          "ladydevimon"
+        ]
+      }
     ],
     "evolvesTo": []
   },
@@ -4519,8 +6947,14 @@
     "name": "MarineAngemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "whamon",
-      "sirenmon"
+      {
+        "type": "single",
+        "from": "whamon"
+      },
+      {
+        "type": "single",
+        "from": "sirenmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4528,8 +6962,14 @@
     "name": "Marsmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "bluemeramon",
-      "grapleomon"
+      {
+        "type": "single",
+        "from": "bluemeramon"
+      },
+      {
+        "type": "single",
+        "from": "grapleomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4537,10 +6977,22 @@
     "name": "Jupitermon",
     "stage": "Mega",
     "evolvesFrom": [
-      "aegiochusmon",
-      "aegiochusmon-holy",
-      "aegiochusmon-blue",
-      "aegiochusmon-green"
+      {
+        "type": "single",
+        "from": "aegiochusmon"
+      },
+      {
+        "type": "single",
+        "from": "aegiochusmon-holy"
+      },
+      {
+        "type": "single",
+        "from": "aegiochusmon-blue"
+      },
+      {
+        "type": "single",
+        "from": "aegiochusmon-green"
+      }
     ],
     "evolvesTo": [
       "jupitermon-wm"
@@ -4550,9 +7002,18 @@
     "name": "Ravemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "darksuperstarmon",
-      "phantomon",
-      "crowmon"
+      {
+        "type": "single",
+        "from": "darksuperstarmon"
+      },
+      {
+        "type": "single",
+        "from": "phantomon"
+      },
+      {
+        "type": "single",
+        "from": "crowmon"
+      }
     ],
     "evolvesTo": [
       "ravemon-bm"
@@ -4562,9 +7023,18 @@
     "name": "UltimateBrachiomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "triceramon",
-      "metaltyrannomon",
-      "brachiomon"
+      {
+        "type": "single",
+        "from": "triceramon"
+      },
+      {
+        "type": "single",
+        "from": "metaltyrannomon"
+      },
+      {
+        "type": "single",
+        "from": "brachiomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4572,8 +7042,14 @@
     "name": "Vulcanusmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "dragomon",
-      "scorpiomon"
+      {
+        "type": "single",
+        "from": "dragomon"
+      },
+      {
+        "type": "single",
+        "from": "scorpiomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4581,8 +7057,14 @@
     "name": "Gankoomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "volcanomon",
-      "saviorhuckmon"
+      {
+        "type": "single",
+        "from": "volcanomon"
+      },
+      {
+        "type": "single",
+        "from": "saviorhuckmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4590,9 +7072,18 @@
     "name": "Kuzuhamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "matadormon",
-      "taomon",
-      "crowmon"
+      {
+        "type": "single",
+        "from": "matadormon"
+      },
+      {
+        "type": "single",
+        "from": "taomon"
+      },
+      {
+        "type": "single",
+        "from": "crowmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4600,9 +7091,18 @@
     "name": "GroundLocomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "bigmamemon",
-      "locomon",
-      "masterblimpmon"
+      {
+        "type": "single",
+        "from": "bigmamemon"
+      },
+      {
+        "type": "single",
+        "from": "locomon"
+      },
+      {
+        "type": "single",
+        "from": "masterblimpmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4610,9 +7110,18 @@
     "name": "Gryphonmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "hippogryphonmon",
-      "garudamon",
-      "butenmon"
+      {
+        "type": "single",
+        "from": "hippogryphonmon"
+      },
+      {
+        "type": "single",
+        "from": "garudamon"
+      },
+      {
+        "type": "single",
+        "from": "butenmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4620,10 +7129,22 @@
     "name": "Ceresmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "ceresmon-medium",
-      "sirenmon",
-      "lillymon",
-      "deramon"
+      {
+        "type": "single",
+        "from": "ceresmon-medium"
+      },
+      {
+        "type": "single",
+        "from": "sirenmon"
+      },
+      {
+        "type": "single",
+        "from": "lillymon"
+      },
+      {
+        "type": "single",
+        "from": "deramon"
+      }
     ],
     "evolvesTo": [
       "ceresmon-medium"
@@ -4633,7 +7154,10 @@
     "name": "Ceresmon Medium",
     "stage": "Mega",
     "evolvesFrom": [
-      "ceresmon"
+      {
+        "type": "single",
+        "from": "ceresmon"
+      }
     ],
     "evolvesTo": [
       "ceresmon"
@@ -4643,10 +7167,22 @@
     "name": "SaberLeomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "cerberusmon",
-      "cerberusmon-wm",
-      "grapleomon",
-      "iceleomon"
+      {
+        "type": "single",
+        "from": "cerberusmon"
+      },
+      {
+        "type": "single",
+        "from": "cerberusmon-wm"
+      },
+      {
+        "type": "single",
+        "from": "grapleomon"
+      },
+      {
+        "type": "single",
+        "from": "iceleomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4654,8 +7190,14 @@
     "name": "Sakuyamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "taomon",
-      "phantomon"
+      {
+        "type": "single",
+        "from": "taomon"
+      },
+      {
+        "type": "single",
+        "from": "phantomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4663,9 +7205,18 @@
     "name": "Jesmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "saviorhuckmon",
-      "garudamon",
-      "jesmon-x-antibody"
+      {
+        "type": "single",
+        "from": "saviorhuckmon"
+      },
+      {
+        "type": "single",
+        "from": "garudamon"
+      },
+      {
+        "type": "single",
+        "from": "jesmon-x-antibody"
+      }
     ],
     "evolvesTo": [
       "jesmon-x-antibody"
@@ -4675,9 +7226,18 @@
     "name": "JumboGamemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "shaujinmon",
-      "megaseadramon",
-      "garbagemon"
+      {
+        "type": "single",
+        "from": "shaujinmon"
+      },
+      {
+        "type": "single",
+        "from": "megaseadramon"
+      },
+      {
+        "type": "single",
+        "from": "garbagemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4685,8 +7245,14 @@
     "name": "Dianamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "crescemon",
-      "antylamon"
+      {
+        "type": "single",
+        "from": "crescemon"
+      },
+      {
+        "type": "single",
+        "from": "antylamon"
+      }
     ],
     "evolvesTo": [
       "gracenovamon"
@@ -4696,9 +7262,18 @@
     "name": "Dynasmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "grademon",
-      "hippogryphonmon",
-      "mistymon"
+      {
+        "type": "single",
+        "from": "grademon"
+      },
+      {
+        "type": "single",
+        "from": "hippogryphonmon"
+      },
+      {
+        "type": "single",
+        "from": "mistymon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4706,9 +7281,18 @@
     "name": "Leopardmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "grapleomon",
-      "knightmon",
-      "leopardmon-lm"
+      {
+        "type": "single",
+        "from": "grapleomon"
+      },
+      {
+        "type": "single",
+        "from": "knightmon"
+      },
+      {
+        "type": "single",
+        "from": "leopardmon-lm"
+      }
     ],
     "evolvesTo": [
       "leopardmon-lm"
@@ -4718,7 +7302,10 @@
     "name": "Leopardmon LM",
     "stage": "Mega",
     "evolvesFrom": [
-      "leopardmon"
+      {
+        "type": "single",
+        "from": "leopardmon"
+      }
     ],
     "evolvesTo": [
       "leopardmon"
@@ -4728,8 +7315,14 @@
     "name": "Dorugoramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "dorugreymon",
-      "paildramon"
+      {
+        "type": "single",
+        "from": "dorugreymon"
+      },
+      {
+        "type": "single",
+        "from": "paildramon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4737,10 +7330,22 @@
     "name": "PileVolcanomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "volcanomon",
-      "etemon",
-      "omnishoutmon",
-      "weregarurumon-black"
+      {
+        "type": "single",
+        "from": "volcanomon"
+      },
+      {
+        "type": "single",
+        "from": "etemon"
+      },
+      {
+        "type": "single",
+        "from": "omnishoutmon"
+      },
+      {
+        "type": "single",
+        "from": "weregarurumon-black"
+      }
     ],
     "evolvesTo": []
   },
@@ -4748,10 +7353,22 @@
     "name": "PrinceMamemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "bigmamemon",
-      "catchmamemon",
-      "superstarmon",
-      "mamemon"
+      {
+        "type": "single",
+        "from": "bigmamemon"
+      },
+      {
+        "type": "single",
+        "from": "catchmamemon"
+      },
+      {
+        "type": "single",
+        "from": "superstarmon"
+      },
+      {
+        "type": "single",
+        "from": "mamemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4759,9 +7376,18 @@
     "name": "Plesiomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "whamon",
-      "zudomon",
-      "divermon"
+      {
+        "type": "single",
+        "from": "whamon"
+      },
+      {
+        "type": "single",
+        "from": "zudomon"
+      },
+      {
+        "type": "single",
+        "from": "divermon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4769,9 +7395,18 @@
     "name": "Boltmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "andromon",
-      "skullmeramon",
-      "meteormon"
+      {
+        "type": "single",
+        "from": "andromon"
+      },
+      {
+        "type": "single",
+        "from": "skullmeramon"
+      },
+      {
+        "type": "single",
+        "from": "meteormon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4779,9 +7414,18 @@
     "name": "MirageGaogamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "pandamon",
-      "machgaogamon",
-      "iceleomon"
+      {
+        "type": "single",
+        "from": "pandamon"
+      },
+      {
+        "type": "single",
+        "from": "machgaogamon"
+      },
+      {
+        "type": "single",
+        "from": "iceleomon"
+      }
     ],
     "evolvesTo": [
       "miragegaogamon-bm"
@@ -4791,9 +7435,18 @@
     "name": "MetalGarurumon",
     "stage": "Mega",
     "evolvesFrom": [
-      "weregarurumon",
-      "metalmamemon",
-      "loaderleomon"
+      {
+        "type": "single",
+        "from": "weregarurumon"
+      },
+      {
+        "type": "single",
+        "from": "metalmamemon"
+      },
+      {
+        "type": "single",
+        "from": "loaderleomon"
+      }
     ],
     "evolvesTo": [
       "omnimon"
@@ -4803,10 +7456,22 @@
     "name": "MetalSeadramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "megaseadramon",
-      "waruseadramon",
-      "sharkmon",
-      "skullseadramon"
+      {
+        "type": "single",
+        "from": "megaseadramon"
+      },
+      {
+        "type": "single",
+        "from": "waruseadramon"
+      },
+      {
+        "type": "single",
+        "from": "sharkmon"
+      },
+      {
+        "type": "single",
+        "from": "skullseadramon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4814,7 +7479,10 @@
     "name": "MedievalGallantmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "mistymon"
+      {
+        "type": "single",
+        "from": "mistymon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4822,10 +7490,22 @@
     "name": "Rosemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "lilamon",
-      "lillymon",
-      "cherrymon",
-      "pumpkinmon"
+      {
+        "type": "single",
+        "from": "lilamon"
+      },
+      {
+        "type": "single",
+        "from": "lillymon"
+      },
+      {
+        "type": "single",
+        "from": "cherrymon"
+      },
+      {
+        "type": "single",
+        "from": "pumpkinmon"
+      }
     ],
     "evolvesTo": [
       "rosemon-bm"
@@ -4835,8 +7515,14 @@
     "name": "Lotosmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "arukenimon",
-      "pumpkinmon"
+      {
+        "type": "single",
+        "from": "arukenimon"
+      },
+      {
+        "type": "single",
+        "from": "pumpkinmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4844,9 +7530,18 @@
     "name": "AvengeKidmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "mummymon",
-      "skullmeramon",
-      "vademon"
+      {
+        "type": "single",
+        "from": "mummymon"
+      },
+      {
+        "type": "single",
+        "from": "skullmeramon"
+      },
+      {
+        "type": "single",
+        "from": "vademon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4854,9 +7549,18 @@
     "name": "Ebemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "skullsatamon",
-      "dragomon",
-      "vademon"
+      {
+        "type": "single",
+        "from": "skullsatamon"
+      },
+      {
+        "type": "single",
+        "from": "dragomon"
+      },
+      {
+        "type": "single",
+        "from": "vademon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4864,8 +7568,14 @@
     "name": "VenomMyotismon",
     "stage": "Mega",
     "evolvesFrom": [
-      "myotismon",
-      "astamon"
+      {
+        "type": "single",
+        "from": "myotismon"
+      },
+      {
+        "type": "single",
+        "from": "astamon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4873,7 +7583,10 @@
     "name": "AncientWisemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "wisemon"
+      {
+        "type": "single",
+        "from": "wisemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4881,9 +7594,18 @@
     "name": "Gaiomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "hisyaryumon",
-      "metalgreymon",
-      "butenmon"
+      {
+        "type": "single",
+        "from": "hisyaryumon"
+      },
+      {
+        "type": "single",
+        "from": "metalgreymon"
+      },
+      {
+        "type": "single",
+        "from": "butenmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4891,9 +7613,18 @@
     "name": "ChaosGallantmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "wargrowlmon",
-      "mistymon",
-      "wisemon"
+      {
+        "type": "single",
+        "from": "wargrowlmon"
+      },
+      {
+        "type": "single",
+        "from": "mistymon"
+      },
+      {
+        "type": "single",
+        "from": "wisemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4901,9 +7632,18 @@
     "name": "Chaosdramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "wargrowlmon",
-      "gigadramon",
-      "loaderleomon"
+      {
+        "type": "single",
+        "from": "wargrowlmon"
+      },
+      {
+        "type": "single",
+        "from": "gigadramon"
+      },
+      {
+        "type": "single",
+        "from": "loaderleomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4911,8 +7651,14 @@
     "name": "Callismon",
     "stage": "Mega",
     "evolvesFrom": [
-      "monzaemon",
-      "greatgrizzlymon"
+      {
+        "type": "single",
+        "from": "monzaemon"
+      },
+      {
+        "type": "single",
+        "from": "greatgrizzlymon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4920,10 +7666,22 @@
     "name": "Gundramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "orochimon",
-      "gigadramon",
-      "masterblimpmon",
-      "tankdramon"
+      {
+        "type": "single",
+        "from": "orochimon"
+      },
+      {
+        "type": "single",
+        "from": "gigadramon"
+      },
+      {
+        "type": "single",
+        "from": "masterblimpmon"
+      },
+      {
+        "type": "single",
+        "from": "tankdramon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4931,9 +7689,18 @@
     "name": "KingEtemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "monzaemon",
-      "etemon",
-      "shogungekomon"
+      {
+        "type": "single",
+        "from": "monzaemon"
+      },
+      {
+        "type": "single",
+        "from": "etemon"
+      },
+      {
+        "type": "single",
+        "from": "shogungekomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4941,8 +7708,14 @@
     "name": "GranDracmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "matadormon",
-      "kimeramon"
+      {
+        "type": "single",
+        "from": "matadormon"
+      },
+      {
+        "type": "single",
+        "from": "kimeramon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4950,8 +7723,14 @@
     "name": "Chronomon DM",
     "stage": "Mega",
     "evolvesFrom": [
-      "aegiochusmon-dark",
-      "butenmon"
+      {
+        "type": "single",
+        "from": "aegiochusmon-dark"
+      },
+      {
+        "type": "single",
+        "from": "butenmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4959,8 +7738,14 @@
     "name": "Zanbamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "mistymon",
-      "knightmon"
+      {
+        "type": "single",
+        "from": "mistymon"
+      },
+      {
+        "type": "single",
+        "from": "knightmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4968,7 +7753,10 @@
     "name": "ZombiePlutomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "plutomon"
+      {
+        "type": "single",
+        "from": "plutomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4976,9 +7764,18 @@
     "name": "Darkdramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "paildramon",
-      "tankdramon",
-      "metalgreymon-blue"
+      {
+        "type": "single",
+        "from": "paildramon"
+      },
+      {
+        "type": "single",
+        "from": "tankdramon"
+      },
+      {
+        "type": "single",
+        "from": "metalgreymon-blue"
+      }
     ],
     "evolvesTo": [
       "chaosmon"
@@ -4988,10 +7785,22 @@
     "name": "TigerVespamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "dinobeemon",
-      "saviorhuckmon",
-      "jewelbeemon",
-      "cannonbeemon"
+      {
+        "type": "single",
+        "from": "dinobeemon"
+      },
+      {
+        "type": "single",
+        "from": "saviorhuckmon"
+      },
+      {
+        "type": "single",
+        "from": "jewelbeemon"
+      },
+      {
+        "type": "single",
+        "from": "cannonbeemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -4999,9 +7808,18 @@
     "name": "Titamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "darksuperstarmon",
-      "digitamamon",
-      "skullgreymon"
+      {
+        "type": "single",
+        "from": "darksuperstarmon"
+      },
+      {
+        "type": "single",
+        "from": "digitamamon"
+      },
+      {
+        "type": "single",
+        "from": "skullgreymon"
+      }
     ],
     "evolvesTo": [
       "titamon-plus-skullbaluchimon"
@@ -5011,9 +7829,18 @@
     "name": "TyrantKabuterimon",
     "stage": "Mega",
     "evolvesFrom": [
-      "arukenimon",
-      "megakabuterimon",
-      "okuwamon"
+      {
+        "type": "single",
+        "from": "arukenimon"
+      },
+      {
+        "type": "single",
+        "from": "megakabuterimon"
+      },
+      {
+        "type": "single",
+        "from": "okuwamon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5021,8 +7848,14 @@
     "name": "Creepymon",
     "stage": "Mega",
     "evolvesFrom": [
-      "myotismon",
-      "wisemon"
+      {
+        "type": "single",
+        "from": "myotismon"
+      },
+      {
+        "type": "single",
+        "from": "wisemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5030,9 +7863,18 @@
     "name": "Gallantmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "wargrowlmon",
-      "duramon",
-      "gallantmon-x-antibody"
+      {
+        "type": "single",
+        "from": "wargrowlmon"
+      },
+      {
+        "type": "single",
+        "from": "duramon"
+      },
+      {
+        "type": "single",
+        "from": "gallantmon-x-antibody"
+      }
     ],
     "evolvesTo": [
       "gallantmon-cm",
@@ -5043,10 +7885,22 @@
     "name": "Bacchusmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "orochimon",
-      "digitamamon",
-      "shogungekomon",
-      "bacchusmon-dm"
+      {
+        "type": "single",
+        "from": "orochimon"
+      },
+      {
+        "type": "single",
+        "from": "digitamamon"
+      },
+      {
+        "type": "single",
+        "from": "shogungekomon"
+      },
+      {
+        "type": "single",
+        "from": "bacchusmon-dm"
+      }
     ],
     "evolvesTo": [
       "bacchusmon-dm"
@@ -5056,7 +7910,10 @@
     "name": "Bacchusmon DM",
     "stage": "Mega",
     "evolvesFrom": [
-      "bacchusmon"
+      {
+        "type": "single",
+        "from": "bacchusmon"
+      }
     ],
     "evolvesTo": [
       "bacchusmon"
@@ -5066,8 +7923,14 @@
     "name": "Barbamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "skullsatamon",
-      "shaujinmon"
+      {
+        "type": "single",
+        "from": "skullsatamon"
+      },
+      {
+        "type": "single",
+        "from": "shaujinmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5075,8 +7938,14 @@
     "name": "Piedmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "skullsatamon",
-      "phantomon"
+      {
+        "type": "single",
+        "from": "skullsatamon"
+      },
+      {
+        "type": "single",
+        "from": "phantomon"
+      }
     ],
     "evolvesTo": [
       "apocalymon"
@@ -5086,9 +7955,18 @@
     "name": "Puppetmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "lilamon",
-      "shaujinmon",
-      "cherrymon"
+      {
+        "type": "single",
+        "from": "lilamon"
+      },
+      {
+        "type": "single",
+        "from": "shaujinmon"
+      },
+      {
+        "type": "single",
+        "from": "cherrymon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5096,9 +7974,18 @@
     "name": "Pharaohmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "bluemeramon",
-      "mummymon",
-      "datamon"
+      {
+        "type": "single",
+        "from": "bluemeramon"
+      },
+      {
+        "type": "single",
+        "from": "mummymon"
+      },
+      {
+        "type": "single",
+        "from": "datamon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5106,9 +7993,18 @@
     "name": "Pukumon",
     "stage": "Mega",
     "evolvesFrom": [
-      "shogungekomon",
-      "mamemon",
-      "scorpiomon"
+      {
+        "type": "single",
+        "from": "shogungekomon"
+      },
+      {
+        "type": "single",
+        "from": "mamemon"
+      },
+      {
+        "type": "single",
+        "from": "scorpiomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5116,10 +8012,22 @@
     "name": "PlatinumNumemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "bigmamemon",
-      "catchmamemon",
-      "deramon",
-      "blackkingnumemon"
+      {
+        "type": "single",
+        "from": "bigmamemon"
+      },
+      {
+        "type": "single",
+        "from": "catchmamemon"
+      },
+      {
+        "type": "single",
+        "from": "deramon"
+      },
+      {
+        "type": "single",
+        "from": "blackkingnumemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5127,9 +8035,18 @@
     "name": "Plutomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "cerberusmon",
-      "cerberusmon-wm",
-      "astamon"
+      {
+        "type": "single",
+        "from": "cerberusmon"
+      },
+      {
+        "type": "single",
+        "from": "cerberusmon-wm"
+      },
+      {
+        "type": "single",
+        "from": "astamon"
+      }
     ],
     "evolvesTo": [
       "zombieplutomon"
@@ -5139,8 +8056,14 @@
     "name": "Breakdramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "triceramon",
-      "groundramon"
+      {
+        "type": "single",
+        "from": "triceramon"
+      },
+      {
+        "type": "single",
+        "from": "groundramon"
+      }
     ],
     "evolvesTo": [
       "examon"
@@ -5150,8 +8073,14 @@
     "name": "MaloMyotismon",
     "stage": "Mega",
     "evolvesFrom": [
-      "myotismon",
-      "infermon"
+      {
+        "type": "single",
+        "from": "myotismon"
+      },
+      {
+        "type": "single",
+        "from": "infermon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5159,9 +8088,18 @@
     "name": "BeelStarmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "ladydevimon",
-      "darksuperstarmon",
-      "silphymon"
+      {
+        "type": "single",
+        "from": "ladydevimon"
+      },
+      {
+        "type": "single",
+        "from": "darksuperstarmon"
+      },
+      {
+        "type": "single",
+        "from": "silphymon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5169,8 +8107,14 @@
     "name": "Beelzemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "astamon",
-      "skullmeramon"
+      {
+        "type": "single",
+        "from": "astamon"
+      },
+      {
+        "type": "single",
+        "from": "skullmeramon"
+      }
     ],
     "evolvesTo": [
       "beelzemon-bm"
@@ -5180,9 +8124,18 @@
     "name": "Belphemon SM",
     "stage": "Mega",
     "evolvesFrom": [
-      "extyrannomon",
-      "astamon",
-      "phantomon"
+      {
+        "type": "single",
+        "from": "extyrannomon"
+      },
+      {
+        "type": "single",
+        "from": "astamon"
+      },
+      {
+        "type": "single",
+        "from": "phantomon"
+      }
     ],
     "evolvesTo": [
       "belphemon-rm"
@@ -5192,9 +8145,18 @@
     "name": "MagnaKidmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "rizegreymon",
-      "metalmamemon",
-      "omnishoutmon"
+      {
+        "type": "single",
+        "from": "rizegreymon"
+      },
+      {
+        "type": "single",
+        "from": "metalmamemon"
+      },
+      {
+        "type": "single",
+        "from": "omnishoutmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5202,8 +8164,14 @@
     "name": "Minervamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "orochimon",
-      "silphymon"
+      {
+        "type": "single",
+        "from": "orochimon"
+      },
+      {
+        "type": "single",
+        "from": "silphymon"
+      }
     ],
     "evolvesTo": [
       "mervamon"
@@ -5213,8 +8181,13 @@
     "name": "Millenniummon",
     "stage": "Mega",
     "evolvesFrom": [
-      "kimeramon",
-      "machinedramon"
+      {
+        "type": "fusion",
+        "partners": [
+          "machinedramon",
+          "kimeramon"
+        ]
+      }
     ],
     "evolvesTo": []
   },
@@ -5222,9 +8195,18 @@
     "name": "Machinedramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "kimeramon",
-      "megadramon",
-      "metaltyrannomon"
+      {
+        "type": "single",
+        "from": "kimeramon"
+      },
+      {
+        "type": "single",
+        "from": "megadramon"
+      },
+      {
+        "type": "single",
+        "from": "metaltyrannomon"
+      }
     ],
     "evolvesTo": [
       "millenniummon"
@@ -5234,10 +8216,22 @@
     "name": "Megidramon",
     "stage": "Mega",
     "evolvesFrom": [
-      "waruseadramon",
-      "wargrowlmon",
-      "groundramon",
-      "megadramon"
+      {
+        "type": "single",
+        "from": "waruseadramon"
+      },
+      {
+        "type": "single",
+        "from": "wargrowlmon"
+      },
+      {
+        "type": "single",
+        "from": "groundramon"
+      },
+      {
+        "type": "single",
+        "from": "megadramon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5245,10 +8239,22 @@
     "name": "MetalEtemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "etemon",
-      "garbagemon",
-      "blackkingnumemon",
-      "meteormon"
+      {
+        "type": "single",
+        "from": "etemon"
+      },
+      {
+        "type": "single",
+        "from": "garbagemon"
+      },
+      {
+        "type": "single",
+        "from": "blackkingnumemon"
+      },
+      {
+        "type": "single",
+        "from": "meteormon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5256,8 +8262,14 @@
     "name": "Merukimon",
     "stage": "Mega",
     "evolvesFrom": [
-      "pandamon",
-      "weregarurumon"
+      {
+        "type": "single",
+        "from": "pandamon"
+      },
+      {
+        "type": "single",
+        "from": "weregarurumon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5265,9 +8277,18 @@
     "name": "Junomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "angewomon",
-      "junomon-hm",
-      "shakkoumon"
+      {
+        "type": "single",
+        "from": "angewomon"
+      },
+      {
+        "type": "single",
+        "from": "junomon-hm"
+      },
+      {
+        "type": "single",
+        "from": "shakkoumon"
+      }
     ],
     "evolvesTo": [
       "junomon-hm"
@@ -5277,7 +8298,10 @@
     "name": "Junomon HM",
     "stage": "Mega",
     "evolvesFrom": [
-      "junomon"
+      {
+        "type": "single",
+        "from": "junomon"
+      }
     ],
     "evolvesTo": [
       "junomon"
@@ -5287,9 +8311,18 @@
     "name": "RustTyrannomon",
     "stage": "Mega",
     "evolvesFrom": [
-      "extyrannomon",
-      "metaltyrannomon",
-      "brachiomon"
+      {
+        "type": "single",
+        "from": "extyrannomon"
+      },
+      {
+        "type": "single",
+        "from": "metaltyrannomon"
+      },
+      {
+        "type": "single",
+        "from": "brachiomon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5297,9 +8330,18 @@
     "name": "Leviamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "whamon",
-      "waruseadramon",
-      "skullseadramon"
+      {
+        "type": "single",
+        "from": "whamon"
+      },
+      {
+        "type": "single",
+        "from": "waruseadramon"
+      },
+      {
+        "type": "single",
+        "from": "skullseadramon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5307,9 +8349,18 @@
     "name": "Lilithmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "lilamon",
-      "ladydevimon",
-      "arukenimon"
+      {
+        "type": "single",
+        "from": "lilamon"
+      },
+      {
+        "type": "single",
+        "from": "ladydevimon"
+      },
+      {
+        "type": "single",
+        "from": "arukenimon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5317,8 +8368,14 @@
     "name": "LordKnightmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "crescemon",
-      "knightmon"
+      {
+        "type": "single",
+        "from": "crescemon"
+      },
+      {
+        "type": "single",
+        "from": "knightmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5326,8 +8383,14 @@
     "name": "Imperialdramon DM",
     "stage": "Mega",
     "evolvesFrom": [
-      "paildramon",
-      "imperialdramon-fm"
+      {
+        "type": "single",
+        "from": "paildramon"
+      },
+      {
+        "type": "single",
+        "from": "imperialdramon-fm"
+      }
     ],
     "evolvesTo": [
       "imperialdramon-fm",
@@ -5338,7 +8401,10 @@
     "name": "Imperialdramon FM",
     "stage": "Mega",
     "evolvesFrom": [
-      "imperialdramon-dm"
+      {
+        "type": "single",
+        "from": "imperialdramon-dm"
+      }
     ],
     "evolvesTo": [
       "imperialdramon-pm",
@@ -5349,9 +8415,18 @@
     "name": "Vikemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "zudomon",
-      "mammothmon",
-      "shakkoumon"
+      {
+        "type": "single",
+        "from": "zudomon"
+      },
+      {
+        "type": "single",
+        "from": "mammothmon"
+      },
+      {
+        "type": "single",
+        "from": "shakkoumon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5359,8 +8434,14 @@
     "name": "Valkyrimon",
     "stage": "Mega",
     "evolvesFrom": [
-      "chirinmon",
-      "silphymon"
+      {
+        "type": "single",
+        "from": "chirinmon"
+      },
+      {
+        "type": "single",
+        "from": "silphymon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5368,9 +8449,18 @@
     "name": "GranKuwagamon",
     "stage": "Mega",
     "evolvesFrom": [
-      "dinobeemon",
-      "cherrymon",
-      "okuwamon"
+      {
+        "type": "single",
+        "from": "dinobeemon"
+      },
+      {
+        "type": "single",
+        "from": "cherrymon"
+      },
+      {
+        "type": "single",
+        "from": "okuwamon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5378,8 +8468,14 @@
     "name": "Diaboromon",
     "stage": "Mega",
     "evolvesFrom": [
-      "datamon",
-      "infermon"
+      {
+        "type": "single",
+        "from": "datamon"
+      },
+      {
+        "type": "single",
+        "from": "infermon"
+      }
     ],
     "evolvesTo": [
       "armageddemon"
@@ -5389,7 +8485,10 @@
     "name": "Rapidmon (Armor)",
     "stage": "Armor",
     "evolvesFrom": [
-      "terriermon"
+      {
+        "type": "single",
+        "from": "terriermon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5397,8 +8496,14 @@
     "name": "Magnamon",
     "stage": "Armor",
     "evolvesFrom": [
-      "veemon",
-      "magnamon-x-antibody"
+      {
+        "type": "single",
+        "from": "veemon"
+      },
+      {
+        "type": "single",
+        "from": "magnamon-x-antibody"
+      }
     ],
     "evolvesTo": [
       "magnamon-x-antibody"
@@ -5408,7 +8513,10 @@
     "name": "EmperorGreymon",
     "stage": "Hybrid",
     "evolvesFrom": [
-      "aldamon"
+      {
+        "type": "single",
+        "from": "aldamon"
+      }
     ],
     "evolvesTo": [
       "susanomon"
@@ -5418,8 +8526,14 @@
     "name": "MagnaGarurumon",
     "stage": "Hybrid",
     "evolvesFrom": [
-      "beowolfmon",
-      "magnagarurumon-detached"
+      {
+        "type": "single",
+        "from": "beowolfmon"
+      },
+      {
+        "type": "single",
+        "from": "magnagarurumon-detached"
+      }
     ],
     "evolvesTo": [
       "susanomon",
@@ -5430,7 +8544,10 @@
     "name": "MagnaGarurumon (Detached)",
     "stage": "Hybrid",
     "evolvesFrom": [
-      "magnagarurumon"
+      {
+        "type": "single",
+        "from": "magnagarurumon"
+      }
     ],
     "evolvesTo": [
       "magnagarurumon"
@@ -5440,8 +8557,13 @@
     "name": "Alphamon: Ouryuken",
     "stage": "Mega +",
     "evolvesFrom": [
-      "ouryumon",
-      "alphamon"
+      {
+        "type": "fusion",
+        "partners": [
+          "alphamon",
+          "ouryumon"
+        ]
+      }
     ],
     "evolvesTo": []
   },
@@ -5449,8 +8571,13 @@
     "name": "Craniamon + Enbarrmon",
     "stage": "Mega +",
     "evolvesFrom": [
-      "craniamon",
-      "enbarrmon"
+      {
+        "type": "fusion",
+        "partners": [
+          "craniamon",
+          "enbarrmon"
+        ]
+      }
     ],
     "evolvesTo": []
   },
@@ -5458,8 +8585,14 @@
     "name": "Imperialdramon PM",
     "stage": "Mega +",
     "evolvesFrom": [
-      "imperialdramon-fm",
-      "imperialdramon-dm"
+      {
+        "type": "single",
+        "from": "imperialdramon-fm"
+      },
+      {
+        "type": "single",
+        "from": "imperialdramon-dm"
+      }
     ],
     "evolvesTo": []
   },
@@ -5467,10 +8600,13 @@
     "name": "Omnimon",
     "stage": "Mega +",
     "evolvesFrom": [
-      "wargreymon",
-      "metalgarurumon",
-      "omnimon-zwart",
-      "omnimon-x-antibody"
+      {
+        "type": "fusion",
+        "partners": [
+          "wargreymon",
+          "metalgarurumon"
+        ]
+      }
     ],
     "evolvesTo": [
       "omnimon-zwart",
@@ -5482,9 +8618,13 @@
     "name": "Omnimon Zwart",
     "stage": "Mega +",
     "evolvesFrom": [
-      "omnimon",
-      "blackwargreymon",
-      "metalgarurumon-black"
+      {
+        "type": "fusion",
+        "partners": [
+          "blackwargreymon",
+          "metalgarurumon-black"
+        ]
+      }
     ],
     "evolvesTo": [
       "omnimon",
@@ -5495,8 +8635,13 @@
     "name": "Chaosmon",
     "stage": "Mega +",
     "evolvesFrom": [
-      "bancholeomon",
-      "darkdramon"
+      {
+        "type": "fusion",
+        "partners": [
+          "darkdramon",
+          "bancholeomon"
+        ]
+      }
     ],
     "evolvesTo": []
   },
@@ -5504,8 +8649,13 @@
     "name": "Chaosmon: Valdur Arm",
     "stage": "Mega +",
     "evolvesFrom": [
-      "bancholeomon",
-      "varodurumon"
+      {
+        "type": "fusion",
+        "partners": [
+          "bancholeomon",
+          "varodurumon"
+        ]
+      }
     ],
     "evolvesTo": []
   },
@@ -5513,8 +8663,13 @@
     "name": "GraceNovamon",
     "stage": "Mega +",
     "evolvesFrom": [
-      "apollomon",
-      "dianamon"
+      {
+        "type": "fusion",
+        "partners": [
+          "apollomon",
+          "dianamon"
+        ]
+      }
     ],
     "evolvesTo": []
   },
@@ -5522,7 +8677,10 @@
     "name": "ShineGreymon BM",
     "stage": "Mega +",
     "evolvesFrom": [
-      "shinegreymon"
+      {
+        "type": "single",
+        "from": "shinegreymon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5530,8 +8688,13 @@
     "name": "Susanomon",
     "stage": "Mega +",
     "evolvesFrom": [
-      "emperorgreymon",
-      "magnagarurumon"
+      {
+        "type": "fusion",
+        "partners": [
+          "emperorgreymon",
+          "magnagarurumon"
+        ]
+      }
     ],
     "evolvesTo": []
   },
@@ -5539,7 +8702,10 @@
     "name": "Jupitermon WM",
     "stage": "Mega +",
     "evolvesFrom": [
-      "jupitermon"
+      {
+        "type": "single",
+        "from": "jupitermon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5547,7 +8713,10 @@
     "name": "Ravemon BM",
     "stage": "Mega +",
     "evolvesFrom": [
-      "ravemon"
+      {
+        "type": "single",
+        "from": "ravemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5555,8 +8724,13 @@
     "name": "Examon",
     "stage": "Mega +",
     "evolvesFrom": [
-      "slayerdramon",
-      "breakdramon"
+      {
+        "type": "fusion",
+        "partners": [
+          "slayerdramon",
+          "breakdramon"
+        ]
+      }
     ],
     "evolvesTo": []
   },
@@ -5564,7 +8738,10 @@
     "name": "MirageGaogamon BM",
     "stage": "Mega +",
     "evolvesFrom": [
-      "miragegaogamon"
+      {
+        "type": "single",
+        "from": "miragegaogamon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5572,7 +8749,10 @@
     "name": "Rosemon BM",
     "stage": "Mega +",
     "evolvesFrom": [
-      "rosemon"
+      {
+        "type": "single",
+        "from": "rosemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5580,8 +8760,13 @@
     "name": "Titamon + SkullBaluchimon",
     "stage": "Mega +",
     "evolvesFrom": [
-      "skullbaluchimon",
-      "titamon"
+      {
+        "type": "fusion",
+        "partners": [
+          "titamon",
+          "skullbaluchimon"
+        ]
+      }
     ],
     "evolvesTo": []
   },
@@ -5589,7 +8774,10 @@
     "name": "Gallantmon CM",
     "stage": "Mega +",
     "evolvesFrom": [
-      "gallantmon"
+      {
+        "type": "single",
+        "from": "gallantmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5597,7 +8785,10 @@
     "name": "Beelzemon BM",
     "stage": "Mega +",
     "evolvesFrom": [
-      "beelzemon"
+      {
+        "type": "single",
+        "from": "beelzemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5605,7 +8796,10 @@
     "name": "Belphemon RM",
     "stage": "Mega +",
     "evolvesFrom": [
-      "belphemon-sm"
+      {
+        "type": "single",
+        "from": "belphemon-sm"
+      }
     ],
     "evolvesTo": []
   },
@@ -5613,7 +8807,10 @@
     "name": "Mervamon",
     "stage": "Mega +",
     "evolvesFrom": [
-      "minervamon"
+      {
+        "type": "single",
+        "from": "minervamon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5621,7 +8818,10 @@
     "name": "Lucemon SM",
     "stage": "Mega +",
     "evolvesFrom": [
-      "lucemon-cm"
+      {
+        "type": "single",
+        "from": "lucemon-cm"
+      }
     ],
     "evolvesTo": []
   },
@@ -5629,7 +8829,10 @@
     "name": "Armageddemon",
     "stage": "Mega +",
     "evolvesFrom": [
-      "diaboromon"
+      {
+        "type": "single",
+        "from": "diaboromon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5637,7 +8840,10 @@
     "name": "Agumon (Bond of Bravery)",
     "stage": "Mega +",
     "evolvesFrom": [
-      "agumon"
+      {
+        "type": "single",
+        "from": "agumon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5645,7 +8851,10 @@
     "name": "Apocalymon",
     "stage": "Mega +",
     "evolvesFrom": [
-      "piedmon"
+      {
+        "type": "single",
+        "from": "piedmon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5653,7 +8862,10 @@
     "name": "Gabumon (Bond of Friendship)",
     "stage": "Mega +",
     "evolvesFrom": [
-      "gabumon"
+      {
+        "type": "single",
+        "from": "gabumon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5661,7 +8873,10 @@
     "name": "CresGarurumon",
     "stage": "Mega",
     "evolvesFrom": [
-      "weregarurumon"
+      {
+        "type": "single",
+        "from": "weregarurumon"
+      }
     ],
     "evolvesTo": [
       "omnimon-alter-s"
@@ -5671,8 +8886,14 @@
     "name": "Parallelmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "dragomon",
-      "infermon"
+      {
+        "type": "single",
+        "from": "dragomon"
+      },
+      {
+        "type": "single",
+        "from": "infermon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5680,7 +8901,10 @@
     "name": "BlitzGreymon",
     "stage": "Mega",
     "evolvesFrom": [
-      "metalgreymon"
+      {
+        "type": "single",
+        "from": "metalgreymon"
+      }
     ],
     "evolvesTo": [
       "omnimon-alter-s"
@@ -5690,8 +8914,14 @@
     "name": "Omnimon Alter-B",
     "stage": "Mega +",
     "evolvesFrom": [
-      "omnimon-zwart-defeat",
-      "omnimon-alter-s"
+      {
+        "type": "single",
+        "from": "omnimon-zwart-defeat"
+      },
+      {
+        "type": "single",
+        "from": "omnimon-alter-s"
+      }
     ],
     "evolvesTo": [
       "omnimon-alter-s"
@@ -5701,9 +8931,13 @@
     "name": "Omnimon Alter-S",
     "stage": "Mega +",
     "evolvesFrom": [
-      "blitzgreymon",
-      "cresgarurumon",
-      "omnimon-alter-b"
+      {
+        "type": "fusion",
+        "partners": [
+          "blitzgreymon",
+          "cresgarurumon"
+        ]
+      }
     ],
     "evolvesTo": [
       "omnimon-alter-b"
@@ -5713,7 +8947,10 @@
     "name": "Omnimon Zwart Defeat",
     "stage": "Mega +",
     "evolvesFrom": [
-      "omnimon-zwart"
+      {
+        "type": "single",
+        "from": "omnimon-zwart"
+      }
     ],
     "evolvesTo": [
       "omnimon-alter-b"
@@ -5723,7 +8960,10 @@
     "name": "BanchoMamemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "mamemon"
+      {
+        "type": "single",
+        "from": "mamemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5731,7 +8971,10 @@
     "name": "BanchoLillymon",
     "stage": "Mega",
     "evolvesFrom": [
-      "lillymon"
+      {
+        "type": "single",
+        "from": "lillymon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5739,7 +8982,10 @@
     "name": "BanchoGolemon",
     "stage": "Mega",
     "evolvesFrom": [
-      "golemon"
+      {
+        "type": "single",
+        "from": "golemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5747,7 +8993,10 @@
     "name": "BanchoStingmon",
     "stage": "Mega",
     "evolvesFrom": [
-      "jewelbeemon"
+      {
+        "type": "single",
+        "from": "jewelbeemon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5755,7 +9004,10 @@
     "name": "Omnimon MM",
     "stage": "Mega +",
     "evolvesFrom": [
-      "omnimon"
+      {
+        "type": "single",
+        "from": "omnimon"
+      }
     ],
     "evolvesTo": []
   },
@@ -5763,7 +9015,10 @@
     "name": "UlforceVeedramon (X Antibody)",
     "stage": "Mega",
     "evolvesFrom": [
-      "ulforceveedramon"
+      {
+        "type": "single",
+        "from": "ulforceveedramon"
+      }
     ],
     "evolvesTo": [
       "ulforceveedramon"
@@ -5773,7 +9028,10 @@
     "name": "Magnamon (X Antibody)",
     "stage": "Mega",
     "evolvesFrom": [
-      "magnamon"
+      {
+        "type": "single",
+        "from": "magnamon"
+      }
     ],
     "evolvesTo": [
       "magnamon"
@@ -5783,7 +9041,10 @@
     "name": "Jesmon (X Antibody)",
     "stage": "Mega",
     "evolvesFrom": [
-      "jesmon"
+      {
+        "type": "single",
+        "from": "jesmon"
+      }
     ],
     "evolvesTo": [
       "jesmon"
@@ -5793,7 +9054,10 @@
     "name": "Gallantmon (X Antibody)",
     "stage": "Mega",
     "evolvesFrom": [
-      "gallantmon"
+      {
+        "type": "single",
+        "from": "gallantmon"
+      }
     ],
     "evolvesTo": [
       "gallantmon"
@@ -5803,7 +9067,10 @@
     "name": "Omnimon (X Antibody)",
     "stage": "Mega +",
     "evolvesFrom": [
-      "omnimon"
+      {
+        "type": "single",
+        "from": "omnimon"
+      }
     ],
     "evolvesTo": [
       "omnimon"
@@ -5813,7 +9080,10 @@
     "name": "Agumon (Black)",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tsumemon"
+      {
+        "type": "single",
+        "from": "tsumemon"
+      }
     ],
     "evolvesTo": [
       "strikedramon",
@@ -5827,7 +9097,10 @@
     "name": "Gabumon (Black)",
     "stage": "Rookie",
     "evolvesFrom": [
-      "tsumemon"
+      {
+        "type": "single",
+        "from": "tsumemon"
+      }
     ],
     "evolvesTo": [
       "minotarumon",
@@ -5842,9 +9115,18 @@
     "name": "Garurumon (Black)",
     "stage": "Champion",
     "evolvesFrom": [
-      "gabumon-black",
-      "renamon",
-      "bearmon"
+      {
+        "type": "single",
+        "from": "gabumon-black"
+      },
+      {
+        "type": "single",
+        "from": "renamon"
+      },
+      {
+        "type": "single",
+        "from": "bearmon"
+      }
     ],
     "evolvesTo": [
       "skullsatamon",
@@ -5856,9 +9138,18 @@
     "name": "Greymon (Blue)",
     "stage": "Champion",
     "evolvesFrom": [
-      "agumon-black",
-      "guilmon",
-      "demidevimon"
+      {
+        "type": "single",
+        "from": "agumon-black"
+      },
+      {
+        "type": "single",
+        "from": "guilmon"
+      },
+      {
+        "type": "single",
+        "from": "demidevimon"
+      }
     ],
     "evolvesTo": [
       "wingdramon",
@@ -5870,9 +9161,18 @@
     "name": "MetalGreymon (Blue)",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "greymon-blue",
-      "dorugamon",
-      "veedramon"
+      {
+        "type": "single",
+        "from": "greymon-blue"
+      },
+      {
+        "type": "single",
+        "from": "dorugamon"
+      },
+      {
+        "type": "single",
+        "from": "veedramon"
+      }
     ],
     "evolvesTo": [
       "blackwargreymon",
@@ -5884,9 +9184,18 @@
     "name": "WereGarurumon (Black)",
     "stage": "Ultimate",
     "evolvesFrom": [
-      "garurumon-black",
-      "sangloupmon",
-      "blackgatomon"
+      {
+        "type": "single",
+        "from": "garurumon-black"
+      },
+      {
+        "type": "single",
+        "from": "sangloupmon"
+      },
+      {
+        "type": "single",
+        "from": "blackgatomon"
+      }
     ],
     "evolvesTo": [
       "pilevolcanomon",
@@ -5897,8 +9206,14 @@
     "name": "BlackWarGreymon",
     "stage": "Mega",
     "evolvesFrom": [
-      "metalgreymon-blue",
-      "flaremon"
+      {
+        "type": "single",
+        "from": "metalgreymon-blue"
+      },
+      {
+        "type": "single",
+        "from": "flaremon"
+      }
     ],
     "evolvesTo": [
       "omnimon-zwart"
@@ -5908,10 +9223,22 @@
     "name": "MetalGarurumon (Black)",
     "stage": "Mega",
     "evolvesFrom": [
-      "weregarurumon-black",
-      "catchmamemon",
-      "cerberusmon",
-      "cerberusmon-wm"
+      {
+        "type": "single",
+        "from": "weregarurumon-black"
+      },
+      {
+        "type": "single",
+        "from": "catchmamemon"
+      },
+      {
+        "type": "single",
+        "from": "cerberusmon"
+      },
+      {
+        "type": "single",
+        "from": "cerberusmon-wm"
+      }
     ],
     "evolvesTo": [
       "omnimon-zwart"

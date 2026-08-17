@@ -13,6 +13,20 @@
       "source": "generated",
       "status": "approved",
       "updated_at": "2026-08-17"
+    },
+    {
+      "category": "lang-typescript",
+      "file": "lang-typescript.skill.md",
+      "source": "generated",
+      "status": "approved",
+      "updated_at": "2026-08-17"
+    },
+    {
+      "category": "frontend",
+      "file": "frontend.skill.md",
+      "source": "generated",
+      "status": "approved",
+      "updated_at": "2026-08-17"
     }
   ],
   "waived": []
