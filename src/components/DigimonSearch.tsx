@@ -26,6 +26,7 @@ export function DigimonSearch({ dataset, onSelect }: DigimonSearchProps) {
     )
     if (match) {
       setNotFound(false)
+      setQuery('')
       onSelect(match.slug)
     } else {
       setNotFound(true)
