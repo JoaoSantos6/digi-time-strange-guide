@@ -1,32 +1,35 @@
-# React + TypeScript + Vite
+# Guia de Evolução — Digimon Story: Time Stranger
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Site (desktop + mobile) que mostra a árvore completa de possibilidades de evolução
+para chegar a um Digimon escolhido, descendo até os Digimons "bebê".
 
-Currently, two official plugins are available:
+## Rodando localmente
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Dataset de Digimons
+
+Os dados (linhas de evolução de todos os 475 Digimon) vêm de
+[grindosaur.com](https://www.grindosaur.com/en/games/digimon-story-time-stranger/digimon)
+e ficam versionados em `src/data/digimons.json`. Esse arquivo **não é gerado em
+runtime** — é produzido offline por um script e commitado no repositório.
+
+Para regenerar o dataset (ex.: se o grindosaur atualizar os dados do jogo):
+
+```bash
+npm run scrape
+```
+
+Isso baixa as 475 páginas de Digimon (com um pequeno delay entre requisições) e
+sobrescreve `src/data/digimons.json`. Leva alguns minutos.
+
+## Scripts
+
+- `npm run dev` — servidor de desenvolvimento
+- `npm run build` — build de produção
+- `npm run lint` — lint (oxlint)
+- `npm test` — testes (Vitest)
+- `npm run scrape` — regenera o dataset de Digimons a partir do grindosaur

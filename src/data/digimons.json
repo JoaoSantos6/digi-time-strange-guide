@@ -1,0 +1,5920 @@
+{
+  "kuramon": {
+    "name": "Kuramon",
+    "stage": "In-Training I",
+    "evolvesFrom": [],
+    "evolvesTo": [
+      "pagumon",
+      "tsumemon"
+    ]
+  },
+  "choromon": {
+    "name": "Choromon",
+    "stage": "In-Training I",
+    "evolvesFrom": [],
+    "evolvesTo": [
+      "kapurimon"
+    ]
+  },
+  "dodomon": {
+    "name": "Dodomon",
+    "stage": "In-Training I",
+    "evolvesFrom": [],
+    "evolvesTo": [
+      "wanyamon",
+      "dorimon"
+    ]
+  },
+  "pabumon": {
+    "name": "Pabumon",
+    "stage": "In-Training I",
+    "evolvesFrom": [],
+    "evolvesTo": [
+      "motimon",
+      "yokomon",
+      "tanemon"
+    ]
+  },
+  "punimon": {
+    "name": "Punimon",
+    "stage": "In-Training I",
+    "evolvesFrom": [],
+    "evolvesTo": [
+      "tsunomon",
+      "nyaromon"
+    ]
+  },
+  "botamon": {
+    "name": "Botamon",
+    "stage": "In-Training I",
+    "evolvesFrom": [],
+    "evolvesTo": [
+      "koromon"
+    ]
+  },
+  "poyomon": {
+    "name": "Poyomon",
+    "stage": "In-Training I",
+    "evolvesFrom": [],
+    "evolvesTo": [
+      "bukamon",
+      "tokomon"
+    ]
+  },
+  "kapurimon": {
+    "name": "Kapurimon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "choromon"
+    ],
+    "evolvesTo": [
+      "hagurumon",
+      "kokuwamon",
+      "toyagumon",
+      "solarmon"
+    ]
+  },
+  "koromon": {
+    "name": "Koromon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "botamon"
+    ],
+    "evolvesTo": [
+      "agumon",
+      "guilmon",
+      "dracomon",
+      "kotemon",
+      "betamon",
+      "shoutmon"
+    ]
+  },
+  "tanemon": {
+    "name": "Tanemon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "pabumon"
+    ],
+    "evolvesTo": [
+      "funbeemon",
+      "lalamon",
+      "palmon",
+      "mushroomon",
+      "floramon"
+    ]
+  },
+  "tsunomon": {
+    "name": "Tsunomon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "punimon"
+    ],
+    "evolvesTo": [
+      "goblimon",
+      "veemon",
+      "gabumon",
+      "ryudamon",
+      "elecmon",
+      "zubamon"
+    ]
+  },
+  "tsumemon": {
+    "name": "Tsumemon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "kuramon"
+    ],
+    "evolvesTo": [
+      "dracmon",
+      "shamamon",
+      "keramon",
+      "agumon-black",
+      "gabumon-black"
+    ]
+  },
+  "tokomon": {
+    "name": "Tokomon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "poyomon"
+    ],
+    "evolvesTo": [
+      "patamon",
+      "coronamon",
+      "terriermon",
+      "armadillomon",
+      "lucemon"
+    ]
+  },
+  "dorimon": {
+    "name": "Dorimon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "dodomon"
+    ],
+    "evolvesTo": [
+      "dorumon",
+      "monodramon",
+      "snowgoblimon",
+      "lopmon"
+    ]
+  },
+  "nyaromon": {
+    "name": "Nyaromon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "punimon"
+    ],
+    "evolvesTo": [
+      "lunamon",
+      "kudamon",
+      "salamon",
+      "huckmon"
+    ]
+  },
+  "pagumon": {
+    "name": "Pagumon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "kuramon"
+    ],
+    "evolvesTo": [
+      "impmon",
+      "demidevimon",
+      "gazimon",
+      "otamamon"
+    ]
+  },
+  "yokomon": {
+    "name": "Yokomon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "pabumon"
+    ],
+    "evolvesTo": [
+      "biyomon",
+      "penmon",
+      "falcomon",
+      "hawkmon",
+      "hyokomon",
+      "muchomon"
+    ]
+  },
+  "bukamon": {
+    "name": "Bukamon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "poyomon"
+    ],
+    "evolvesTo": [
+      "kamemon",
+      "crabmon",
+      "gomamon",
+      "gizamon",
+      "syakomon"
+    ]
+  },
+  "motimon": {
+    "name": "Motimon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "pabumon"
+    ],
+    "evolvesTo": [
+      "chuumon",
+      "tentomon",
+      "wormmon",
+      "gotsumon"
+    ]
+  },
+  "wanyamon": {
+    "name": "Wanyamon",
+    "stage": "In-Training II",
+    "evolvesFrom": [
+      "dodomon"
+    ],
+    "evolvesTo": [
+      "gaomon",
+      "tapirmon",
+      "bearmon",
+      "renamon"
+    ]
+  },
+  "agumon": {
+    "name": "Agumon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "koromon"
+    ],
+    "evolvesTo": [
+      "raptordramon",
+      "geogreymon",
+      "numemon",
+      "greymon",
+      "coredramon-green",
+      "agumon-bond-of-bravery"
+    ]
+  },
+  "kudamon": {
+    "name": "Kudamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "nyaromon"
+    ],
+    "evolvesTo": [
+      "airdramon",
+      "reppamon",
+      "angemon",
+      "ginryumon",
+      "lobomon",
+      "sorcermon"
+    ]
+  },
+  "gomamon": {
+    "name": "Gomamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "bukamon"
+    ],
+    "evolvesTo": [
+      "mojyamon",
+      "ikkakumon",
+      "frigimon",
+      "hyogamon",
+      "icedevimon"
+    ]
+  },
+  "coronamon": {
+    "name": "Coronamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tokomon"
+    ],
+    "evolvesTo": [
+      "firamon",
+      "meramon",
+      "growlmon",
+      "baohuckmon",
+      "birdramon",
+      "agunimon"
+    ]
+  },
+  "zubamon": {
+    "name": "Zubamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tsunomon"
+    ],
+    "evolvesTo": [
+      "musyamon",
+      "buraimon",
+      "tankmon",
+      "zubaeagermon",
+      "ankylomon",
+      "guardromon-gold"
+    ]
+  },
+  "solarmon": {
+    "name": "Solarmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "kapurimon"
+    ],
+    "evolvesTo": [
+      "starmon",
+      "goldnumemon",
+      "meramon",
+      "guardromon-gold"
+    ]
+  },
+  "terriermon": {
+    "name": "Terriermon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tokomon"
+    ],
+    "evolvesTo": [
+      "mojyamon",
+      "lekismon",
+      "gawappamon",
+      "gargomon",
+      "rapidmon-armor"
+    ]
+  },
+  "tentomon": {
+    "name": "Tentomon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "motimon"
+    ],
+    "evolvesTo": [
+      "kabuterimon",
+      "sunflowmon",
+      "kuwagamon",
+      "waspmon",
+      "snimon"
+    ]
+  },
+  "toyagumon": {
+    "name": "ToyAgumon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "kapurimon"
+    ],
+    "evolvesTo": [
+      "blimpmon",
+      "deputymon",
+      "raremon",
+      "tankmon",
+      "gargomon"
+    ]
+  },
+  "tapirmon": {
+    "name": "Tapirmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "wanyamon"
+    ],
+    "evolvesTo": [
+      "meramon",
+      "garurumon",
+      "bakemon",
+      "unimon",
+      "kyubimon"
+    ]
+  },
+  "hyokomon": {
+    "name": "Hyokomon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "yokomon"
+    ],
+    "evolvesTo": [
+      "peckmon",
+      "birdramon",
+      "dinohyumon",
+      "buraimon"
+    ]
+  },
+  "biyomon": {
+    "name": "Biyomon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "yokomon"
+    ],
+    "evolvesTo": [
+      "aquilamon",
+      "birdramon",
+      "unimon",
+      "wizardmon"
+    ]
+  },
+  "falcomon": {
+    "name": "Falcomon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "yokomon"
+    ],
+    "evolvesTo": [
+      "peckmon",
+      "ginryumon",
+      "kiwimon"
+    ]
+  },
+  "salamon": {
+    "name": "Salamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "nyaromon"
+    ],
+    "evolvesTo": [
+      "gatomon",
+      "sangloupmon",
+      "dobermon",
+      "ikkakumon",
+      "veedramon",
+      "drimogemon"
+    ]
+  },
+  "bearmon": {
+    "name": "Bearmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "wanyamon"
+    ],
+    "evolvesTo": [
+      "grizzlymon",
+      "gaogamon",
+      "mojyamon",
+      "leomon",
+      "garurumon-black"
+    ]
+  },
+  "penmon": {
+    "name": "Penmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "yokomon"
+    ],
+    "evolvesTo": [
+      "peckmon",
+      "buraimon",
+      "kiwimon",
+      "aquilamon"
+    ]
+  },
+  "monodramon": {
+    "name": "Monodramon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "dorimon"
+    ],
+    "evolvesTo": [
+      "strikedramon",
+      "raptordramon",
+      "deltamon",
+      "kurisarimon",
+      "cyclonemon"
+    ]
+  },
+  "ryudamon": {
+    "name": "Ryudamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tsunomon"
+    ],
+    "evolvesTo": [
+      "reppamon",
+      "coelamon",
+      "ginryumon",
+      "greymon",
+      "monochromon"
+    ]
+  },
+  "lucemon": {
+    "name": "Lucemon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tokomon"
+    ],
+    "evolvesTo": [
+      "lucemon-cm"
+    ]
+  },
+  "elecmon": {
+    "name": "Elecmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tsunomon"
+    ],
+    "evolvesTo": [
+      "aegiomon",
+      "seadramon",
+      "unimon",
+      "kuwagamon",
+      "gekomon"
+    ]
+  },
+  "gaomon": {
+    "name": "Gaomon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "wanyamon"
+    ],
+    "evolvesTo": [
+      "strikedramon",
+      "gaogamon",
+      "leomon",
+      "nanimon",
+      "turuiemon"
+    ]
+  },
+  "crabmon": {
+    "name": "Crabmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "bukamon"
+    ],
+    "evolvesTo": [
+      "gawappamon",
+      "octomon",
+      "shellmon",
+      "raremon",
+      "snimon",
+      "coelamon"
+    ]
+  },
+  "gabumon": {
+    "name": "Gabumon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tsunomon"
+    ],
+    "evolvesTo": [
+      "garurumon",
+      "ikkakumon",
+      "drimogemon",
+      "kyubimon",
+      "geremon",
+      "gabumon-bond-of-friendship"
+    ]
+  },
+  "kamemon": {
+    "name": "Kamemon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "bukamon"
+    ],
+    "evolvesTo": [
+      "gawappamon",
+      "octomon",
+      "shellmon",
+      "shellnumemon",
+      "dinohyumon",
+      "sorcermon"
+    ]
+  },
+  "kokuwamon": {
+    "name": "Kokuwamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "kapurimon"
+    ],
+    "evolvesTo": [
+      "centarumon",
+      "kuwagamon",
+      "clockmon",
+      "waspmon",
+      "mekanorimon"
+    ]
+  },
+  "gotsumon": {
+    "name": "Gotsumon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "motimon"
+    ],
+    "evolvesTo": [
+      "starmon",
+      "guardromon",
+      "golemon",
+      "monochromon",
+      "icemon",
+      "mudfrigimon"
+    ]
+  },
+  "kotemon": {
+    "name": "Kotemon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "koromon"
+    ],
+    "evolvesTo": [
+      "turuiemon",
+      "musyamon",
+      "deputymon",
+      "dinohyumon",
+      "coredramon-blue"
+    ]
+  },
+  "shoutmon": {
+    "name": "Shoutmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "koromon"
+    ],
+    "evolvesTo": [
+      "omnishoutmon",
+      "zubaeagermon",
+      "gargomon",
+      "guardromon-gold"
+    ]
+  },
+  "dracomon": {
+    "name": "Dracomon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "koromon"
+    ],
+    "evolvesTo": [
+      "coredramon-green",
+      "coredramon-blue",
+      "deltamon",
+      "veedramon",
+      "seadramon",
+      "tyrannomon"
+    ]
+  },
+  "dorumon": {
+    "name": "Dorumon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "dorimon"
+    ],
+    "evolvesTo": [
+      "raptordramon",
+      "airdramon",
+      "sangloupmon",
+      "exveemon",
+      "drimogemon",
+      "dorugamon"
+    ]
+  },
+  "patamon": {
+    "name": "Patamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tokomon"
+    ],
+    "evolvesTo": [
+      "angemon",
+      "pegasusmon",
+      "unimon",
+      "centarumon"
+    ]
+  },
+  "huckmon": {
+    "name": "Huckmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "nyaromon"
+    ],
+    "evolvesTo": [
+      "gatomon",
+      "geogreymon",
+      "growlmon",
+      "baohuckmon",
+      "greymon"
+    ]
+  },
+  "palmon": {
+    "name": "Palmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tanemon"
+    ],
+    "evolvesTo": [
+      "mojyamon",
+      "vegiemon",
+      "togemon",
+      "woodmon",
+      "kurisarimon",
+      "platinumsukamon"
+    ]
+  },
+  "floramon": {
+    "name": "Floramon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tanemon"
+    ],
+    "evolvesTo": [
+      "vegiemon",
+      "togemon",
+      "woodmon",
+      "sunflowmon",
+      "kiwimon"
+    ]
+  },
+  "muchomon": {
+    "name": "Muchomon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "yokomon"
+    ],
+    "evolvesTo": [
+      "airdramon",
+      "peckmon",
+      "birdramon",
+      "fugamon"
+    ]
+  },
+  "lalamon": {
+    "name": "Lalamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tanemon"
+    ],
+    "evolvesTo": [
+      "sunflowmon",
+      "togemon",
+      "deputymon",
+      "mudfrigimon",
+      "turuiemon"
+    ]
+  },
+  "lunamon": {
+    "name": "Lunamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "nyaromon"
+    ],
+    "evolvesTo": [
+      "lekismon",
+      "garurumon",
+      "frigimon",
+      "hyogamon",
+      "sorcermon",
+      "icemon"
+    ]
+  },
+  "renamon": {
+    "name": "Renamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "wanyamon"
+    ],
+    "evolvesTo": [
+      "lekismon",
+      "sunflowmon",
+      "reppamon",
+      "kyubimon",
+      "garurumon-black"
+    ]
+  },
+  "lopmon": {
+    "name": "Lopmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "dorimon"
+    ],
+    "evolvesTo": [
+      "grizzlymon",
+      "minotarumon",
+      "leomon",
+      "turuiemon",
+      "wendigomon",
+      "mudfrigimon"
+    ]
+  },
+  "impmon": {
+    "name": "Impmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "pagumon"
+    ],
+    "evolvesTo": [
+      "bakemon",
+      "wizardmon",
+      "clockmon",
+      "sangloupmon",
+      "devimon",
+      "witchmon"
+    ]
+  },
+  "otamamon": {
+    "name": "Otamamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "pagumon"
+    ],
+    "evolvesTo": [
+      "seadramon",
+      "numemon",
+      "gekomon",
+      "shellnumemon",
+      "platinumsukamon"
+    ]
+  },
+  "gazimon": {
+    "name": "Gazimon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "pagumon"
+    ],
+    "evolvesTo": [
+      "sangloupmon",
+      "blackgatomon",
+      "gaogamon",
+      "baohuckmon",
+      "dobermon",
+      "dorugamon"
+    ]
+  },
+  "gizamon": {
+    "name": "Gizamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "bukamon"
+    ],
+    "evolvesTo": [
+      "cyclonemon",
+      "flymon",
+      "zubaeagermon",
+      "ankylomon",
+      "geremon",
+      "lanamon"
+    ]
+  },
+  "guilmon": {
+    "name": "Guilmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "koromon"
+    ],
+    "evolvesTo": [
+      "geogreymon",
+      "growlmon",
+      "exveemon",
+      "tyrannomon",
+      "greymon-blue"
+    ]
+  },
+  "goblimon": {
+    "name": "Goblimon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tsunomon"
+    ],
+    "evolvesTo": [
+      "golemon",
+      "wendigomon",
+      "deltamon",
+      "tuskmon",
+      "ogremon"
+    ]
+  },
+  "shamamon": {
+    "name": "Shamamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tsumemon"
+    ],
+    "evolvesTo": [
+      "minotarumon",
+      "musyamon",
+      "fugamon",
+      "witchmon"
+    ]
+  },
+  "syakomon": {
+    "name": "Syakomon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "bukamon"
+    ],
+    "evolvesTo": [
+      "coelamon",
+      "shellmon",
+      "shellnumemon",
+      "octomon",
+      "raremon"
+    ]
+  },
+  "snowgoblimon": {
+    "name": "SnowGoblimon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "dorimon"
+    ],
+    "evolvesTo": [
+      "gatomon",
+      "monochromon",
+      "frigimon",
+      "hyogamon",
+      "icedevimon",
+      "icemon"
+    ]
+  },
+  "chuumon": {
+    "name": "Chuumon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "motimon"
+    ],
+    "evolvesTo": [
+      "blackgatomon",
+      "sukamon",
+      "gatomon",
+      "gekomon",
+      "geremon",
+      "platinumsukamon"
+    ]
+  },
+  "dracmon": {
+    "name": "Dracmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tsumemon"
+    ],
+    "evolvesTo": [
+      "sangloupmon",
+      "sukamon",
+      "wizardmon",
+      "starmon"
+    ]
+  },
+  "hagurumon": {
+    "name": "Hagurumon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "kapurimon"
+    ],
+    "evolvesTo": [
+      "clockmon",
+      "mekanorimon",
+      "tankmon",
+      "guardromon",
+      "blimpmon"
+    ]
+  },
+  "demidevimon": {
+    "name": "DemiDevimon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "pagumon"
+    ],
+    "evolvesTo": [
+      "bakemon",
+      "icedevimon",
+      "devimon",
+      "ogremon",
+      "greymon-blue"
+    ]
+  },
+  "funbeemon": {
+    "name": "FunBeemon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tanemon"
+    ],
+    "evolvesTo": [
+      "waspmon",
+      "flymon",
+      "dokugumon",
+      "stingmon",
+      "goldnumemon",
+      "kabuterimon"
+    ]
+  },
+  "betamon": {
+    "name": "Betamon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "koromon"
+    ],
+    "evolvesTo": [
+      "seadramon",
+      "coelamon",
+      "devimon",
+      "numemon",
+      "vegiemon",
+      "tuskmon"
+    ]
+  },
+  "mushroomon": {
+    "name": "Mushroomon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tanemon"
+    ],
+    "evolvesTo": [
+      "sukamon",
+      "nanimon",
+      "woodmon",
+      "flymon"
+    ]
+  },
+  "armadillomon": {
+    "name": "Armadillomon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tokomon"
+    ],
+    "evolvesTo": [
+      "digmon",
+      "submarimon",
+      "golemon",
+      "ankylomon"
+    ]
+  },
+  "veemon": {
+    "name": "Veemon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tsunomon"
+    ],
+    "evolvesTo": [
+      "exveemon",
+      "veedramon",
+      "lighdramon",
+      "magnamon",
+      "flamedramon"
+    ]
+  },
+  "hawkmon": {
+    "name": "Hawkmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "yokomon"
+    ],
+    "evolvesTo": [
+      "firamon",
+      "halsemon",
+      "shurimon",
+      "aquilamon"
+    ]
+  },
+  "wormmon": {
+    "name": "Wormmon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "motimon"
+    ],
+    "evolvesTo": [
+      "stingmon",
+      "dokugumon",
+      "snimon"
+    ]
+  },
+  "keramon": {
+    "name": "Keramon",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tsumemon"
+    ],
+    "evolvesTo": [
+      "dokugumon",
+      "wendigomon",
+      "octomon",
+      "mekanorimon",
+      "kurisarimon"
+    ]
+  },
+  "aegiomon": {
+    "name": "Aegiomon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "elecmon"
+    ],
+    "evolvesTo": [
+      "aegiochusmon",
+      "aegiochusmon-dark",
+      "aegiochusmon-holy",
+      "aegiochusmon-blue",
+      "aegiochusmon-green"
+    ]
+  },
+  "ikkakumon": {
+    "name": "Ikkakumon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "gabumon",
+      "gomamon",
+      "salamon"
+    ],
+    "evolvesTo": [
+      "whamon",
+      "megaseadramon",
+      "zudomon",
+      "skullseadramon"
+    ]
+  },
+  "airdramon": {
+    "name": "Airdramon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "kudamon",
+      "dorumon",
+      "muchomon"
+    ],
+    "evolvesTo": [
+      "hisyaryumon",
+      "megadramon",
+      "aeroveedramon",
+      "gigadramon"
+    ]
+  },
+  "angemon": {
+    "name": "Angemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "kudamon",
+      "patamon"
+    ],
+    "evolvesTo": [
+      "hippogryphonmon",
+      "magnaangemon",
+      "sirenmon",
+      "shakkoumon"
+    ]
+  },
+  "kabuterimon": {
+    "name": "Kabuterimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "funbeemon",
+      "tentomon"
+    ],
+    "evolvesTo": [
+      "lilamon",
+      "megakabuterimon",
+      "cannonbeemon",
+      "kimeramon"
+    ]
+  },
+  "gargomon": {
+    "name": "Gargomon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "shoutmon",
+      "terriermon",
+      "toyagumon"
+    ],
+    "evolvesTo": [
+      "catchmamemon",
+      "machgaogamon",
+      "rapidmon"
+    ]
+  },
+  "garurumon": {
+    "name": "Garurumon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "lunamon",
+      "gabumon",
+      "tapirmon"
+    ],
+    "evolvesTo": [
+      "weregarurumon",
+      "bluemeramon",
+      "taomon",
+      "kimeramon"
+    ]
+  },
+  "ginryumon": {
+    "name": "Ginryumon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "kudamon",
+      "ryudamon",
+      "falcomon"
+    ],
+    "evolvesTo": [
+      "hisyaryumon",
+      "skullgreymon",
+      "butenmon"
+    ]
+  },
+  "grizzlymon": {
+    "name": "Grizzlymon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "bearmon",
+      "lopmon"
+    ],
+    "evolvesTo": [
+      "weregarurumon",
+      "grapleomon",
+      "greatgrizzlymon"
+    ]
+  },
+  "greymon": {
+    "name": "Greymon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "agumon",
+      "ryudamon",
+      "huckmon"
+    ],
+    "evolvesTo": [
+      "metalgreymon",
+      "megadramon",
+      "skullgreymon",
+      "kimeramon"
+    ]
+  },
+  "coredramon-blue": {
+    "name": "Coredramon (Blue)",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "dracomon",
+      "kotemon",
+      "agumon-black"
+    ],
+    "evolvesTo": [
+      "wingdramon",
+      "aeroveedramon",
+      "gigadramon"
+    ]
+  },
+  "geogreymon": {
+    "name": "GeoGreymon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "agumon",
+      "guilmon",
+      "huckmon"
+    ],
+    "evolvesTo": [
+      "rizegreymon",
+      "metaltyrannomon",
+      "cyberdramon"
+    ]
+  },
+  "strikedramon": {
+    "name": "Strikedramon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "gaomon",
+      "monodramon",
+      "agumon-black"
+    ],
+    "evolvesTo": [
+      "cyberdramon",
+      "saviorhuckmon",
+      "locomon"
+    ]
+  },
+  "snimon": {
+    "name": "Snimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "crabmon",
+      "tentomon",
+      "wormmon"
+    ],
+    "evolvesTo": [
+      "okuwamon",
+      "phantomon",
+      "arukenimon",
+      "jewelbeemon"
+    ]
+  },
+  "zubaeagermon": {
+    "name": "ZubaEagermon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "gizamon",
+      "shoutmon",
+      "zubamon"
+    ],
+    "evolvesTo": [
+      "grademon",
+      "wargrowlmon",
+      "duramon",
+      "knightmon"
+    ]
+  },
+  "sorcermon": {
+    "name": "Sorcermon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "lunamon",
+      "kamemon",
+      "kudamon"
+    ],
+    "evolvesTo": [
+      "magnaangemon",
+      "piximon",
+      "wisemon"
+    ]
+  },
+  "gatomon": {
+    "name": "Gatomon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "chuumon",
+      "salamon",
+      "snowgoblimon",
+      "huckmon"
+    ],
+    "evolvesTo": [
+      "nefertimon",
+      "angewomon",
+      "silphymon"
+    ]
+  },
+  "dobermon": {
+    "name": "Dobermon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "salamon",
+      "gazimon",
+      "gabumon-black"
+    ],
+    "evolvesTo": [
+      "matadormon",
+      "darksuperstarmon",
+      "cerberusmon",
+      "mummymon"
+    ]
+  },
+  "birdramon": {
+    "name": "Birdramon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "coronamon",
+      "biyomon",
+      "hyokomon",
+      "muchomon"
+    ],
+    "evolvesTo": [
+      "flaremon",
+      "garudamon",
+      "skullmeramon",
+      "parrotmon"
+    ]
+  },
+  "firamon": {
+    "name": "Firamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "coronamon",
+      "hawkmon"
+    ],
+    "evolvesTo": [
+      "flaremon",
+      "saviorhuckmon",
+      "mistymon"
+    ]
+  },
+  "veedramon": {
+    "name": "Veedramon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "veemon",
+      "dracomon",
+      "salamon"
+    ],
+    "evolvesTo": [
+      "wingdramon",
+      "aeroveedramon",
+      "cyberdramon",
+      "metalgreymon-blue"
+    ]
+  },
+  "buraimon": {
+    "name": "Buraimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "hyokomon",
+      "penmon",
+      "zubamon"
+    ],
+    "evolvesTo": [
+      "butenmon",
+      "duramon",
+      "garudamon"
+    ]
+  },
+  "peckmon": {
+    "name": "Peckmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "hyokomon",
+      "penmon",
+      "muchomon",
+      "falcomon"
+    ],
+    "evolvesTo": [
+      "chirinmon",
+      "myotismon",
+      "crowmon"
+    ]
+  },
+  "mojyamon": {
+    "name": "Mojyamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "bearmon",
+      "gomamon",
+      "palmon",
+      "terriermon"
+    ],
+    "evolvesTo": [
+      "zudomon",
+      "piximon",
+      "mistymon",
+      "mammothmon"
+    ]
+  },
+  "frigimon": {
+    "name": "Frigimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "lunamon",
+      "gomamon",
+      "snowgoblimon"
+    ],
+    "evolvesTo": [
+      "crescemon",
+      "angewomon",
+      "iceleomon",
+      "meteormon",
+      "mammothmon"
+    ]
+  },
+  "unimon": {
+    "name": "Unimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "patamon",
+      "tapirmon",
+      "biyomon",
+      "elecmon"
+    ],
+    "evolvesTo": [
+      "hippogryphonmon",
+      "magnaangemon",
+      "chirinmon"
+    ]
+  },
+  "raptordramon": {
+    "name": "Raptordramon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "agumon",
+      "dorumon",
+      "monodramon"
+    ],
+    "evolvesTo": [
+      "grademon",
+      "gigadramon",
+      "tankdramon"
+    ]
+  },
+  "deputymon": {
+    "name": "Deputymon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "lalamon",
+      "kotemon",
+      "toyagumon"
+    ],
+    "evolvesTo": [
+      "pandamon",
+      "superstarmon",
+      "wisemon"
+    ]
+  },
+  "leomon": {
+    "name": "Leomon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "gaomon",
+      "bearmon",
+      "lopmon"
+    ],
+    "evolvesTo": [
+      "flaremon",
+      "grapleomon",
+      "iceleomon",
+      "loaderleomon"
+    ]
+  },
+  "reppamon": {
+    "name": "Reppamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "kudamon",
+      "ryudamon",
+      "renamon"
+    ],
+    "evolvesTo": [
+      "chirinmon",
+      "megaseadramon",
+      "angewomon",
+      "dorugreymon"
+    ]
+  },
+  "icemon": {
+    "name": "Icemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "lunamon",
+      "snowgoblimon",
+      "gotsumon"
+    ],
+    "evolvesTo": [
+      "crescemon",
+      "meteormon",
+      "iceleomon"
+    ]
+  },
+  "wizardmon": {
+    "name": "Wizardmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "impmon",
+      "biyomon",
+      "dracmon"
+    ],
+    "evolvesTo": [
+      "datamon",
+      "mistymon",
+      "wisemon"
+    ]
+  },
+  "witchmon": {
+    "name": "Witchmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "impmon",
+      "shamamon"
+    ],
+    "evolvesTo": [
+      "ladydevimon",
+      "angewomon",
+      "lillymon"
+    ]
+  },
+  "gaogamon": {
+    "name": "Gaogamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "gaomon",
+      "bearmon",
+      "gazimon"
+    ],
+    "evolvesTo": [
+      "machgaogamon",
+      "saviorhuckmon",
+      "darksuperstarmon"
+    ]
+  },
+  "gawappamon": {
+    "name": "Gawappamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "kamemon",
+      "crabmon",
+      "terriermon"
+    ],
+    "evolvesTo": [
+      "shaujinmon",
+      "divermon",
+      "shogungekomon"
+    ]
+  },
+  "kiwimon": {
+    "name": "Kiwimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "floramon",
+      "penmon",
+      "falcomon"
+    ],
+    "evolvesTo": [
+      "lilamon",
+      "sirenmon",
+      "deramon",
+      "cherrymon"
+    ]
+  },
+  "kyubimon": {
+    "name": "Kyubimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "gabumon",
+      "tapirmon",
+      "renamon"
+    ],
+    "evolvesTo": [
+      "bluemeramon",
+      "cerberusmon",
+      "taomon",
+      "enbarrmon"
+    ]
+  },
+  "clockmon": {
+    "name": "Clockmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "hagurumon",
+      "impmon",
+      "kokuwamon"
+    ],
+    "evolvesTo": [
+      "extyrannomon",
+      "andromon",
+      "zudomon",
+      "knightmon"
+    ]
+  },
+  "centarumon": {
+    "name": "Centarumon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "patamon",
+      "kokuwamon"
+    ],
+    "evolvesTo": [
+      "andromon",
+      "datamon",
+      "rapidmon"
+    ]
+  },
+  "sunflowmon": {
+    "name": "Sunflowmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "lalamon",
+      "tentomon",
+      "renamon",
+      "floramon"
+    ],
+    "evolvesTo": [
+      "lilamon",
+      "lillymon",
+      "deramon",
+      "pumpkinmon"
+    ]
+  },
+  "seadramon": {
+    "name": "Seadramon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "dracomon",
+      "betamon",
+      "elecmon",
+      "otamamon"
+    ],
+    "evolvesTo": [
+      "whamon",
+      "megaseadramon",
+      "waruseadramon",
+      "hisyaryumon",
+      "sharkmon",
+      "skullseadramon"
+    ]
+  },
+  "coelamon": {
+    "name": "Coelamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "crabmon",
+      "ryudamon",
+      "betamon",
+      "syakomon"
+    ],
+    "evolvesTo": [
+      "waruseadramon",
+      "metaltyrannomon",
+      "scorpiomon",
+      "divermon",
+      "skullseadramon"
+    ]
+  },
+  "shellmon": {
+    "name": "Shellmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "kamemon",
+      "crabmon",
+      "syakomon"
+    ],
+    "evolvesTo": [
+      "whamon",
+      "piximon",
+      "scorpiomon"
+    ]
+  },
+  "starmon": {
+    "name": "Starmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "dracmon",
+      "gotsumon",
+      "solarmon"
+    ],
+    "evolvesTo": [
+      "volcanomon",
+      "superstarmon",
+      "darksuperstarmon",
+      "mamemon"
+    ]
+  },
+  "tankmon": {
+    "name": "Tankmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "hagurumon",
+      "zubamon",
+      "toyagumon"
+    ],
+    "evolvesTo": [
+      "bigmamemon",
+      "locomon",
+      "tankdramon"
+    ]
+  },
+  "mudfrigimon": {
+    "name": "MudFrigimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "lalamon",
+      "gotsumon",
+      "lopmon"
+    ],
+    "evolvesTo": [
+      "deramon",
+      "garbagemon",
+      "antylamon"
+    ]
+  },
+  "dinohyumon": {
+    "name": "Dinohyumon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "kamemon",
+      "kotemon",
+      "hyokomon"
+    ],
+    "evolvesTo": [
+      "shaujinmon",
+      "grademon",
+      "knightmon"
+    ]
+  },
+  "tyrannomon": {
+    "name": "Tyrannomon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "guilmon",
+      "dracomon"
+    ],
+    "evolvesTo": [
+      "extyrannomon",
+      "groundramon",
+      "metalgreymon",
+      "metaltyrannomon"
+    ]
+  },
+  "turuiemon": {
+    "name": "Turuiemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "gaomon",
+      "lalamon",
+      "kotemon",
+      "lopmon"
+    ],
+    "evolvesTo": [
+      "matadormon",
+      "machgaogamon",
+      "antylamon"
+    ]
+  },
+  "togemon": {
+    "name": "Togemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "lalamon",
+      "palmon",
+      "floramon"
+    ],
+    "evolvesTo": [
+      "lillymon",
+      "cherrymon",
+      "pumpkinmon"
+    ]
+  },
+  "drimogemon": {
+    "name": "Drimogemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "dorumon",
+      "gabumon",
+      "salamon"
+    ],
+    "evolvesTo": [
+      "triceramon",
+      "loaderleomon",
+      "brachiomon"
+    ]
+  },
+  "dorugamon": {
+    "name": "Dorugamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "dorumon",
+      "gazimon",
+      "gabumon-black"
+    ],
+    "evolvesTo": [
+      "rizegreymon",
+      "dorugreymon",
+      "greatgrizzlymon",
+      "metalgreymon-blue"
+    ]
+  },
+  "baohuckmon": {
+    "name": "BaoHuckmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "coronamon",
+      "gazimon",
+      "huckmon"
+    ],
+    "evolvesTo": [
+      "rizegreymon",
+      "saviorhuckmon",
+      "loaderleomon"
+    ]
+  },
+  "blimpmon": {
+    "name": "Blimpmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "hagurumon",
+      "toyagumon"
+    ],
+    "evolvesTo": [
+      "locomon",
+      "metalmamemon",
+      "masterblimpmon"
+    ]
+  },
+  "meramon": {
+    "name": "Meramon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "coronamon",
+      "tapirmon",
+      "solarmon"
+    ],
+    "evolvesTo": [
+      "bigmamemon",
+      "bluemeramon",
+      "skullmeramon"
+    ]
+  },
+  "monochromon": {
+    "name": "Monochromon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "ryudamon",
+      "snowgoblimon",
+      "gotsumon"
+    ],
+    "evolvesTo": [
+      "triceramon",
+      "cerberusmon",
+      "mammothmon"
+    ]
+  },
+  "lekismon": {
+    "name": "Lekismon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "lunamon",
+      "renamon",
+      "terriermon"
+    ],
+    "evolvesTo": [
+      "crescemon",
+      "weregarurumon",
+      "grapleomon"
+    ]
+  },
+  "icedevimon": {
+    "name": "IceDevimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "demidevimon",
+      "gomamon",
+      "snowgoblimon"
+    ],
+    "evolvesTo": [
+      "crescemon",
+      "ladydevimon",
+      "iceleomon",
+      "enbarrmon"
+    ]
+  },
+  "wendigomon": {
+    "name": "Wendigomon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "goblimon",
+      "keramon",
+      "lopmon"
+    ],
+    "evolvesTo": [
+      "arukenimon",
+      "skullmeramon",
+      "antylamon"
+    ]
+  },
+  "woodmon": {
+    "name": "Woodmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "palmon",
+      "mushroomon",
+      "floramon"
+    ],
+    "evolvesTo": [
+      "cherrymon",
+      "taomon",
+      "pumpkinmon"
+    ]
+  },
+  "ogremon": {
+    "name": "Ogremon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "demidevimon",
+      "goblimon"
+    ],
+    "evolvesTo": [
+      "skullsatamon",
+      "mummymon",
+      "digitamamon"
+    ]
+  },
+  "octomon": {
+    "name": "Octomon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "kamemon",
+      "crabmon",
+      "keramon",
+      "syakomon"
+    ],
+    "evolvesTo": [
+      "dragomon",
+      "digitamamon",
+      "divermon"
+    ]
+  },
+  "guardromon": {
+    "name": "Guardromon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "hagurumon",
+      "gotsumon"
+    ],
+    "evolvesTo": [
+      "catchmamemon",
+      "locomon",
+      "andromon"
+    ]
+  },
+  "shellnumemon": {
+    "name": "ShellNumemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "kamemon",
+      "otamamon",
+      "syakomon"
+    ],
+    "evolvesTo": [
+      "orochimon",
+      "waruseadramon",
+      "blackkingnumemon",
+      "pandamon"
+    ]
+  },
+  "growlmon": {
+    "name": "Growlmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "guilmon",
+      "coronamon",
+      "huckmon"
+    ],
+    "evolvesTo": [
+      "wargrowlmon",
+      "groundramon",
+      "dorugreymon"
+    ]
+  },
+  "kuwagamon": {
+    "name": "Kuwagamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "tentomon",
+      "elecmon",
+      "kokuwamon"
+    ],
+    "evolvesTo": [
+      "cherrymon",
+      "okuwamon",
+      "scorpiomon",
+      "kimeramon"
+    ]
+  },
+  "gekomon": {
+    "name": "Gekomon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "chuumon",
+      "elecmon",
+      "otamamon"
+    ],
+    "evolvesTo": [
+      "sirenmon",
+      "shogungekomon",
+      "divermon"
+    ]
+  },
+  "geremon": {
+    "name": "Geremon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "chuumon",
+      "gabumon",
+      "gizamon"
+    ],
+    "evolvesTo": [
+      "catchmamemon",
+      "superstarmon",
+      "monzaemon"
+    ]
+  },
+  "coredramon-green": {
+    "name": "Coredramon (Green)",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "agumon",
+      "dracomon"
+    ],
+    "evolvesTo": [
+      "wargrowlmon",
+      "groundramon",
+      "skullgreymon"
+    ]
+  },
+  "goldnumemon": {
+    "name": "GoldNumemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "funbeemon",
+      "solarmon"
+    ],
+    "evolvesTo": [
+      "waruseadramon",
+      "vademon",
+      "blackkingnumemon"
+    ]
+  },
+  "golemon": {
+    "name": "Golemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "goblimon",
+      "gotsumon",
+      "armadillomon"
+    ],
+    "evolvesTo": [
+      "volcanomon",
+      "mammothmon",
+      "meteormon",
+      "banchogolemon"
+    ]
+  },
+  "cyclonemon": {
+    "name": "Cyclonemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "monodramon",
+      "gizamon"
+    ],
+    "evolvesTo": [
+      "grademon",
+      "cyberdramon",
+      "brachiomon"
+    ]
+  },
+  "sangloupmon": {
+    "name": "Sangloupmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "impmon",
+      "dorumon",
+      "salamon",
+      "dracmon",
+      "gazimon"
+    ],
+    "evolvesTo": [
+      "matadormon",
+      "myotismon",
+      "astamon",
+      "weregarurumon-black"
+    ]
+  },
+  "sukamon": {
+    "name": "Sukamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "chuumon",
+      "dracmon",
+      "mushroomon"
+    ],
+    "evolvesTo": [
+      "monzaemon",
+      "etemon",
+      "garbagemon",
+      "mamemon"
+    ]
+  },
+  "tuskmon": {
+    "name": "Tuskmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "goblimon",
+      "betamon",
+      "agumon-black"
+    ],
+    "evolvesTo": [
+      "triceramon",
+      "groundramon",
+      "digitamamon"
+    ]
+  },
+  "devimon": {
+    "name": "Devimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "impmon",
+      "demidevimon",
+      "betamon",
+      "agumon-black"
+    ],
+    "evolvesTo": [
+      "myotismon",
+      "ladydevimon",
+      "infermon",
+      "skullsatamon",
+      "astamon"
+    ]
+  },
+  "deltamon": {
+    "name": "Deltamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "goblimon",
+      "dracomon",
+      "monodramon"
+    ],
+    "evolvesTo": [
+      "orochimon",
+      "kimeramon",
+      "skullbaluchimon",
+      "metalgreymon",
+      "sharkmon"
+    ]
+  },
+  "dokugumon": {
+    "name": "Dokugumon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "funbeemon",
+      "wormmon",
+      "keramon"
+    ],
+    "evolvesTo": [
+      "arukenimon",
+      "mummymon",
+      "megakabuterimon",
+      "infermon"
+    ]
+  },
+  "nanimon": {
+    "name": "Nanimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "gaomon",
+      "mushroomon"
+    ],
+    "evolvesTo": [
+      "volcanomon",
+      "superstarmon",
+      "etemon",
+      "mamemon"
+    ]
+  },
+  "numemon": {
+    "name": "Numemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "agumon",
+      "betamon",
+      "otamamon"
+    ],
+    "evolvesTo": [
+      "monzaemon",
+      "darksuperstarmon",
+      "etemon"
+    ]
+  },
+  "bakemon": {
+    "name": "Bakemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "impmon",
+      "demidevimon",
+      "tapirmon"
+    ],
+    "evolvesTo": [
+      "myotismon",
+      "bluemeramon",
+      "phantomon",
+      "enbarrmon"
+    ]
+  },
+  "hyogamon": {
+    "name": "Hyogamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "lunamon",
+      "gomamon",
+      "snowgoblimon"
+    ],
+    "evolvesTo": [
+      "zudomon",
+      "phantomon",
+      "iceleomon"
+    ]
+  },
+  "fugamon": {
+    "name": "Fugamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "shamamon",
+      "muchomon",
+      "gabumon-black"
+    ],
+    "evolvesTo": [
+      "volcanomon",
+      "skullsatamon",
+      "garudamon"
+    ]
+  },
+  "flymon": {
+    "name": "Flymon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "funbeemon",
+      "gizamon",
+      "mushroomon"
+    ],
+    "evolvesTo": [
+      "megadramon",
+      "megakabuterimon",
+      "okuwamon",
+      "jewelbeemon"
+    ]
+  },
+  "platinumsukamon": {
+    "name": "PlatinumSukamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "chuumon",
+      "palmon",
+      "otamamon"
+    ],
+    "evolvesTo": [
+      "vademon",
+      "mamemon",
+      "metalmamemon"
+    ]
+  },
+  "blackgatomon": {
+    "name": "BlackGatomon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "chuumon",
+      "gazimon",
+      "gabumon-black"
+    ],
+    "evolvesTo": [
+      "pandamon",
+      "ladydevimon",
+      "skullbaluchimon",
+      "weregarurumon-black"
+    ]
+  },
+  "vegiemon": {
+    "name": "Vegiemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "palmon",
+      "betamon",
+      "floramon"
+    ],
+    "evolvesTo": [
+      "shogungekomon",
+      "garbagemon",
+      "vademon"
+    ]
+  },
+  "minotarumon": {
+    "name": "Minotarumon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "shamamon",
+      "lopmon",
+      "gabumon-black"
+    ],
+    "evolvesTo": [
+      "triceramon",
+      "etemon",
+      "grapleomon"
+    ]
+  },
+  "musyamon": {
+    "name": "Musyamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "kotemon",
+      "shamamon",
+      "zubamon"
+    ],
+    "evolvesTo": [
+      "grademon",
+      "butenmon",
+      "hisyaryumon"
+    ]
+  },
+  "mekanorimon": {
+    "name": "Mekanorimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "hagurumon",
+      "kokuwamon",
+      "keramon"
+    ],
+    "evolvesTo": [
+      "bigmamemon",
+      "megadramon",
+      "datamon"
+    ]
+  },
+  "raremon": {
+    "name": "Raremon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "crabmon",
+      "toyagumon",
+      "syakomon"
+    ],
+    "evolvesTo": [
+      "dragomon",
+      "blackkingnumemon",
+      "shogungekomon",
+      "extyrannomon",
+      "skullbaluchimon"
+    ]
+  },
+  "waspmon": {
+    "name": "Waspmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "funbeemon",
+      "tentomon",
+      "kokuwamon"
+    ],
+    "evolvesTo": [
+      "rapidmon",
+      "cannonbeemon",
+      "tankdramon"
+    ]
+  },
+  "aquilamon": {
+    "name": "Aquilamon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "biyomon",
+      "penmon",
+      "hawkmon"
+    ],
+    "evolvesTo": [
+      "garudamon",
+      "parrotmon",
+      "silphymon",
+      "crowmon"
+    ]
+  },
+  "ankylomon": {
+    "name": "Ankylomon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "gizamon",
+      "zubamon",
+      "armadillomon"
+    ],
+    "evolvesTo": [
+      "shakkoumon",
+      "meteormon",
+      "brachiomon"
+    ]
+  },
+  "exveemon": {
+    "name": "ExVeemon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "guilmon",
+      "dorumon",
+      "veemon"
+    ],
+    "evolvesTo": [
+      "dinobeemon",
+      "rizegreymon",
+      "paildramon"
+    ]
+  },
+  "guardromon-gold": {
+    "name": "Guardromon (Gold)",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "shoutmon",
+      "zubamon",
+      "solarmon"
+    ],
+    "evolvesTo": [
+      "duramon",
+      "cannonbeemon",
+      "masterblimpmon"
+    ]
+  },
+  "stingmon": {
+    "name": "Stingmon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "funbeemon",
+      "wormmon"
+    ],
+    "evolvesTo": [
+      "okuwamon",
+      "jewelbeemon",
+      "dinobeemon",
+      "paildramon"
+    ]
+  },
+  "kurisarimon": {
+    "name": "Kurisarimon",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "palmon",
+      "monodramon",
+      "keramon"
+    ],
+    "evolvesTo": [
+      "dragomon",
+      "orochimon",
+      "arukenimon",
+      "infermon"
+    ]
+  },
+  "submarimon": {
+    "name": "Submarimon",
+    "stage": "Armor",
+    "evolvesFrom": [
+      "armadillomon"
+    ],
+    "evolvesTo": []
+  },
+  "shurimon": {
+    "name": "Shurimon",
+    "stage": "Armor",
+    "evolvesFrom": [
+      "hawkmon"
+    ],
+    "evolvesTo": []
+  },
+  "digmon": {
+    "name": "Digmon",
+    "stage": "Armor",
+    "evolvesFrom": [
+      "armadillomon"
+    ],
+    "evolvesTo": []
+  },
+  "nefertimon": {
+    "name": "Nefertimon",
+    "stage": "Armor",
+    "evolvesFrom": [
+      "gatomon"
+    ],
+    "evolvesTo": []
+  },
+  "flamedramon": {
+    "name": "Flamedramon",
+    "stage": "Armor",
+    "evolvesFrom": [
+      "veemon"
+    ],
+    "evolvesTo": []
+  },
+  "pegasusmon": {
+    "name": "Pegasusmon",
+    "stage": "Armor",
+    "evolvesFrom": [
+      "patamon"
+    ],
+    "evolvesTo": []
+  },
+  "halsemon": {
+    "name": "Halsemon",
+    "stage": "Armor",
+    "evolvesFrom": [
+      "hawkmon"
+    ],
+    "evolvesTo": []
+  },
+  "lighdramon": {
+    "name": "Lighdramon",
+    "stage": "Armor",
+    "evolvesFrom": [
+      "veemon"
+    ],
+    "evolvesTo": []
+  },
+  "agunimon": {
+    "name": "Agunimon",
+    "stage": "Hybrid",
+    "evolvesFrom": [
+      "coronamon",
+      "burninggreymon"
+    ],
+    "evolvesTo": [
+      "aldamon",
+      "burninggreymon"
+    ]
+  },
+  "lobomon": {
+    "name": "Lobomon",
+    "stage": "Hybrid",
+    "evolvesFrom": [
+      "kudamon",
+      "kendogarurumon"
+    ],
+    "evolvesTo": [
+      "beowolfmon",
+      "kendogarurumon"
+    ]
+  },
+  "lanamon": {
+    "name": "Lanamon",
+    "stage": "Hybrid",
+    "evolvesFrom": [
+      "calmaramon",
+      "gizamon"
+    ],
+    "evolvesTo": [
+      "calmaramon"
+    ]
+  },
+  "burninggreymon": {
+    "name": "BurningGreymon",
+    "stage": "Hybrid",
+    "evolvesFrom": [
+      "agunimon"
+    ],
+    "evolvesTo": [
+      "aldamon",
+      "agunimon"
+    ]
+  },
+  "calmaramon": {
+    "name": "Calmaramon",
+    "stage": "Hybrid",
+    "evolvesFrom": [
+      "lanamon"
+    ],
+    "evolvesTo": [
+      "lanamon"
+    ]
+  },
+  "kendogarurumon": {
+    "name": "KendoGarurumon",
+    "stage": "Hybrid",
+    "evolvesFrom": [
+      "lobomon"
+    ],
+    "evolvesTo": [
+      "beowolfmon",
+      "lobomon"
+    ]
+  },
+  "aegiochusmon": {
+    "name": "Aegiochusmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "aegiomon"
+    ],
+    "evolvesTo": [
+      "jupitermon"
+    ]
+  },
+  "aegiochusmon-green": {
+    "name": "Aegiochusmon: Green",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "aegiomon"
+    ],
+    "evolvesTo": [
+      "jupitermon"
+    ]
+  },
+  "aegiochusmon-dark": {
+    "name": "Aegiochusmon: Dark",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "aegiomon"
+    ],
+    "evolvesTo": [
+      "chronomon-dm"
+    ]
+  },
+  "aegiochusmon-blue": {
+    "name": "Aegiochusmon: Blue",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "aegiomon"
+    ],
+    "evolvesTo": [
+      "jupitermon"
+    ]
+  },
+  "aegiochusmon-holy": {
+    "name": "Aegiochusmon: Holy",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "aegiomon"
+    ],
+    "evolvesTo": [
+      "jupitermon"
+    ]
+  },
+  "megakabuterimon": {
+    "name": "MegaKabuterimon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "kabuterimon",
+      "flymon",
+      "dokugumon"
+    ],
+    "evolvesTo": [
+      "tyrantkabuterimon",
+      "herculeskabuterimon"
+    ]
+  },
+  "andromon": {
+    "name": "Andromon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "guardromon",
+      "centarumon",
+      "clockmon"
+    ],
+    "evolvesTo": [
+      "hiandromon",
+      "boltmon",
+      "craniamon"
+    ]
+  },
+  "wingdramon": {
+    "name": "Wingdramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "coredramon-blue",
+      "veedramon",
+      "greymon-blue"
+    ],
+    "evolvesTo": [
+      "shinegreymon",
+      "varodurumon",
+      "slayerdramon"
+    ]
+  },
+  "aeroveedramon": {
+    "name": "AeroVeedramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "airdramon",
+      "coredramon-blue",
+      "veedramon"
+    ],
+    "evolvesTo": [
+      "goldramon",
+      "slayerdramon",
+      "ulforceveedramon"
+    ]
+  },
+  "extyrannomon": {
+    "name": "ExTyrannomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "tyrannomon",
+      "clockmon",
+      "raremon"
+    ],
+    "evolvesTo": [
+      "rusttyrannomon",
+      "belphemon-sm",
+      "cherubimon-good"
+    ]
+  },
+  "angewomon": {
+    "name": "Angewomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "reppamon",
+      "gatomon",
+      "frigimon",
+      "witchmon"
+    ],
+    "evolvesTo": [
+      "junomon",
+      "ophanimon",
+      "magnadramon",
+      "mastemon"
+    ]
+  },
+  "garudamon": {
+    "name": "Garudamon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "aquilamon",
+      "birdramon",
+      "buraimon",
+      "fugamon"
+    ],
+    "evolvesTo": [
+      "gryphonmon",
+      "phoenixmon",
+      "jesmon"
+    ]
+  },
+  "grapleomon": {
+    "name": "GrapLeomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "lekismon",
+      "minotarumon",
+      "leomon",
+      "grizzlymon"
+    ],
+    "evolvesTo": [
+      "bancholeomon",
+      "marsmon",
+      "saberleomon",
+      "leopardmon"
+    ]
+  },
+  "grademon": {
+    "name": "Grademon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "raptordramon",
+      "musyamon",
+      "cyclonemon",
+      "dinohyumon",
+      "zubaeagermon"
+    ],
+    "evolvesTo": [
+      "alphamon",
+      "durandamon",
+      "dynasmon"
+    ]
+  },
+  "greatgrizzlymon": {
+    "name": "GreatGrizzlymon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "grizzlymon",
+      "dorugamon"
+    ],
+    "evolvesTo": [
+      "callismon",
+      "cherubimon-black"
+    ]
+  },
+  "cerberusmon": {
+    "name": "Cerberusmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "dobermon",
+      "cerberusmon-wm",
+      "monochromon",
+      "kyubimon"
+    ],
+    "evolvesTo": [
+      "plutomon",
+      "cerberusmon-wm",
+      "saberleomon",
+      "metalgarurumon-black"
+    ]
+  },
+  "cerberusmon-wm": {
+    "name": "Cerberusmon WM",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "cerberusmon"
+    ],
+    "evolvesTo": [
+      "plutomon",
+      "cerberusmon",
+      "saberleomon",
+      "metalgarurumon-black"
+    ]
+  },
+  "cyberdramon": {
+    "name": "Cyberdramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "strikedramon",
+      "geogreymon",
+      "veedramon",
+      "cyclonemon"
+    ],
+    "evolvesTo": [
+      "ulforceveedramon",
+      "justimon"
+    ]
+  },
+  "jewelbeemon": {
+    "name": "JewelBeemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "stingmon",
+      "flymon",
+      "snimon"
+    ],
+    "evolvesTo": [
+      "herculeskabuterimon",
+      "tigervespamon",
+      "banchostingmon"
+    ]
+  },
+  "zudomon": {
+    "name": "Zudomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "ikkakumon",
+      "mojyamon",
+      "clockmon",
+      "hyogamon"
+    ],
+    "evolvesTo": [
+      "vikemon",
+      "plesiomon"
+    ]
+  },
+  "chirinmon": {
+    "name": "Chirinmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "reppamon",
+      "unimon",
+      "peckmon"
+    ],
+    "evolvesTo": [
+      "kentaurosmon",
+      "eaglemon",
+      "valkyrimon"
+    ]
+  },
+  "duramon": {
+    "name": "Duramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "buraimon",
+      "zubaeagermon",
+      "guardromon-gold"
+    ],
+    "evolvesTo": [
+      "wargreymon",
+      "gallantmon",
+      "durandamon"
+    ]
+  },
+  "parrotmon": {
+    "name": "Parrotmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "aquilamon",
+      "birdramon"
+    ],
+    "evolvesTo": [
+      "eaglemon",
+      "phoenixmon"
+    ]
+  },
+  "iceleomon": {
+    "name": "IceLeomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "leomon",
+      "frigimon",
+      "hyogamon",
+      "icedevimon",
+      "icemon"
+    ],
+    "evolvesTo": [
+      "miragegaogamon",
+      "saberleomon"
+    ]
+  },
+  "hisyaryumon": {
+    "name": "Hisyaryumon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "airdramon",
+      "ginryumon",
+      "musyamon",
+      "seadramon"
+    ],
+    "evolvesTo": [
+      "ouryumon",
+      "gaiomon"
+    ]
+  },
+  "butenmon": {
+    "name": "Butenmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "ginryumon",
+      "musyamon",
+      "buraimon"
+    ],
+    "evolvesTo": [
+      "chronomon-hm",
+      "chronomon-dm",
+      "gryphonmon",
+      "gaiomon"
+    ]
+  },
+  "flaremon": {
+    "name": "Flaremon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "leomon",
+      "firamon",
+      "birdramon"
+    ],
+    "evolvesTo": [
+      "apollomon",
+      "seraphimon",
+      "blackwargreymon"
+    ]
+  },
+  "whamon": {
+    "name": "Whamon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "ikkakumon",
+      "seadramon",
+      "shellmon"
+    ],
+    "evolvesTo": [
+      "leviamon",
+      "neptunemon",
+      "plesiomon",
+      "marineangemon"
+    ]
+  },
+  "magnaangemon": {
+    "name": "MagnaAngemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "angemon",
+      "unimon",
+      "sorcermon"
+    ],
+    "evolvesTo": [
+      "goldramon",
+      "seraphimon",
+      "clavisangemon",
+      "slashangemon"
+    ]
+  },
+  "mammothmon": {
+    "name": "Mammothmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "golemon",
+      "monochromon",
+      "frigimon",
+      "mojyamon"
+    ],
+    "evolvesTo": [
+      "vikemon",
+      "skullmammothmon"
+    ]
+  },
+  "metalgreymon": {
+    "name": "MetalGreymon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "deltamon",
+      "greymon",
+      "tyrannomon"
+    ],
+    "evolvesTo": [
+      "wargreymon",
+      "gaiomon",
+      "blitzgreymon"
+    ]
+  },
+  "monzaemon": {
+    "name": "Monzaemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "numemon",
+      "sukamon",
+      "geremon"
+    ],
+    "evolvesTo": [
+      "kingetemon",
+      "callismon"
+    ]
+  },
+  "crowmon": {
+    "name": "Crowmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "aquilamon",
+      "peckmon"
+    ],
+    "evolvesTo": [
+      "varodurumon",
+      "ravemon",
+      "kuzuhamon"
+    ]
+  },
+  "rizegreymon": {
+    "name": "RizeGreymon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "geogreymon",
+      "baohuckmon",
+      "exveemon",
+      "dorugamon"
+    ],
+    "evolvesTo": [
+      "kentaurosmon",
+      "shinegreymon",
+      "magnakidmon"
+    ]
+  },
+  "rapidmon": {
+    "name": "Rapidmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "centarumon",
+      "waspmon",
+      "gargomon"
+    ],
+    "evolvesTo": [
+      "megagargomon",
+      "hiandromon"
+    ]
+  },
+  "loaderleomon": {
+    "name": "LoaderLeomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "leomon",
+      "baohuckmon",
+      "drimogemon"
+    ],
+    "evolvesTo": [
+      "bancholeomon",
+      "metalgarurumon",
+      "chaosdramon"
+    ]
+  },
+  "weregarurumon": {
+    "name": "WereGarurumon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "lekismon",
+      "garurumon",
+      "grizzlymon"
+    ],
+    "evolvesTo": [
+      "merukimon",
+      "metalgarurumon",
+      "cresgarurumon"
+    ]
+  },
+  "scorpiomon": {
+    "name": "Scorpiomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "coelamon",
+      "kuwagamon",
+      "shellmon"
+    ],
+    "evolvesTo": [
+      "vulcanusmon",
+      "pukumon"
+    ]
+  },
+  "enbarrmon": {
+    "name": "Enbarrmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "bakemon",
+      "kyubimon",
+      "icedevimon"
+    ],
+    "evolvesTo": [
+      "kentaurosmon",
+      "skullmammothmon",
+      "craniamon-plus-enbarrmon"
+    ]
+  },
+  "antylamon": {
+    "name": "Antylamon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "wendigomon",
+      "turuiemon",
+      "mudfrigimon"
+    ],
+    "evolvesTo": [
+      "dianamon",
+      "cherubimon-good",
+      "cherubimon-black"
+    ]
+  },
+  "meteormon": {
+    "name": "Meteormon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "golemon",
+      "frigimon",
+      "ankylomon",
+      "icemon"
+    ],
+    "evolvesTo": [
+      "metaletemon",
+      "boltmon"
+    ]
+  },
+  "omnishoutmon": {
+    "name": "OmniShoutmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "shoutmon"
+    ],
+    "evolvesTo": [
+      "pilevolcanomon",
+      "magnakidmon",
+      "durandamon"
+    ]
+  },
+  "kimeramon": {
+    "name": "Kimeramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "garurumon",
+      "deltamon",
+      "kabuterimon",
+      "greymon",
+      "kuwagamon"
+    ],
+    "evolvesTo": [
+      "grandracmon",
+      "millenniummon",
+      "machinedramon"
+    ]
+  },
+  "catchmamemon": {
+    "name": "CatchMamemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "guardromon",
+      "gargomon",
+      "geremon"
+    ],
+    "evolvesTo": [
+      "platinumnumemon",
+      "princemamemon",
+      "metalgarurumon-black"
+    ]
+  },
+  "crescemon": {
+    "name": "Crescemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "lekismon",
+      "frigimon",
+      "icedevimon",
+      "icemon"
+    ],
+    "evolvesTo": [
+      "dianamon",
+      "cherubimon-good",
+      "lordknightmon"
+    ]
+  },
+  "superstarmon": {
+    "name": "SuperStarmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "starmon",
+      "nanimon",
+      "deputymon",
+      "geremon"
+    ],
+    "evolvesTo": [
+      "goldramon",
+      "princemamemon",
+      "justimon"
+    ]
+  },
+  "skullbaluchimon": {
+    "name": "SkullBaluchimon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "blackgatomon",
+      "deltamon",
+      "raremon",
+      "greymon-blue"
+    ],
+    "evolvesTo": [
+      "skullmammothmon",
+      "titamon-plus-skullbaluchimon"
+    ]
+  },
+  "saviorhuckmon": {
+    "name": "SaviorHuckmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "strikedramon",
+      "gaogamon",
+      "baohuckmon",
+      "firamon"
+    ],
+    "evolvesTo": [
+      "gankoomon",
+      "tigervespamon",
+      "jesmon"
+    ]
+  },
+  "sirenmon": {
+    "name": "Sirenmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "angemon",
+      "gekomon",
+      "kiwimon"
+    ],
+    "evolvesTo": [
+      "marineangemon",
+      "ceresmon"
+    ]
+  },
+  "taomon": {
+    "name": "Taomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "garurumon",
+      "woodmon",
+      "kyubimon"
+    ],
+    "evolvesTo": [
+      "venusmon",
+      "sakuyamon",
+      "kuzuhamon"
+    ]
+  },
+  "digitamamon": {
+    "name": "Digitamamon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "octomon",
+      "ogremon",
+      "tuskmon"
+    ],
+    "evolvesTo": [
+      "bacchusmon",
+      "titamon"
+    ]
+  },
+  "skullmeramon": {
+    "name": "SkullMeramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "meramon",
+      "wendigomon",
+      "birdramon"
+    ],
+    "evolvesTo": [
+      "beelzemon",
+      "boltmon",
+      "avengekidmon"
+    ]
+  },
+  "deramon": {
+    "name": "Deramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "sunflowmon",
+      "kiwimon",
+      "mudfrigimon"
+    ],
+    "evolvesTo": [
+      "varodurumon",
+      "ceresmon",
+      "platinumnumemon"
+    ]
+  },
+  "triceramon": {
+    "name": "Triceramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "minotarumon",
+      "monochromon",
+      "drimogemon",
+      "tuskmon"
+    ],
+    "evolvesTo": [
+      "breakdramon",
+      "ultimatebrachiomon"
+    ]
+  },
+  "dorugreymon": {
+    "name": "DoruGreymon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "reppamon",
+      "growlmon",
+      "dorugamon"
+    ],
+    "evolvesTo": [
+      "dorugoramon",
+      "alphamon"
+    ]
+  },
+  "knightmon": {
+    "name": "Knightmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "clockmon",
+      "dinohyumon",
+      "zubaeagermon"
+    ],
+    "evolvesTo": [
+      "zanbamon",
+      "slashangemon",
+      "lordknightmon",
+      "leopardmon"
+    ]
+  },
+  "divermon": {
+    "name": "Divermon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "gawappamon",
+      "coelamon",
+      "octomon",
+      "gekomon"
+    ],
+    "evolvesTo": [
+      "neptunemon",
+      "plesiomon"
+    ]
+  },
+  "pandamon": {
+    "name": "Pandamon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "blackgatomon",
+      "shellnumemon",
+      "deputymon",
+      "garurumon-black"
+    ],
+    "evolvesTo": [
+      "merukimon",
+      "miragegaogamon",
+      "justimon"
+    ]
+  },
+  "pumpkinmon": {
+    "name": "Pumpkinmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "sunflowmon",
+      "togemon",
+      "woodmon"
+    ],
+    "evolvesTo": [
+      "rosemon",
+      "lotosmon"
+    ]
+  },
+  "bigmamemon": {
+    "name": "BigMamemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "meramon",
+      "mekanorimon",
+      "tankmon"
+    ],
+    "evolvesTo": [
+      "platinumnumemon",
+      "princemamemon",
+      "groundlocomon"
+    ]
+  },
+  "piximon": {
+    "name": "Piximon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "shellmon",
+      "mojyamon",
+      "sorcermon"
+    ],
+    "evolvesTo": [
+      "venusmon",
+      "ophanimon",
+      "clavisangemon"
+    ]
+  },
+  "hippogryphonmon": {
+    "name": "HippoGryphonmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "angemon",
+      "unimon"
+    ],
+    "evolvesTo": [
+      "gryphonmon",
+      "eaglemon",
+      "dynasmon"
+    ]
+  },
+  "brachiomon": {
+    "name": "Brachiomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "drimogemon",
+      "cyclonemon",
+      "ankylomon"
+    ],
+    "evolvesTo": [
+      "ouryumon",
+      "rusttyrannomon",
+      "ultimatebrachiomon"
+    ]
+  },
+  "volcanomon": {
+    "name": "Volcanomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "golemon",
+      "starmon",
+      "nanimon",
+      "fugamon"
+    ],
+    "evolvesTo": [
+      "bancholeomon",
+      "pilevolcanomon",
+      "gankoomon",
+      "apollomon"
+    ]
+  },
+  "masterblimpmon": {
+    "name": "MasterBlimpmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "blimpmon",
+      "guardromon-gold"
+    ],
+    "evolvesTo": [
+      "groundlocomon",
+      "gundramon"
+    ]
+  },
+  "machgaogamon": {
+    "name": "MachGaogamon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "gaogamon",
+      "turuiemon",
+      "gargomon"
+    ],
+    "evolvesTo": [
+      "miragegaogamon",
+      "megagargomon"
+    ]
+  },
+  "mamemon": {
+    "name": "Mamemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "starmon",
+      "sukamon",
+      "nanimon",
+      "platinumsukamon"
+    ],
+    "evolvesTo": [
+      "pukumon",
+      "princemamemon",
+      "banchomamemon"
+    ]
+  },
+  "megaseadramon": {
+    "name": "MegaSeadramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "reppamon",
+      "ikkakumon",
+      "seadramon"
+    ],
+    "evolvesTo": [
+      "jumbogamemon",
+      "ouryumon",
+      "metalseadramon"
+    ]
+  },
+  "metalmamemon": {
+    "name": "MetalMamemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "blimpmon",
+      "platinumsukamon"
+    ],
+    "evolvesTo": [
+      "metalgarurumon",
+      "magnakidmon"
+    ]
+  },
+  "lilamon": {
+    "name": "Lilamon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "sunflowmon",
+      "kabuterimon",
+      "kiwimon"
+    ],
+    "evolvesTo": [
+      "lilithmon",
+      "rosemon",
+      "puppetmon"
+    ]
+  },
+  "lillymon": {
+    "name": "Lillymon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "sunflowmon",
+      "togemon",
+      "witchmon"
+    ],
+    "evolvesTo": [
+      "rosemon",
+      "ceresmon",
+      "bancholillymon"
+    ]
+  },
+  "locomon": {
+    "name": "Locomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "strikedramon",
+      "guardromon",
+      "blimpmon",
+      "tankmon"
+    ],
+    "evolvesTo": [
+      "groundlocomon",
+      "hiandromon"
+    ]
+  },
+  "astamon": {
+    "name": "Astamon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "sangloupmon",
+      "devimon"
+    ],
+    "evolvesTo": [
+      "beelzemon",
+      "plutomon",
+      "belphemon-sm",
+      "venommyotismon"
+    ]
+  },
+  "arukenimon": {
+    "name": "Arukenimon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "wendigomon",
+      "dokugumon",
+      "snimon",
+      "kurisarimon"
+    ],
+    "evolvesTo": [
+      "lilithmon",
+      "tyrantkabuterimon",
+      "lotosmon"
+    ]
+  },
+  "myotismon": {
+    "name": "Myotismon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "bakemon",
+      "sangloupmon",
+      "devimon",
+      "peckmon"
+    ],
+    "evolvesTo": [
+      "creepymon",
+      "malomyotismon",
+      "venommyotismon"
+    ]
+  },
+  "etemon": {
+    "name": "Etemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "minotarumon",
+      "numemon",
+      "sukamon",
+      "nanimon"
+    ],
+    "evolvesTo": [
+      "pilevolcanomon",
+      "kingetemon",
+      "metaletemon"
+    ]
+  },
+  "okuwamon": {
+    "name": "Okuwamon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "stingmon",
+      "kuwagamon",
+      "flymon",
+      "snimon"
+    ],
+    "evolvesTo": [
+      "tyrantkabuterimon",
+      "herculeskabuterimon",
+      "grankuwagamon"
+    ]
+  },
+  "orochimon": {
+    "name": "Orochimon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "deltamon",
+      "shellnumemon",
+      "kurisarimon"
+    ],
+    "evolvesTo": [
+      "bacchusmon",
+      "gundramon",
+      "minervamon"
+    ]
+  },
+  "garbagemon": {
+    "name": "Garbagemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "sukamon",
+      "vegiemon",
+      "mudfrigimon"
+    ],
+    "evolvesTo": [
+      "jumbogamemon",
+      "metaletemon"
+    ]
+  },
+  "gigadramon": {
+    "name": "Gigadramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "airdramon",
+      "raptordramon",
+      "coredramon-blue"
+    ],
+    "evolvesTo": [
+      "gundramon",
+      "chaosdramon"
+    ]
+  },
+  "cannonbeemon": {
+    "name": "CannonBeemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "kabuterimon",
+      "waspmon",
+      "guardromon-gold"
+    ],
+    "evolvesTo": [
+      "megagargomon",
+      "tigervespamon"
+    ]
+  },
+  "groundramon": {
+    "name": "Groundramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "growlmon",
+      "coredramon-green",
+      "tyrannomon",
+      "tuskmon"
+    ],
+    "evolvesTo": [
+      "megidramon",
+      "breakdramon"
+    ]
+  },
+  "sharkmon": {
+    "name": "Sharkmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "deltamon",
+      "seadramon"
+    ],
+    "evolvesTo": [
+      "neptunemon",
+      "metalseadramon"
+    ]
+  },
+  "shaujinmon": {
+    "name": "Shaujinmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "gawappamon",
+      "dinohyumon"
+    ],
+    "evolvesTo": [
+      "barbamon",
+      "jumbogamemon",
+      "puppetmon"
+    ]
+  },
+  "cherrymon": {
+    "name": "Cherrymon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "togemon",
+      "kuwagamon",
+      "woodmon",
+      "kiwimon"
+    ],
+    "evolvesTo": [
+      "puppetmon",
+      "rosemon",
+      "grankuwagamon"
+    ]
+  },
+  "skullgreymon": {
+    "name": "SkullGreymon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "ginryumon",
+      "coredramon-green",
+      "greymon"
+    ],
+    "evolvesTo": [
+      "titamon",
+      "skullmammothmon"
+    ]
+  },
+  "skullsatamon": {
+    "name": "SkullSatamon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "devimon",
+      "ogremon",
+      "fugamon",
+      "garurumon-black"
+    ],
+    "evolvesTo": [
+      "barbamon",
+      "piedmon",
+      "ebemon"
+    ]
+  },
+  "skullseadramon": {
+    "name": "SkullSeadramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "coelamon",
+      "ikkakumon",
+      "seadramon"
+    ],
+    "evolvesTo": [
+      "leviamon",
+      "metalseadramon"
+    ]
+  },
+  "darksuperstarmon": {
+    "name": "DarkSuperStarmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "starmon",
+      "gaogamon",
+      "numemon",
+      "dobermon"
+    ],
+    "evolvesTo": [
+      "beelstarmon",
+      "titamon",
+      "ravemon"
+    ]
+  },
+  "dragomon": {
+    "name": "Dragomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "octomon",
+      "raremon",
+      "kurisarimon"
+    ],
+    "evolvesTo": [
+      "vulcanusmon",
+      "ebemon",
+      "parallelmon"
+    ]
+  },
+  "tankdramon": {
+    "name": "Tankdramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "raptordramon",
+      "waspmon",
+      "tankmon"
+    ],
+    "evolvesTo": [
+      "gundramon",
+      "darkdramon"
+    ]
+  },
+  "shogungekomon": {
+    "name": "ShogunGekomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "gawappamon",
+      "vegiemon",
+      "gekomon",
+      "raremon"
+    ],
+    "evolvesTo": [
+      "kingetemon",
+      "bacchusmon",
+      "pukumon"
+    ]
+  },
+  "datamon": {
+    "name": "Datamon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "centarumon",
+      "wizardmon",
+      "mekanorimon"
+    ],
+    "evolvesTo": [
+      "pharaohmon",
+      "diaboromon"
+    ]
+  },
+  "phantomon": {
+    "name": "Phantomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "bakemon",
+      "hyogamon",
+      "snimon"
+    ],
+    "evolvesTo": [
+      "sakuyamon",
+      "piedmon",
+      "belphemon-sm",
+      "ravemon"
+    ]
+  },
+  "blackkingnumemon": {
+    "name": "BlackKingNumemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "goldnumemon",
+      "shellnumemon",
+      "raremon"
+    ],
+    "evolvesTo": [
+      "platinumnumemon",
+      "metaletemon"
+    ]
+  },
+  "bluemeramon": {
+    "name": "BlueMeramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "meramon",
+      "garurumon",
+      "bakemon",
+      "kyubimon"
+    ],
+    "evolvesTo": [
+      "marsmon",
+      "pharaohmon"
+    ]
+  },
+  "vademon": {
+    "name": "Vademon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "goldnumemon",
+      "vegiemon",
+      "platinumsukamon"
+    ],
+    "evolvesTo": [
+      "ebemon",
+      "avengekidmon"
+    ]
+  },
+  "matadormon": {
+    "name": "Matadormon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "sangloupmon",
+      "turuiemon",
+      "dobermon"
+    ],
+    "evolvesTo": [
+      "grandracmon",
+      "slashangemon",
+      "kuzuhamon"
+    ]
+  },
+  "mummymon": {
+    "name": "Mummymon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "dobermon",
+      "ogremon",
+      "dokugumon"
+    ],
+    "evolvesTo": [
+      "pharaohmon",
+      "hiandromon",
+      "avengekidmon"
+    ]
+  },
+  "mistymon": {
+    "name": "Mistymon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "firamon",
+      "mojyamon",
+      "wizardmon"
+    ],
+    "evolvesTo": [
+      "chaosgallantmon",
+      "zanbamon",
+      "medievalgallantmon",
+      "dynasmon"
+    ]
+  },
+  "megadramon": {
+    "name": "Megadramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "airdramon",
+      "greymon",
+      "flymon",
+      "mekanorimon"
+    ],
+    "evolvesTo": [
+      "megidramon",
+      "machinedramon"
+    ]
+  },
+  "wargrowlmon": {
+    "name": "WarGrowlmon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "growlmon",
+      "coredramon-green",
+      "zubaeagermon"
+    ],
+    "evolvesTo": [
+      "megidramon",
+      "gallantmon",
+      "chaosgallantmon",
+      "chaosdramon"
+    ]
+  },
+  "metaltyrannomon": {
+    "name": "MetalTyrannomon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "geogreymon",
+      "coelamon",
+      "tyrannomon"
+    ],
+    "evolvesTo": [
+      "rusttyrannomon",
+      "machinedramon",
+      "ultimatebrachiomon"
+    ]
+  },
+  "lucemon-cm": {
+    "name": "Lucemon CM",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "lucemon"
+    ],
+    "evolvesTo": [
+      "lucemon-sm"
+    ]
+  },
+  "ladydevimon": {
+    "name": "LadyDevimon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "blackgatomon",
+      "devimon",
+      "witchmon",
+      "icedevimon"
+    ],
+    "evolvesTo": [
+      "lilithmon",
+      "beelstarmon",
+      "mastemon"
+    ]
+  },
+  "wisemon": {
+    "name": "Wisemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "wizardmon",
+      "deputymon",
+      "sorcermon"
+    ],
+    "evolvesTo": [
+      "creepymon",
+      "chaosgallantmon",
+      "ancientwisemon"
+    ]
+  },
+  "waruseadramon": {
+    "name": "WaruSeadramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "goldnumemon",
+      "coelamon",
+      "seadramon",
+      "shellnumemon"
+    ],
+    "evolvesTo": [
+      "leviamon",
+      "megidramon",
+      "metalseadramon"
+    ]
+  },
+  "shakkoumon": {
+    "name": "Shakkoumon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "angemon",
+      "ankylomon"
+    ],
+    "evolvesTo": [
+      "goldramon",
+      "junomon",
+      "vikemon",
+      "magnadramon"
+    ]
+  },
+  "silphymon": {
+    "name": "Silphymon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "aquilamon",
+      "gatomon"
+    ],
+    "evolvesTo": [
+      "beelstarmon",
+      "minervamon",
+      "valkyrimon"
+    ]
+  },
+  "dinobeemon": {
+    "name": "Dinobeemon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "stingmon",
+      "exveemon"
+    ],
+    "evolvesTo": [
+      "grankuwagamon",
+      "tigervespamon"
+    ]
+  },
+  "paildramon": {
+    "name": "Paildramon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "stingmon",
+      "exveemon"
+    ],
+    "evolvesTo": [
+      "dorugoramon",
+      "imperialdramon-dm",
+      "darkdramon"
+    ]
+  },
+  "infermon": {
+    "name": "Infermon",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "devimon",
+      "dokugumon",
+      "kurisarimon"
+    ],
+    "evolvesTo": [
+      "malomyotismon",
+      "diaboromon",
+      "cherubimon-black",
+      "parallelmon"
+    ]
+  },
+  "aldamon": {
+    "name": "Aldamon",
+    "stage": "Hybrid",
+    "evolvesFrom": [
+      "agunimon",
+      "burninggreymon"
+    ],
+    "evolvesTo": [
+      "emperorgreymon"
+    ]
+  },
+  "beowolfmon": {
+    "name": "Beowolfmon",
+    "stage": "Hybrid",
+    "evolvesFrom": [
+      "lobomon",
+      "kendogarurumon"
+    ],
+    "evolvesTo": [
+      "magnagarurumon"
+    ]
+  },
+  "apollomon": {
+    "name": "Apollomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "volcanomon",
+      "flaremon"
+    ],
+    "evolvesTo": [
+      "gracenovamon"
+    ]
+  },
+  "alphamon": {
+    "name": "Alphamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "grademon",
+      "dorugreymon"
+    ],
+    "evolvesTo": [
+      "alphamon-ouryuken"
+    ]
+  },
+  "ulforceveedramon": {
+    "name": "UlforceVeedramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "aeroveedramon",
+      "cyberdramon",
+      "ulforceveedramon-x-antibody"
+    ],
+    "evolvesTo": [
+      "ulforceveedramon-x-antibody"
+    ]
+  },
+  "varodurumon": {
+    "name": "Varodurumon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "wingdramon",
+      "deramon",
+      "crowmon"
+    ],
+    "evolvesTo": [
+      "chaosmon-valdur-arm"
+    ]
+  },
+  "venusmon": {
+    "name": "Venusmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "taomon",
+      "piximon"
+    ],
+    "evolvesTo": []
+  },
+  "wargreymon": {
+    "name": "WarGreymon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "metalgreymon",
+      "duramon"
+    ],
+    "evolvesTo": [
+      "omnimon"
+    ]
+  },
+  "ouryumon": {
+    "name": "Ouryumon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "megaseadramon",
+      "hisyaryumon",
+      "brachiomon"
+    ],
+    "evolvesTo": [
+      "alphamon-ouryuken"
+    ]
+  },
+  "ophanimon": {
+    "name": "Ophanimon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "angewomon",
+      "piximon"
+    ],
+    "evolvesTo": []
+  },
+  "clavisangemon": {
+    "name": "ClavisAngemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "magnaangemon",
+      "piximon"
+    ],
+    "evolvesTo": []
+  },
+  "craniamon": {
+    "name": "Craniamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "andromon"
+    ],
+    "evolvesTo": [
+      "craniamon-plus-enbarrmon"
+    ]
+  },
+  "eaglemon": {
+    "name": "Eaglemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "hippogryphonmon",
+      "chirinmon",
+      "parrotmon"
+    ],
+    "evolvesTo": []
+  },
+  "chronomon-hm": {
+    "name": "Chronomon HM",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "butenmon"
+    ],
+    "evolvesTo": []
+  },
+  "cherubimon-black": {
+    "name": "Cherubimon (Black)",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "greatgrizzlymon",
+      "infermon",
+      "antylamon",
+      "metalgreymon-blue"
+    ],
+    "evolvesTo": []
+  },
+  "cherubimon-good": {
+    "name": "Cherubimon (Good)",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "extyrannomon",
+      "crescemon",
+      "antylamon"
+    ],
+    "evolvesTo": []
+  },
+  "goldramon": {
+    "name": "Goldramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "superstarmon",
+      "magnaangemon",
+      "aeroveedramon",
+      "shakkoumon"
+    ],
+    "evolvesTo": []
+  },
+  "shinegreymon": {
+    "name": "ShineGreymon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "rizegreymon",
+      "wingdramon"
+    ],
+    "evolvesTo": [
+      "shinegreymon-bm"
+    ]
+  },
+  "justimon": {
+    "name": "Justimon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "pandamon",
+      "superstarmon",
+      "cyberdramon"
+    ],
+    "evolvesTo": []
+  },
+  "skullmammothmon": {
+    "name": "SkullMammothmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "skullbaluchimon",
+      "skullgreymon",
+      "mammothmon",
+      "enbarrmon"
+    ],
+    "evolvesTo": []
+  },
+  "slashangemon": {
+    "name": "SlashAngemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "matadormon",
+      "magnaangemon",
+      "knightmon"
+    ],
+    "evolvesTo": []
+  },
+  "kentaurosmon": {
+    "name": "Kentaurosmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "rizegreymon",
+      "chirinmon",
+      "enbarrmon"
+    ],
+    "evolvesTo": []
+  },
+  "slayerdramon": {
+    "name": "Slayerdramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "wingdramon",
+      "aeroveedramon"
+    ],
+    "evolvesTo": [
+      "examon"
+    ]
+  },
+  "seraphimon": {
+    "name": "Seraphimon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "magnaangemon",
+      "flaremon"
+    ],
+    "evolvesTo": []
+  },
+  "megagargomon": {
+    "name": "MegaGargomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "machgaogamon",
+      "rapidmon",
+      "cannonbeemon"
+    ],
+    "evolvesTo": []
+  },
+  "durandamon": {
+    "name": "Durandamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "grademon",
+      "omnishoutmon",
+      "duramon"
+    ],
+    "evolvesTo": []
+  },
+  "neptunemon": {
+    "name": "Neptunemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "whamon",
+      "divermon",
+      "sharkmon"
+    ],
+    "evolvesTo": []
+  },
+  "hiandromon": {
+    "name": "HiAndromon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "locomon",
+      "mummymon",
+      "andromon",
+      "rapidmon"
+    ],
+    "evolvesTo": []
+  },
+  "bancholeomon": {
+    "name": "BanchoLeomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "volcanomon",
+      "grapleomon",
+      "loaderleomon"
+    ],
+    "evolvesTo": [
+      "chaosmon-valdur-arm",
+      "chaosmon"
+    ]
+  },
+  "herculeskabuterimon": {
+    "name": "HerculesKabuterimon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "megakabuterimon",
+      "okuwamon",
+      "jewelbeemon"
+    ],
+    "evolvesTo": []
+  },
+  "phoenixmon": {
+    "name": "Phoenixmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "garudamon",
+      "parrotmon"
+    ],
+    "evolvesTo": []
+  },
+  "magnadramon": {
+    "name": "Magnadramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "angewomon",
+      "shakkoumon"
+    ],
+    "evolvesTo": []
+  },
+  "mastemon": {
+    "name": "Mastemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "ladydevimon",
+      "angewomon"
+    ],
+    "evolvesTo": []
+  },
+  "marineangemon": {
+    "name": "MarineAngemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "whamon",
+      "sirenmon"
+    ],
+    "evolvesTo": []
+  },
+  "marsmon": {
+    "name": "Marsmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "bluemeramon",
+      "grapleomon"
+    ],
+    "evolvesTo": []
+  },
+  "jupitermon": {
+    "name": "Jupitermon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "aegiochusmon",
+      "aegiochusmon-holy",
+      "aegiochusmon-blue",
+      "aegiochusmon-green"
+    ],
+    "evolvesTo": [
+      "jupitermon-wm"
+    ]
+  },
+  "ravemon": {
+    "name": "Ravemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "darksuperstarmon",
+      "phantomon",
+      "crowmon"
+    ],
+    "evolvesTo": [
+      "ravemon-bm"
+    ]
+  },
+  "ultimatebrachiomon": {
+    "name": "UltimateBrachiomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "triceramon",
+      "metaltyrannomon",
+      "brachiomon"
+    ],
+    "evolvesTo": []
+  },
+  "vulcanusmon": {
+    "name": "Vulcanusmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "dragomon",
+      "scorpiomon"
+    ],
+    "evolvesTo": []
+  },
+  "gankoomon": {
+    "name": "Gankoomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "volcanomon",
+      "saviorhuckmon"
+    ],
+    "evolvesTo": []
+  },
+  "kuzuhamon": {
+    "name": "Kuzuhamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "matadormon",
+      "taomon",
+      "crowmon"
+    ],
+    "evolvesTo": []
+  },
+  "groundlocomon": {
+    "name": "GroundLocomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "bigmamemon",
+      "locomon",
+      "masterblimpmon"
+    ],
+    "evolvesTo": []
+  },
+  "gryphonmon": {
+    "name": "Gryphonmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "hippogryphonmon",
+      "garudamon",
+      "butenmon"
+    ],
+    "evolvesTo": []
+  },
+  "ceresmon": {
+    "name": "Ceresmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "ceresmon-medium",
+      "sirenmon",
+      "lillymon",
+      "deramon"
+    ],
+    "evolvesTo": [
+      "ceresmon-medium"
+    ]
+  },
+  "ceresmon-medium": {
+    "name": "Ceresmon Medium",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "ceresmon"
+    ],
+    "evolvesTo": [
+      "ceresmon"
+    ]
+  },
+  "saberleomon": {
+    "name": "SaberLeomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "cerberusmon",
+      "cerberusmon-wm",
+      "grapleomon",
+      "iceleomon"
+    ],
+    "evolvesTo": []
+  },
+  "sakuyamon": {
+    "name": "Sakuyamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "taomon",
+      "phantomon"
+    ],
+    "evolvesTo": []
+  },
+  "jesmon": {
+    "name": "Jesmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "saviorhuckmon",
+      "garudamon",
+      "jesmon-x-antibody"
+    ],
+    "evolvesTo": [
+      "jesmon-x-antibody"
+    ]
+  },
+  "jumbogamemon": {
+    "name": "JumboGamemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "shaujinmon",
+      "megaseadramon",
+      "garbagemon"
+    ],
+    "evolvesTo": []
+  },
+  "dianamon": {
+    "name": "Dianamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "crescemon",
+      "antylamon"
+    ],
+    "evolvesTo": [
+      "gracenovamon"
+    ]
+  },
+  "dynasmon": {
+    "name": "Dynasmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "grademon",
+      "hippogryphonmon",
+      "mistymon"
+    ],
+    "evolvesTo": []
+  },
+  "leopardmon": {
+    "name": "Leopardmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "grapleomon",
+      "knightmon",
+      "leopardmon-lm"
+    ],
+    "evolvesTo": [
+      "leopardmon-lm"
+    ]
+  },
+  "leopardmon-lm": {
+    "name": "Leopardmon LM",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "leopardmon"
+    ],
+    "evolvesTo": [
+      "leopardmon"
+    ]
+  },
+  "dorugoramon": {
+    "name": "Dorugoramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "dorugreymon",
+      "paildramon"
+    ],
+    "evolvesTo": []
+  },
+  "pilevolcanomon": {
+    "name": "PileVolcanomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "volcanomon",
+      "etemon",
+      "omnishoutmon",
+      "weregarurumon-black"
+    ],
+    "evolvesTo": []
+  },
+  "princemamemon": {
+    "name": "PrinceMamemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "bigmamemon",
+      "catchmamemon",
+      "superstarmon",
+      "mamemon"
+    ],
+    "evolvesTo": []
+  },
+  "plesiomon": {
+    "name": "Plesiomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "whamon",
+      "zudomon",
+      "divermon"
+    ],
+    "evolvesTo": []
+  },
+  "boltmon": {
+    "name": "Boltmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "andromon",
+      "skullmeramon",
+      "meteormon"
+    ],
+    "evolvesTo": []
+  },
+  "miragegaogamon": {
+    "name": "MirageGaogamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "pandamon",
+      "machgaogamon",
+      "iceleomon"
+    ],
+    "evolvesTo": [
+      "miragegaogamon-bm"
+    ]
+  },
+  "metalgarurumon": {
+    "name": "MetalGarurumon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "weregarurumon",
+      "metalmamemon",
+      "loaderleomon"
+    ],
+    "evolvesTo": [
+      "omnimon"
+    ]
+  },
+  "metalseadramon": {
+    "name": "MetalSeadramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "megaseadramon",
+      "waruseadramon",
+      "sharkmon",
+      "skullseadramon"
+    ],
+    "evolvesTo": []
+  },
+  "medievalgallantmon": {
+    "name": "MedievalGallantmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "mistymon"
+    ],
+    "evolvesTo": []
+  },
+  "rosemon": {
+    "name": "Rosemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "lilamon",
+      "lillymon",
+      "cherrymon",
+      "pumpkinmon"
+    ],
+    "evolvesTo": [
+      "rosemon-bm"
+    ]
+  },
+  "lotosmon": {
+    "name": "Lotosmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "arukenimon",
+      "pumpkinmon"
+    ],
+    "evolvesTo": []
+  },
+  "avengekidmon": {
+    "name": "AvengeKidmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "mummymon",
+      "skullmeramon",
+      "vademon"
+    ],
+    "evolvesTo": []
+  },
+  "ebemon": {
+    "name": "Ebemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "skullsatamon",
+      "dragomon",
+      "vademon"
+    ],
+    "evolvesTo": []
+  },
+  "venommyotismon": {
+    "name": "VenomMyotismon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "myotismon",
+      "astamon"
+    ],
+    "evolvesTo": []
+  },
+  "ancientwisemon": {
+    "name": "AncientWisemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "wisemon"
+    ],
+    "evolvesTo": []
+  },
+  "gaiomon": {
+    "name": "Gaiomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "hisyaryumon",
+      "metalgreymon",
+      "butenmon"
+    ],
+    "evolvesTo": []
+  },
+  "chaosgallantmon": {
+    "name": "ChaosGallantmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "wargrowlmon",
+      "mistymon",
+      "wisemon"
+    ],
+    "evolvesTo": []
+  },
+  "chaosdramon": {
+    "name": "Chaosdramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "wargrowlmon",
+      "gigadramon",
+      "loaderleomon"
+    ],
+    "evolvesTo": []
+  },
+  "callismon": {
+    "name": "Callismon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "monzaemon",
+      "greatgrizzlymon"
+    ],
+    "evolvesTo": []
+  },
+  "gundramon": {
+    "name": "Gundramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "orochimon",
+      "gigadramon",
+      "masterblimpmon",
+      "tankdramon"
+    ],
+    "evolvesTo": []
+  },
+  "kingetemon": {
+    "name": "KingEtemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "monzaemon",
+      "etemon",
+      "shogungekomon"
+    ],
+    "evolvesTo": []
+  },
+  "grandracmon": {
+    "name": "GranDracmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "matadormon",
+      "kimeramon"
+    ],
+    "evolvesTo": []
+  },
+  "chronomon-dm": {
+    "name": "Chronomon DM",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "aegiochusmon-dark",
+      "butenmon"
+    ],
+    "evolvesTo": []
+  },
+  "zanbamon": {
+    "name": "Zanbamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "mistymon",
+      "knightmon"
+    ],
+    "evolvesTo": []
+  },
+  "zombieplutomon": {
+    "name": "ZombiePlutomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "plutomon"
+    ],
+    "evolvesTo": []
+  },
+  "darkdramon": {
+    "name": "Darkdramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "paildramon",
+      "tankdramon",
+      "metalgreymon-blue"
+    ],
+    "evolvesTo": [
+      "chaosmon"
+    ]
+  },
+  "tigervespamon": {
+    "name": "TigerVespamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "dinobeemon",
+      "saviorhuckmon",
+      "jewelbeemon",
+      "cannonbeemon"
+    ],
+    "evolvesTo": []
+  },
+  "titamon": {
+    "name": "Titamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "darksuperstarmon",
+      "digitamamon",
+      "skullgreymon"
+    ],
+    "evolvesTo": [
+      "titamon-plus-skullbaluchimon"
+    ]
+  },
+  "tyrantkabuterimon": {
+    "name": "TyrantKabuterimon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "arukenimon",
+      "megakabuterimon",
+      "okuwamon"
+    ],
+    "evolvesTo": []
+  },
+  "creepymon": {
+    "name": "Creepymon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "myotismon",
+      "wisemon"
+    ],
+    "evolvesTo": []
+  },
+  "gallantmon": {
+    "name": "Gallantmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "wargrowlmon",
+      "duramon",
+      "gallantmon-x-antibody"
+    ],
+    "evolvesTo": [
+      "gallantmon-cm",
+      "gallantmon-x-antibody"
+    ]
+  },
+  "bacchusmon": {
+    "name": "Bacchusmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "orochimon",
+      "digitamamon",
+      "shogungekomon",
+      "bacchusmon-dm"
+    ],
+    "evolvesTo": [
+      "bacchusmon-dm"
+    ]
+  },
+  "bacchusmon-dm": {
+    "name": "Bacchusmon DM",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "bacchusmon"
+    ],
+    "evolvesTo": [
+      "bacchusmon"
+    ]
+  },
+  "barbamon": {
+    "name": "Barbamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "skullsatamon",
+      "shaujinmon"
+    ],
+    "evolvesTo": []
+  },
+  "piedmon": {
+    "name": "Piedmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "skullsatamon",
+      "phantomon"
+    ],
+    "evolvesTo": [
+      "apocalymon"
+    ]
+  },
+  "puppetmon": {
+    "name": "Puppetmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "lilamon",
+      "shaujinmon",
+      "cherrymon"
+    ],
+    "evolvesTo": []
+  },
+  "pharaohmon": {
+    "name": "Pharaohmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "bluemeramon",
+      "mummymon",
+      "datamon"
+    ],
+    "evolvesTo": []
+  },
+  "pukumon": {
+    "name": "Pukumon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "shogungekomon",
+      "mamemon",
+      "scorpiomon"
+    ],
+    "evolvesTo": []
+  },
+  "platinumnumemon": {
+    "name": "PlatinumNumemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "bigmamemon",
+      "catchmamemon",
+      "deramon",
+      "blackkingnumemon"
+    ],
+    "evolvesTo": []
+  },
+  "plutomon": {
+    "name": "Plutomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "cerberusmon",
+      "cerberusmon-wm",
+      "astamon"
+    ],
+    "evolvesTo": [
+      "zombieplutomon"
+    ]
+  },
+  "breakdramon": {
+    "name": "Breakdramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "triceramon",
+      "groundramon"
+    ],
+    "evolvesTo": [
+      "examon"
+    ]
+  },
+  "malomyotismon": {
+    "name": "MaloMyotismon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "myotismon",
+      "infermon"
+    ],
+    "evolvesTo": []
+  },
+  "beelstarmon": {
+    "name": "BeelStarmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "ladydevimon",
+      "darksuperstarmon",
+      "silphymon"
+    ],
+    "evolvesTo": []
+  },
+  "beelzemon": {
+    "name": "Beelzemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "astamon",
+      "skullmeramon"
+    ],
+    "evolvesTo": [
+      "beelzemon-bm"
+    ]
+  },
+  "belphemon-sm": {
+    "name": "Belphemon SM",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "extyrannomon",
+      "astamon",
+      "phantomon"
+    ],
+    "evolvesTo": [
+      "belphemon-rm"
+    ]
+  },
+  "magnakidmon": {
+    "name": "MagnaKidmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "rizegreymon",
+      "metalmamemon",
+      "omnishoutmon"
+    ],
+    "evolvesTo": []
+  },
+  "minervamon": {
+    "name": "Minervamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "orochimon",
+      "silphymon"
+    ],
+    "evolvesTo": [
+      "mervamon"
+    ]
+  },
+  "millenniummon": {
+    "name": "Millenniummon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "kimeramon",
+      "machinedramon"
+    ],
+    "evolvesTo": []
+  },
+  "machinedramon": {
+    "name": "Machinedramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "kimeramon",
+      "megadramon",
+      "metaltyrannomon"
+    ],
+    "evolvesTo": [
+      "millenniummon"
+    ]
+  },
+  "megidramon": {
+    "name": "Megidramon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "waruseadramon",
+      "wargrowlmon",
+      "groundramon",
+      "megadramon"
+    ],
+    "evolvesTo": []
+  },
+  "metaletemon": {
+    "name": "MetalEtemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "etemon",
+      "garbagemon",
+      "blackkingnumemon",
+      "meteormon"
+    ],
+    "evolvesTo": []
+  },
+  "merukimon": {
+    "name": "Merukimon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "pandamon",
+      "weregarurumon"
+    ],
+    "evolvesTo": []
+  },
+  "junomon": {
+    "name": "Junomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "angewomon",
+      "junomon-hm",
+      "shakkoumon"
+    ],
+    "evolvesTo": [
+      "junomon-hm"
+    ]
+  },
+  "junomon-hm": {
+    "name": "Junomon HM",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "junomon"
+    ],
+    "evolvesTo": [
+      "junomon"
+    ]
+  },
+  "rusttyrannomon": {
+    "name": "RustTyrannomon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "extyrannomon",
+      "metaltyrannomon",
+      "brachiomon"
+    ],
+    "evolvesTo": []
+  },
+  "leviamon": {
+    "name": "Leviamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "whamon",
+      "waruseadramon",
+      "skullseadramon"
+    ],
+    "evolvesTo": []
+  },
+  "lilithmon": {
+    "name": "Lilithmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "lilamon",
+      "ladydevimon",
+      "arukenimon"
+    ],
+    "evolvesTo": []
+  },
+  "lordknightmon": {
+    "name": "LordKnightmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "crescemon",
+      "knightmon"
+    ],
+    "evolvesTo": []
+  },
+  "imperialdramon-dm": {
+    "name": "Imperialdramon DM",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "paildramon",
+      "imperialdramon-fm"
+    ],
+    "evolvesTo": [
+      "imperialdramon-fm",
+      "imperialdramon-pm"
+    ]
+  },
+  "imperialdramon-fm": {
+    "name": "Imperialdramon FM",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "imperialdramon-dm"
+    ],
+    "evolvesTo": [
+      "imperialdramon-pm",
+      "imperialdramon-dm"
+    ]
+  },
+  "vikemon": {
+    "name": "Vikemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "zudomon",
+      "mammothmon",
+      "shakkoumon"
+    ],
+    "evolvesTo": []
+  },
+  "valkyrimon": {
+    "name": "Valkyrimon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "chirinmon",
+      "silphymon"
+    ],
+    "evolvesTo": []
+  },
+  "grankuwagamon": {
+    "name": "GranKuwagamon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "dinobeemon",
+      "cherrymon",
+      "okuwamon"
+    ],
+    "evolvesTo": []
+  },
+  "diaboromon": {
+    "name": "Diaboromon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "datamon",
+      "infermon"
+    ],
+    "evolvesTo": [
+      "armageddemon"
+    ]
+  },
+  "rapidmon-armor": {
+    "name": "Rapidmon (Armor)",
+    "stage": "Armor",
+    "evolvesFrom": [
+      "terriermon"
+    ],
+    "evolvesTo": []
+  },
+  "magnamon": {
+    "name": "Magnamon",
+    "stage": "Armor",
+    "evolvesFrom": [
+      "veemon",
+      "magnamon-x-antibody"
+    ],
+    "evolvesTo": [
+      "magnamon-x-antibody"
+    ]
+  },
+  "emperorgreymon": {
+    "name": "EmperorGreymon",
+    "stage": "Hybrid",
+    "evolvesFrom": [
+      "aldamon"
+    ],
+    "evolvesTo": [
+      "susanomon"
+    ]
+  },
+  "magnagarurumon": {
+    "name": "MagnaGarurumon",
+    "stage": "Hybrid",
+    "evolvesFrom": [
+      "beowolfmon",
+      "magnagarurumon-detached"
+    ],
+    "evolvesTo": [
+      "susanomon",
+      "magnagarurumon-detached"
+    ]
+  },
+  "magnagarurumon-detached": {
+    "name": "MagnaGarurumon (Detached)",
+    "stage": "Hybrid",
+    "evolvesFrom": [
+      "magnagarurumon"
+    ],
+    "evolvesTo": [
+      "magnagarurumon"
+    ]
+  },
+  "alphamon-ouryuken": {
+    "name": "Alphamon: Ouryuken",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "ouryumon",
+      "alphamon"
+    ],
+    "evolvesTo": []
+  },
+  "craniamon-plus-enbarrmon": {
+    "name": "Craniamon + Enbarrmon",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "craniamon",
+      "enbarrmon"
+    ],
+    "evolvesTo": []
+  },
+  "imperialdramon-pm": {
+    "name": "Imperialdramon PM",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "imperialdramon-fm",
+      "imperialdramon-dm"
+    ],
+    "evolvesTo": []
+  },
+  "omnimon": {
+    "name": "Omnimon",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "wargreymon",
+      "metalgarurumon",
+      "omnimon-zwart",
+      "omnimon-x-antibody"
+    ],
+    "evolvesTo": [
+      "omnimon-zwart",
+      "omnimon-mm",
+      "omnimon-x-antibody"
+    ]
+  },
+  "omnimon-zwart": {
+    "name": "Omnimon Zwart",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "omnimon",
+      "blackwargreymon",
+      "metalgarurumon-black"
+    ],
+    "evolvesTo": [
+      "omnimon",
+      "omnimon-zwart-defeat"
+    ]
+  },
+  "chaosmon": {
+    "name": "Chaosmon",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "bancholeomon",
+      "darkdramon"
+    ],
+    "evolvesTo": []
+  },
+  "chaosmon-valdur-arm": {
+    "name": "Chaosmon: Valdur Arm",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "bancholeomon",
+      "varodurumon"
+    ],
+    "evolvesTo": []
+  },
+  "gracenovamon": {
+    "name": "GraceNovamon",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "apollomon",
+      "dianamon"
+    ],
+    "evolvesTo": []
+  },
+  "shinegreymon-bm": {
+    "name": "ShineGreymon BM",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "shinegreymon"
+    ],
+    "evolvesTo": []
+  },
+  "susanomon": {
+    "name": "Susanomon",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "emperorgreymon",
+      "magnagarurumon"
+    ],
+    "evolvesTo": []
+  },
+  "jupitermon-wm": {
+    "name": "Jupitermon WM",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "jupitermon"
+    ],
+    "evolvesTo": []
+  },
+  "ravemon-bm": {
+    "name": "Ravemon BM",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "ravemon"
+    ],
+    "evolvesTo": []
+  },
+  "examon": {
+    "name": "Examon",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "slayerdramon",
+      "breakdramon"
+    ],
+    "evolvesTo": []
+  },
+  "miragegaogamon-bm": {
+    "name": "MirageGaogamon BM",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "miragegaogamon"
+    ],
+    "evolvesTo": []
+  },
+  "rosemon-bm": {
+    "name": "Rosemon BM",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "rosemon"
+    ],
+    "evolvesTo": []
+  },
+  "titamon-plus-skullbaluchimon": {
+    "name": "Titamon + SkullBaluchimon",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "skullbaluchimon",
+      "titamon"
+    ],
+    "evolvesTo": []
+  },
+  "gallantmon-cm": {
+    "name": "Gallantmon CM",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "gallantmon"
+    ],
+    "evolvesTo": []
+  },
+  "beelzemon-bm": {
+    "name": "Beelzemon BM",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "beelzemon"
+    ],
+    "evolvesTo": []
+  },
+  "belphemon-rm": {
+    "name": "Belphemon RM",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "belphemon-sm"
+    ],
+    "evolvesTo": []
+  },
+  "mervamon": {
+    "name": "Mervamon",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "minervamon"
+    ],
+    "evolvesTo": []
+  },
+  "lucemon-sm": {
+    "name": "Lucemon SM",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "lucemon-cm"
+    ],
+    "evolvesTo": []
+  },
+  "armageddemon": {
+    "name": "Armageddemon",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "diaboromon"
+    ],
+    "evolvesTo": []
+  },
+  "agumon-bond-of-bravery": {
+    "name": "Agumon (Bond of Bravery)",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "agumon"
+    ],
+    "evolvesTo": []
+  },
+  "apocalymon": {
+    "name": "Apocalymon",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "piedmon"
+    ],
+    "evolvesTo": []
+  },
+  "gabumon-bond-of-friendship": {
+    "name": "Gabumon (Bond of Friendship)",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "gabumon"
+    ],
+    "evolvesTo": []
+  },
+  "cresgarurumon": {
+    "name": "CresGarurumon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "weregarurumon"
+    ],
+    "evolvesTo": [
+      "omnimon-alter-s"
+    ]
+  },
+  "parallelmon": {
+    "name": "Parallelmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "dragomon",
+      "infermon"
+    ],
+    "evolvesTo": []
+  },
+  "blitzgreymon": {
+    "name": "BlitzGreymon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "metalgreymon"
+    ],
+    "evolvesTo": [
+      "omnimon-alter-s"
+    ]
+  },
+  "omnimon-alter-b": {
+    "name": "Omnimon Alter-B",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "omnimon-zwart-defeat",
+      "omnimon-alter-s"
+    ],
+    "evolvesTo": [
+      "omnimon-alter-s"
+    ]
+  },
+  "omnimon-alter-s": {
+    "name": "Omnimon Alter-S",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "blitzgreymon",
+      "cresgarurumon",
+      "omnimon-alter-b"
+    ],
+    "evolvesTo": [
+      "omnimon-alter-b"
+    ]
+  },
+  "omnimon-zwart-defeat": {
+    "name": "Omnimon Zwart Defeat",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "omnimon-zwart"
+    ],
+    "evolvesTo": [
+      "omnimon-alter-b"
+    ]
+  },
+  "banchomamemon": {
+    "name": "BanchoMamemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "mamemon"
+    ],
+    "evolvesTo": []
+  },
+  "bancholillymon": {
+    "name": "BanchoLillymon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "lillymon"
+    ],
+    "evolvesTo": []
+  },
+  "banchogolemon": {
+    "name": "BanchoGolemon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "golemon"
+    ],
+    "evolvesTo": []
+  },
+  "banchostingmon": {
+    "name": "BanchoStingmon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "jewelbeemon"
+    ],
+    "evolvesTo": []
+  },
+  "omnimon-mm": {
+    "name": "Omnimon MM",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "omnimon"
+    ],
+    "evolvesTo": []
+  },
+  "ulforceveedramon-x-antibody": {
+    "name": "UlforceVeedramon (X Antibody)",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "ulforceveedramon"
+    ],
+    "evolvesTo": [
+      "ulforceveedramon"
+    ]
+  },
+  "magnamon-x-antibody": {
+    "name": "Magnamon (X Antibody)",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "magnamon"
+    ],
+    "evolvesTo": [
+      "magnamon"
+    ]
+  },
+  "jesmon-x-antibody": {
+    "name": "Jesmon (X Antibody)",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "jesmon"
+    ],
+    "evolvesTo": [
+      "jesmon"
+    ]
+  },
+  "gallantmon-x-antibody": {
+    "name": "Gallantmon (X Antibody)",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "gallantmon"
+    ],
+    "evolvesTo": [
+      "gallantmon"
+    ]
+  },
+  "omnimon-x-antibody": {
+    "name": "Omnimon (X Antibody)",
+    "stage": "Mega +",
+    "evolvesFrom": [
+      "omnimon"
+    ],
+    "evolvesTo": [
+      "omnimon"
+    ]
+  },
+  "agumon-black": {
+    "name": "Agumon (Black)",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tsumemon"
+    ],
+    "evolvesTo": [
+      "strikedramon",
+      "tuskmon",
+      "devimon",
+      "coredramon-blue",
+      "greymon-blue"
+    ]
+  },
+  "gabumon-black": {
+    "name": "Gabumon (Black)",
+    "stage": "Rookie",
+    "evolvesFrom": [
+      "tsumemon"
+    ],
+    "evolvesTo": [
+      "minotarumon",
+      "blackgatomon",
+      "dobermon",
+      "dorugamon",
+      "fugamon",
+      "garurumon-black"
+    ]
+  },
+  "garurumon-black": {
+    "name": "Garurumon (Black)",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "gabumon-black",
+      "renamon",
+      "bearmon"
+    ],
+    "evolvesTo": [
+      "skullsatamon",
+      "pandamon",
+      "weregarurumon-black"
+    ]
+  },
+  "greymon-blue": {
+    "name": "Greymon (Blue)",
+    "stage": "Champion",
+    "evolvesFrom": [
+      "agumon-black",
+      "guilmon",
+      "demidevimon"
+    ],
+    "evolvesTo": [
+      "wingdramon",
+      "skullbaluchimon",
+      "metalgreymon-blue"
+    ]
+  },
+  "metalgreymon-blue": {
+    "name": "MetalGreymon (Blue)",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "greymon-blue",
+      "dorugamon",
+      "veedramon"
+    ],
+    "evolvesTo": [
+      "blackwargreymon",
+      "darkdramon",
+      "cherubimon-black"
+    ]
+  },
+  "weregarurumon-black": {
+    "name": "WereGarurumon (Black)",
+    "stage": "Ultimate",
+    "evolvesFrom": [
+      "garurumon-black",
+      "sangloupmon",
+      "blackgatomon"
+    ],
+    "evolvesTo": [
+      "pilevolcanomon",
+      "metalgarurumon-black"
+    ]
+  },
+  "blackwargreymon": {
+    "name": "BlackWarGreymon",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "metalgreymon-blue",
+      "flaremon"
+    ],
+    "evolvesTo": [
+      "omnimon-zwart"
+    ]
+  },
+  "metalgarurumon-black": {
+    "name": "MetalGarurumon (Black)",
+    "stage": "Mega",
+    "evolvesFrom": [
+      "weregarurumon-black",
+      "catchmamemon",
+      "cerberusmon",
+      "cerberusmon-wm"
+    ],
+    "evolvesTo": [
+      "omnimon-zwart"
+    ]
+  }
+}
