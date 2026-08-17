@@ -1,5 +1,11 @@
+import type { SyntheticEvent } from 'react'
 import type { EvolutionTreeNode } from '../lib/buildEvolutionTree'
+import { getDigimonImageUrl } from '../lib/digimonImage'
 import './EvolutionTree.css'
+
+function hideOnError(e: SyntheticEvent<HTMLImageElement>) {
+  e.currentTarget.style.display = 'none'
+}
 
 interface EvolutionTreeProps {
   root: EvolutionTreeNode
@@ -31,6 +37,13 @@ function TreeNode({ node }: { node: EvolutionTreeNode }) {
   return (
     <div className="tree-node">
       <div className="tree-node__card">
+        <img
+          className="tree-node__image"
+          src={getDigimonImageUrl(node.slug)}
+          alt=""
+          loading="lazy"
+          onError={hideOnError}
+        />
         <span className="tree-node__stage">{node.stage}</span>
         <span className="tree-node__name">{node.name}</span>
       </div>
