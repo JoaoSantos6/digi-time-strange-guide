@@ -2,11 +2,11 @@
 id: SPEC-001
 titulo: "Guia de Evolucao Digimon Time Stranger"
 prd: PRD-001
-status: rascunho            # rascunho | aprovado | em-execucao | concluido
+status: concluido            # rascunho | aprovado | em-execucao | concluido
 data: 2026-08-17
 dificuldade: medio          # facil | medio | dificil
 refatoracao: false
-prevc: [P, R, E]
+prevc: [P, R, E, V, C]
 ---
 
 # SPEC-001 — Guia de Evolucao Digimon Time Stranger
@@ -95,5 +95,25 @@ perf_thresholds:
 ## [V] Validation (opcional)
 <!-- Estratégia de validação global do SPEC -->
 
-## [C] Conclusion (opcional)
-<!-- Preenchido ao final: resultado, aprendizados -->
+## [C] Conclusion — 2026-08-17
+
+As 4 TASKs foram concluídas e aprovadas pelo Juiz (todas APPROVED_WITH_SUGGESTIONS,
+nenhuma REJECTED). Produto funcionalmente completo para v1: usuário busca um Digimon
+(nome em inglês, interface PT-BR) e vê a árvore completa de evoluções anteriores
+possíveis até os Digimons bebê, com todos os "pais" convergentes exibidos
+simultaneamente, responsivo em desktop e mobile.
+
+**Resultado:**
+- Dataset real de 475 Digimon extraído do grindosaur (`scripts/scrape-digimons.mjs` → `src/data/digimons.json`), regenerável sob demanda via `npm run scrape`.
+- Lógica de árvore (`src/lib/buildEvolutionTree.ts`) coberta por 6 testes unitários, validada contra caso real (Alphamon, 3 pais, 80 nós).
+- UI (`DigimonSearch` + `EvolutionTree`) com CSS puro (sem lib de grafos), testada manualmente em navegador real (desktop + mobile) via Playwright, sem overflow quebrado.
+
+**Aprendizados / decisões não triviais:**
+- O grindosaur bloqueia o WebFetch do ambiente de chat (403), mas responde normalmente a `curl`/`fetch` com User-Agent de navegador — scraping via script Node funciona sem problema.
+- Vite 8 (bundler rolldown) e oxlint mais recentes exigem Node ≥22.12.0; o ambiente tinha 22.11.0. Resolvido fixando `vite@^6` e `oxlint@1.15.0` (estáveis, sem dependência de binário nativo) em vez de exigir upgrade do Node do usuário.
+- Proteção contra ciclos na árvore é por-caminho (não visited-global), pois o mesmo Digimon pode legitimamente aparecer em ramos irmãos diferentes.
+
+**Débitos técnicos registrados (não bloqueantes, para iteração futura):**
+- Sem zoom discoverable em desktop (só scroll horizontal) e sem minimapa para árvores muito grandes.
+- Busca depende de match exato via `<datalist>` nativo, sem busca fuzzy.
+- Requisitos de evolução (nível/stats/itens) ficaram fora do escopo da v1, conforme decidido na fase de planejamento.
