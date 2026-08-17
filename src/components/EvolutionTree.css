@@ -8,6 +8,12 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  /* sem isso, o nó raiz preenche a largura do container e centraliza uma
+     subárvore mais larga, estourando igualmente para os dois lados — o
+     excesso à esquerda fica fora do scroll, que começa em 0 e só alcança
+     overflow para a direita. width:max-content faz o nó (em todos os
+     níveis) ter exatamente a largura do seu conteúdo. */
+  width: max-content;
 }
 
 .tree-node__card {
