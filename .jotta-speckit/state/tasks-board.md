@@ -1,7 +1,7 @@
 # Task Board — Digimon Evolution Guide
 
 ## 🔄 Tarefa Atual
-- [ ] TASK-003.01 — Exibir imagem do Digimon nos blocos (tree e path)
+_(nenhuma)_
 
 ## ⏭️ Próxima Tarefa
 _(nenhuma)_
@@ -19,3 +19,4 @@ _(vazio)_
 - [x] TASK-002.03 — Roteamento react-router e pagina Home (aprovada pelo Juiz em 2026-08-17)
 - [x] TASK-002.04 — Algoritmo de caminho minimo e pagina de caminho de evolucao (aprovada pelo Juiz em 2026-08-17)
 - [x] TASK-003.01 — Exibir imagem do Digimon nos blocos (tree e path) (aprovada pelo Juiz em 2026-08-17)
+- [x] TASK-004.01 — Publicar no GitHub Pages via GitHub Actions (aprovada pelo Juiz em 2026-08-17)
